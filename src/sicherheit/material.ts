@@ -15,7 +15,7 @@ export const VERBOTENE_MATERIALIEN: { muster: RegExp; grund: string }[] = [
   { muster: /kakaoschalen/i, grund: 'Kakaoschalen-Mulch enthält Theobromin (giftig)' },
   { muster: /mottenkugel|naphthalin/i, grund: 'Mottenkugeln sind hochgiftig' },
   { muster: /glitzer|pailletten|perlen|murmeln|deko-?steine|knöpfe|reißnägel|pinnnadel/i, grund: 'verschluckbare Kleinteile' },
-  { muster: /lametta|gummiband|gummibänder|wolle(?!decke)|lose schnur|nylonfaden|angelschnur/i, grund: 'Fäden/Bänder können verschluckt werden (Darmverschluss)' },
+  { muster: /lametta|gummiband|gummibänder|(?<!baum)wolle(?!decke)|wollknäuel|wollgarn|strickgarn|häkelgarn|lose schnur|nylonfaden|angelschnur/i, grund: 'Fäden/Bänder können verschluckt werden (Darmverschluss)' },
   { muster: /(?<![a-zäöüß])(lilie|efeu|monstera|efeutute|weihnachtsstern|katzenminze)/i, grund: 'giftige Pflanze' },
 ];
 

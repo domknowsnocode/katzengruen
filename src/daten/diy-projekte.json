@@ -1,0 +1,326 @@
+[
+  {
+    "id": "katzengras-kiste",
+    "titel": "Katzengras-Kiste für die Fensterbank",
+    "bereich": "Wohnzimmer",
+    "kurz": "Flache Holzkiste mit Hafer-Katzengras – lenkt vom Anknabbern anderer Pflanzen ab.",
+    "schwierigkeit": "leicht",
+    "zeit": "30 Minuten (+ 7 Tage Keimen)",
+    "material": [
+      { "name": "Unbehandelte Holzkiste (ca. 40 × 20 × 10 cm)", "menge": "1 Stück", "preisEuro": 8 },
+      { "name": "Teichfolie oder Pflanzschale als Einsatz", "menge": "1 Stück", "preisEuro": 4 },
+      { "name": "Katzengras-Samen (Hafer, unbehandelt)", "menge": "1 Packung", "preisEuro": 3 },
+      { "name": "Bio-Anzuchterde ohne Dünger", "menge": "5 Liter", "preisEuro": 4 }
+    ],
+    "werkzeug": ["Schere", "Sprühflasche"],
+    "schritte": [
+      "Einsatz in die Kiste legen, damit kein Wasser ins Holz zieht.",
+      "Erde 5 cm hoch einfüllen und leicht andrücken.",
+      "Samen dicht aussäen, dünn mit Erde bedecken und gut befeuchten.",
+      "Hell, aber ohne pralle Mittagssonne aufstellen und täglich besprühen.",
+      "Nach 7–10 Tagen (ca. 10 cm hoch) der Katze anbieten; alle 3 Wochen neu aussäen."
+    ],
+    "katzensicherheit": [
+      "Nur unbehandeltes Saatgut verwenden – kein gebeiztes Getreide.",
+      "Kein Dünger: Die Katze frisst das Gras direkt.",
+      "Schimmeliges Gras sofort entsorgen."
+    ],
+    "pflanzen": ["katzengras"]
+  },
+  {
+    "id": "wandstufen",
+    "titel": "Katzentreppe aus Wandstufen",
+    "bereich": "Wohnzimmer",
+    "kurz": "Drei versetzte Massivholz-Stufen an der Wand – Klettern ohne Kippgefahr.",
+    "schwierigkeit": "mittel",
+    "zeit": "3 Stunden",
+    "material": [
+      { "name": "Buche-Leimholzbrett 80 × 30 × 2,7 cm (zu 3 Stufen à 25 cm zuschneiden lassen)", "menge": "1 Stück", "preisEuro": 28 },
+      { "name": "Schwerlast-Regalwinkel verzinkt", "menge": "6 Stück", "preisEuro": 18 },
+      { "name": "Dübel und Schrauben passend zur Wand", "menge": "1 Set", "preisEuro": 8 },
+      { "name": "Teppichfliese (rutschfest) zum Anschrauben", "menge": "3 Stück", "preisEuro": 9 },
+      { "name": "Hartwachsöl speichelecht nach EN 71-3", "menge": "0,375 Liter", "preisEuro": 14 }
+    ],
+    "werkzeug": ["Bohrmaschine", "Wasserwaage", "Akkuschrauber", "Schleifpapier 120/180"],
+    "schritte": [
+      "Kanten der Stufen rund schleifen (Körnung 120, dann 180).",
+      "Mit speichelechtem Hartwachsöl dünn einlassen und 24 Stunden lüften und trocknen lassen.",
+      "Stufen versetzt anzeichnen: 30–40 cm Höhenabstand, 30 cm seitlich.",
+      "Pro Stufe zwei Winkel mit Dübeln in die Wand setzen – vorher auf Leitungen prüfen.",
+      "Teppichfliese von unten auf die Stufe schrauben (Schraubenspitzen dürfen oben nicht durchkommen).",
+      "Jede Stufe mit vollem Körpergewicht der Hand belasten und nachziehen."
+    ],
+    "katzensicherheit": [
+      "Auf mindestens 15 kg Sprungbelastung pro Stufe auslegen.",
+      "Rutschfeste Oberfläche, damit die Katze beim Absprung nicht wegrutscht.",
+      "Für Senioren oder eingeschränkte Katzen den Abstand auf 25 cm verringern.",
+      "Schrauben monatlich kontrollieren."
+    ]
+  },
+  {
+    "id": "kratzbrett",
+    "titel": "Kratzbrett mit Sisal für die Wand",
+    "bereich": "Wohnzimmer",
+    "kurz": "Schützt Sofa und Türrahmen: senkrechtes Kratzbrett in voller Strecklänge.",
+    "schwierigkeit": "leicht",
+    "zeit": "1,5 Stunden",
+    "material": [
+      { "name": "Fichte-Leimholzbrett 80 × 20 × 1,8 cm", "menge": "1 Stück", "preisEuro": 10 },
+      { "name": "Sisalteppich-Stück 80 × 20 cm (fest gewebt)", "menge": "1 Stück", "preisEuro": 12 },
+      { "name": "Holzleim wasserbasiert, lösemittelfrei", "menge": "1 Flasche", "preisEuro": 5 },
+      { "name": "Dübel und Schrauben", "menge": "4 Stück", "preisEuro": 3 }
+    ],
+    "werkzeug": ["Bohrmaschine", "Schraubzwingen", "Cuttermesser"],
+    "schritte": [
+      "Sisalteppich passgenau zuschneiden und mit lösemittelfreiem Holzleim aufkleben.",
+      "Mit Zwingen und Zwischenbrett pressen, 24 Stunden trocknen lassen.",
+      "Senkrecht so montieren, dass die Oberkante etwa 90 cm hoch liegt (Katze kann sich ganz strecken).",
+      "Unten zusätzlich auf der Sockelleiste abstützen."
+    ],
+    "katzensicherheit": [
+      "Fest gewebten Sisal verwenden, kein loses Seil, das sich aufdröselt.",
+      "Ausgefranste Stellen abschneiden oder das Brett erneuern.",
+      "Muss bombenfest hängen – wackelt es, wird es von der Katze gemieden."
+    ]
+  },
+  {
+    "id": "fensterliege",
+    "titel": "Fensterbank-Verbreiterung als Liegeplatz",
+    "bereich": "Schlafzimmer",
+    "kurz": "Ein breites Brett vor der Fensterbank: der Lieblingsplatz zum Vögel-Beobachten.",
+    "schwierigkeit": "mittel",
+    "zeit": "2 Stunden",
+    "material": [
+      { "name": "Eiche-Leimholzbrett 100 × 35 × 2,7 cm", "menge": "1 Stück", "preisEuro": 45 },
+      { "name": "Schwerlast-Regalwinkel verzinkt", "menge": "3 Stück", "preisEuro": 10 },
+      { "name": "Dübel und Schrauben passend zur Wand", "menge": "1 Set", "preisEuro": 6 },
+      { "name": "Waschbares Liegekissen aus Baumwolle", "menge": "1 Stück", "preisEuro": 15 },
+      { "name": "Hartwachsöl speichelecht nach EN 71-3", "menge": "0,375 Liter", "preisEuro": 14 }
+    ],
+    "werkzeug": ["Bohrmaschine", "Wasserwaage", "Akkuschrauber", "Schleifpapier 120/180"],
+    "schritte": [
+      "Brett schleifen, ölen, 24 Stunden lüften und trocknen lassen.",
+      "Höhe so wählen, dass das Brett bündig mit der Fensterbank abschließt.",
+      "Drei Winkel unter dem Brett in die Wand dübeln (nicht in die Fensterbank).",
+      "Brett aufschrauben, Kissen auflegen."
+    ],
+    "katzensicherheit": [
+      "Fenster nur mit Katzenschutzgitter kippen – gekippte Fenster sind eine tödliche Falle.",
+      "Nicht über Heizkörperthermostaten montieren, die die Katze verstellen könnte.",
+      "Auf 15 kg Sprungbelastung auslegen."
+    ]
+  },
+  {
+    "id": "kraeuterleiter",
+    "titel": "Kräuterleiter für die Küche",
+    "bereich": "Küche",
+    "kurz": "Leiterregal mit katzensicheren Kräutern – Basilikum, Thymian, Rosmarin, Salbei.",
+    "schwierigkeit": "mittel",
+    "zeit": "3 Stunden",
+    "material": [
+      { "name": "Kiefern-Leiterregal Bausatz (ca. 120 × 45 × 35 cm)", "menge": "1 Stück", "preisEuro": 35 },
+      { "name": "Kippschutz-Set (Winkel, Gurt, Dübel)", "menge": "1 Set", "preisEuro": 7 },
+      { "name": "Tontöpfe 14 cm mit Untersetzer", "menge": "4 Stück", "preisEuro": 12 },
+      { "name": "Kräutererde ohne Mineraldünger", "menge": "10 Liter", "preisEuro": 5 },
+      { "name": "Kräuterpflanzen (Basilikum, Thymian, Rosmarin, Salbei)", "menge": "4 Stück", "preisEuro": 12 }
+    ],
+    "werkzeug": ["Akkuschrauber", "Bohrmaschine", "Wasserwaage"],
+    "schritte": [
+      "Leiterregal nach Anleitung aufbauen.",
+      "Oben mit dem Kippschutz-Set an der Wand befestigen.",
+      "Kräuter in Tontöpfe umsetzen – schwere Töpfe unten, leichte oben.",
+      "Hell aufstellen, nicht direkt neben den Herd."
+    ],
+    "katzensicherheit": [
+      "Nur diese katzensicheren Kräuter – kein Schnittlauch, Knoblauch oder Bärlauch (Lauchgewächse sind giftig).",
+      "Keine Schneckenkörner oder Spritzmittel bei Kräutern aus dem Gartencenter – vorher umtopfen und abspülen.",
+      "Untersetzer verhindern, dass die Katze Gießwasser mit Düngerresten trinkt."
+    ],
+    "pflanzen": ["basilikum", "thymian", "rosmarin", "salbei"],
+    "freistehendHoeheCm": 120,
+    "kippschutz": "Oberste Sprosse mit Kippschutz-Winkel und Dübel an der Wand befestigen."
+  },
+  {
+    "id": "futterstation",
+    "titel": "Erhöhte Futterstation aus Massivholz",
+    "bereich": "Küche",
+    "kurz": "Rückenschonende Futterhöhe mit Edelstahlnäpfen – einfach abwischbar.",
+    "schwierigkeit": "leicht",
+    "zeit": "2 Stunden",
+    "material": [
+      { "name": "Buche-Leimholzbrett 60 × 30 × 1,8 cm (zuschneiden lassen: 1 × 45 × 25, 2 × 25 × 10)", "menge": "1 Stück", "preisEuro": 15 },
+      { "name": "Edelstahlnäpfe mit Rand (Ø 15 cm)", "menge": "2 Stück", "preisEuro": 12 },
+      { "name": "Holzleim wasserbasiert, lösemittelfrei", "menge": "1 Flasche", "preisEuro": 5 },
+      { "name": "Holzschrauben 4 × 40", "menge": "8 Stück", "preisEuro": 2 },
+      { "name": "Hartwachsöl speichelecht nach EN 71-3", "menge": "0,125 Liter", "preisEuro": 8 }
+    ],
+    "werkzeug": ["Lochsäge oder Stichsäge", "Akkuschrauber", "Schleifpapier 120/180"],
+    "schritte": [
+      "Zwei Löcher für die Näpfe in die Platte sägen (Napf muss mit dem Rand aufliegen).",
+      "Seitenteile verleimen und verschrauben.",
+      "Alle Kanten rund schleifen, ölen, 24 Stunden trocknen lassen.",
+      "Näpfe einsetzen."
+    ],
+    "katzensicherheit": [
+      "Edelstahl statt Kunststoff – keine Weichmacher, weniger Kinnakne.",
+      "Wassernapf getrennt vom Futter aufstellen; viele Katzen trinken dann mehr.",
+      "Schraubenköpfe versenken, damit sich niemand verletzt."
+    ]
+  },
+  {
+    "id": "kippschutz-nachruesten",
+    "titel": "Kippschutz für Regale und Schränke nachrüsten",
+    "bereich": "Wohnzimmer",
+    "kurz": "Die wichtigste 15-Minuten-Arbeit in jedem Katzenhaushalt.",
+    "schwierigkeit": "leicht",
+    "zeit": "15 Minuten pro Möbel",
+    "material": [
+      { "name": "Kippschutz-Set (Metallwinkel oder Gurt, Dübel, Schrauben)", "menge": "2 Sets", "preisEuro": 14 }
+    ],
+    "werkzeug": ["Bohrmaschine", "Akkuschrauber", "Leitungssucher"],
+    "schritte": [
+      "Wand mit Leitungssucher prüfen.",
+      "Winkel oben an der Möbelrückseite (in festes Holz, nicht in die Rückwand) schrauben.",
+      "Gegenstück an der Wand andübeln und verbinden.",
+      "Rütteltest: Das Möbel darf sich oben nicht nach vorne ziehen lassen."
+    ],
+    "katzensicherheit": [
+      "Jedes Möbel ab 90 cm Höhe oder schmaler Standfläche befestigen – Katzen springen oben auf.",
+      "Schwere Gegenstände nach unten räumen."
+    ]
+  },
+  {
+    "id": "pflanzenhocker",
+    "titel": "Kippsicherer Pflanzenhocker für große Palmen",
+    "bereich": "Wohnzimmer",
+    "kurz": "Niedriger, breiter Hocker mit schwerem Übertopf für eine Goldfruchtpalme.",
+    "schwierigkeit": "leicht",
+    "zeit": "1,5 Stunden",
+    "material": [
+      { "name": "Buche-Leimholzbrett 120 × 40 × 2,7 cm (zuschneiden lassen: 3 × 40 × 40)", "menge": "1 Stück", "preisEuro": 32 },
+      { "name": "Holzschrauben 5 × 50", "menge": "8 Stück", "preisEuro": 3 },
+      { "name": "Schwerer Keramik-Übertopf Ø 35 cm", "menge": "1 Stück", "preisEuro": 30 },
+      { "name": "Filzgleiter", "menge": "4 Stück", "preisEuro": 3 },
+      { "name": "Hartwachsöl speichelecht nach EN 71-3", "menge": "0,125 Liter", "preisEuro": 8 }
+    ],
+    "werkzeug": ["Akkuschrauber", "Schleifpapier 120/180"],
+    "schritte": [
+      "Zwei Seitenteile und Deckplatte zu einem 40 cm hohen Hocker verschrauben.",
+      "Schleifen, ölen, trocknen lassen.",
+      "Übertopf mittig aufstellen; die Palme im Kulturtopf hineinstellen.",
+      "Erde mit grobem Kokos-Mulch oder einem Gitter abdecken, damit nicht gebuddelt wird."
+    ],
+    "katzensicherheit": [
+      "Breite Standfläche (40 × 40 cm) und schwerer Topf – die Katze kann die Pflanze nicht umwerfen.",
+      "Auch katzensichere Pflanzen nicht düngen, kurz bevor die Katze knabbert: Dünger nur stark verdünnt.",
+      "Keine Kakaoschalen-Mulch verwenden."
+    ],
+    "pflanzen": ["goldfruchtpalme"]
+  },
+  {
+    "id": "balkon-hochbeet",
+    "titel": "Balkon-Hochbeet mit Erdbeeren und Ringelblumen",
+    "bereich": "Balkon",
+    "kurz": "80 cm hohes Pflanzbeet – nur katzensichere Pflanzen, keine Gifte.",
+    "schwierigkeit": "mittel",
+    "zeit": "4 Stunden",
+    "material": [
+      { "name": "Hochbeet-Bausatz Lärche unbehandelt (100 × 50 × 80 cm)", "menge": "1 Stück", "preisEuro": 90 },
+      { "name": "Teichfolie als Innenauskleidung", "menge": "2 m²", "preisEuro": 10 },
+      { "name": "Bio-Hochbeeterde", "menge": "200 Liter", "preisEuro": 40 },
+      { "name": "Erdbeerpflanzen", "menge": "6 Stück", "preisEuro": 12 },
+      { "name": "Ringelblumen-Samen", "menge": "1 Packung", "preisEuro": 2 }
+    ],
+    "werkzeug": ["Akkuschrauber", "Tacker für die Folie (außen, Klammern komplett versenkt)", "Schaufel"],
+    "schritte": [
+      "Bausatz zusammenschrauben.",
+      "Folie innen an den Seiten befestigen, Boden offen lassen (Wasserabfluss).",
+      "Mit Hochbeeterde füllen und angießen.",
+      "Erdbeeren in den Rand, Ringelblumen in die Mitte setzen.",
+      "Erde mit einem grobmaschigen Gitter abdecken, falls die Katze das Beet als Klo nutzt."
+    ],
+    "katzensicherheit": [
+      "Balkon nur mit Katzennetz freigeben.",
+      "Keine Schneckenkörner – Schnecken absammeln oder Schneckenkragen aus Metall verwenden.",
+      "Lärche unbehandelt lassen, keine Holzschutzlasur."
+    ],
+    "pflanzen": ["erdbeere", "ringelblume"],
+    "freistehendHoeheCm": 80
+  },
+  {
+    "id": "katzennetz-klemmstangen",
+    "titel": "Katzennetz ohne Bohren (Klemmstangen)",
+    "bereich": "Balkon",
+    "kurz": "Mietfreundlich: Teleskop-Klemmstangen zwischen Boden und Decke mit Katzenschutznetz.",
+    "schwierigkeit": "mittel",
+    "zeit": "3 Stunden",
+    "material": [
+      { "name": "Teleskop-Klemmstangen für Katzennetze", "menge": "3 Stück", "preisEuro": 90 },
+      { "name": "Katzenschutznetz mit Drahteinlage (3 × 4 m)", "menge": "1 Stück", "preisEuro": 45 },
+      { "name": "Kabelbinder-Set schwarz UV-beständig", "menge": "1 Packung", "preisEuro": 6 }
+    ],
+    "werkzeug": ["Seitenschneider", "Leiter", "Maßband"],
+    "schritte": [
+      "Stangen in maximal 1,5 m Abstand zwischen Boden und Balkondecke klemmen.",
+      "Netz oben beginnend mit Kabelbindern befestigen.",
+      "Netz unten so am Geländer befestigen, dass kein Spalt über 4 cm bleibt.",
+      "Kabelbinder-Enden bündig abschneiden und Reste sofort aufsammeln."
+    ],
+    "katzensicherheit": [
+      "Netz mit Drahteinlage verwenden – reine Kunststoffnetze werden durchgebissen.",
+      "Abgeschnittene Kabelbinder-Enden sind verschluckbar: vollständig aufsammeln.",
+      "Stangen jeden Monat nachspannen."
+    ],
+    "freistehendHoeheCm": 250,
+    "kippschutz": "Klemmstangen sind zwischen Boden und Decke verspannt; monatlich auf festen Sitz prüfen."
+  },
+  {
+    "id": "akzentwand",
+    "titel": "Akzentwand im Stil-Farbton streichen",
+    "bereich": "Wohnzimmer",
+    "kurz": "Eine Wand im Akzentton aus dem Makeover-Reiter – mit emissionsarmer Farbe.",
+    "schwierigkeit": "leicht",
+    "zeit": "1 Tag (inkl. Trocknen)",
+    "material": [
+      { "name": "Innen-Dispersionsfarbe lösemittelfrei, emissionsarm (Umweltzeichen)", "menge": "2,5 Liter", "preisEuro": 40 },
+      { "name": "Malerkrepp", "menge": "1 Rolle", "preisEuro": 5 },
+      { "name": "Abdeckfolie", "menge": "1 Rolle", "preisEuro": 4 }
+    ],
+    "werkzeug": ["Farbroller", "Pinsel", "Farbwanne", "Leiter"],
+    "schritte": [
+      "Wand reinigen, Ränder abkleben, Boden abdecken.",
+      "Ecken mit dem Pinsel vorstreichen.",
+      "Zweimal mit dem Roller streichen, dazwischen trocknen lassen.",
+      "Krepp entfernen, solange die Farbe noch leicht feucht ist."
+    ],
+    "katzensicherheit": [
+      "Katze während des Streichens und bis zum Trocknen aus dem Raum halten.",
+      "Gut lüften; Farbwanne und Pinsel nie offen stehen lassen.",
+      "Pfotenabdrücke in frischer Farbe: Pfoten sofort mit lauwarmem Wasser abwaschen."
+    ]
+  },
+  {
+    "id": "kuschelkiste",
+    "titel": "Kuschelhöhle aus einer Obstkiste",
+    "bereich": "Schlafzimmer",
+    "kurz": "Eine liegende Obstkiste wird zur Höhle mit Wolldecke – fast gratis.",
+    "schwierigkeit": "leicht",
+    "zeit": "45 Minuten",
+    "material": [
+      { "name": "Unbehandelte Obstkiste aus Holz", "menge": "1 Stück", "preisEuro": 6 },
+      { "name": "Wolldecke oder alter Pullover zum Auslegen", "menge": "1 Stück", "preisEuro": 0 },
+      { "name": "Filzgleiter", "menge": "4 Stück", "preisEuro": 3 }
+    ],
+    "werkzeug": ["Schleifpapier 120", "Zange"],
+    "schritte": [
+      "Kiste auf hervorstehende Nägel und Klammern prüfen und diese entfernen oder einschlagen.",
+      "Alle Kanten und Splitter abschleifen.",
+      "Kiste auf die Seite legen, Filzgleiter unten anbringen.",
+      "Decke einlegen, an einen ruhigen, erhöhten Ort stellen."
+    ],
+    "katzensicherheit": [
+      "Keine lackierten oder bedruckten Kisten verwenden.",
+      "Gestrickte Decken regelmäßig auf lose Fäden prüfen."
+    ]
+  }
+]

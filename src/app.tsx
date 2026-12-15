@@ -8,6 +8,7 @@ import { Beratung } from './reiter/Beratung';
 import { EigenePflanzen } from './reiter/EigenePflanzen';
 import { Anpflanzen } from './reiter/Anpflanzen';
 import { Fehlerschutz } from './komponenten/Fehlerschutz';
+import { Diy } from './reiter/Diy';
 import { Makeover } from './reiter/makeover/Makeover';
 
 const REITER = [
@@ -15,6 +16,7 @@ const REITER = [
   { id: 'eigene', titel: '➕ Eigene Pflanzen' },
   { id: 'anpflanzen', titel: '🌱 Selbst anpflanzen' },
   { id: 'makeover', titel: '🛋️ Makeover' },
+  { id: 'diy', titel: '🔨 DIY & Budget' },
 ] as const;
 type ReiterId = (typeof REITER)[number]['id'];
 
@@ -61,6 +63,7 @@ export function App() {
         {reiter === 'eigene' && <EigenePflanzen eigene={eigene} neuLaden={neuLaden} />}
         {reiter === 'anpflanzen' && <Anpflanzen />}
         {reiter === 'makeover' && <Makeover pflanzen={pflanzen} profil={profil ?? undefined} />}
+        {reiter === 'diy' && <Diy pflanzen={pflanzen} />}
         </Fehlerschutz>
       </main>
       <footer class="fuss">
