@@ -40,3 +40,17 @@ describe('bestimmeLicht', () => {
     expect(bestimmeLicht({ helligkeit: null, richtung: 'N', tageszeit: 'mittag', abstand: 'weit' }).stufe).toBe('schattig');
   });
 });
+
+import { maskeAuswerten } from '../src/lib/ki';
+describe('maskeAuswerten', () => {
+  it('berechnet Flächenanteil und Box', () => {
+    // 4x2-Bild, Pixel (1,0),(2,0),(2,1) gesetzt
+    const m = [0, 255, 255, 0, 0, 0, 255, 0];
+    const r = maskeAuswerten(m, 4, 2);
+    expect(r.anteil).toBeCloseTo(3 / 8);
+    expect(r.box).toEqual({ x: 0.25, y: 0, b: 0.5, h: 1 });
+  });
+  it('leere Maske liefert 0 statt NaN', () => {
+    expect(maskeAuswerten([0, 0], 2, 1).anteil).toBe(0);
+  });
+});

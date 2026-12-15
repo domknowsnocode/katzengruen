@@ -46,7 +46,7 @@ export function Beratung({ pflanzen }: { pflanzen: Pflanze[] }) {
     }
   }
 
-  const fensterAnteil = fenster.filter((f) => f.label === 'Fenster').reduce((s, f) => s + f.box.b * f.box.h, 0);
+  const fensterAnteil = fenster.filter((f) => f.label === 'Fenster').reduce((s, f) => s + f.anteil, 0);
   const ergebnis = bestimmeLicht({ helligkeit, richtung, tageszeit, abstand, fensterAnteil });
 
   const vorschlaege = useMemo(
@@ -78,7 +78,7 @@ export function Beratung({ pflanzen }: { pflanzen: Pflanze[] }) {
           <input type="file" accept="image/*" onChange={(e) => fotoGewaehlt((e.target as HTMLInputElement).files?.[0])} />
           {fehler && <div class="hinweis gefahr">{fehler}</div>}
           {foto && (
-            <KiErkennung foto={foto} labels={['window']} erkennungen={fenster} setErkennungen={setFenster} knopfText="Fenster im Foto suchen (KI)" />
+            <KiErkennung foto={foto} gesucht={['Fenster']} erkennungen={fenster} setErkennungen={setFenster} knopfText="Fenster im Foto suchen (KI)" />
           )}
           {helligkeit !== null && <p class="leise">Gemessene Foto-Helligkeit: {Math.round(helligkeit * 100)} %</p>}
         </section>

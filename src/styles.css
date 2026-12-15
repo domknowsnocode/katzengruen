@@ -92,7 +92,7 @@ label.zeile input { width: auto; min-height: 0; }
 .fotofeld { position: relative; border-radius: 10px; overflow: hidden; background: #ddd; }
 .fotofeld img { display: block; width: 100%; }
 .fotofeld .box { position: absolute; border: 2px solid var(--akzent); border-radius: 4px; }
-.fotofeld .box span { position: absolute; top: -1.4em; left: 0; background: var(--akzent); color: #fff; font-size: 0.75rem; padding: 0 0.3rem; border-radius: 4px; white-space: nowrap; }
+.fotofeld .box span { position: absolute; top: 2px; left: 2px; max-width: calc(100% - 4px); overflow: hidden; background: var(--akzent); color: #fff; font-size: 0.75rem; padding: 0 0.3rem; border-radius: 4px; white-space: nowrap; }
 
 .dialog-hg { position: fixed; inset: 0; background: rgba(20, 30, 25, 0.55); display: grid; place-items: center; z-index: 100; padding: 1rem; }
 .dialog { background: var(--papier); border-radius: var(--radius); padding: 1.25rem; max-width: 520px; width: 100%; max-height: 90vh; overflow: auto; }
