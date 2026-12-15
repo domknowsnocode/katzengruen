@@ -1,0 +1,4922 @@
+{
+ "quelle": "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+ "abgerufen": "2026-12-15",
+ "hinweis": "Schnappschuss der ASPCA-Liste (Katzen) zur automatischen Gegenpruefung von src/daten/pflanzen.json",
+ "eintraege": {
+  "adam-and-eve": {
+   "einstufung": "giftig",
+   "name": "Adam-and-Eve (Arum, Lord-and-Ladies, Wake Robin, Starch Root, Bobbins, Cuckoo Plant)",
+   "botanisch": "Arum maculatum"
+  },
+  "african-wonder-tree": {
+   "einstufung": "giftig",
+   "name": "African Wonder Tree ()",
+   "botanisch": "Ricinus communis"
+  },
+  "alocasia": {
+   "einstufung": "giftig",
+   "name": "Alocasia (Elephant's Ear)",
+   "botanisch": "Alocasia spp."
+  },
+  "aloe": {
+   "einstufung": "giftig",
+   "name": "Aloe ()",
+   "botanisch": "Aloe vera"
+  },
+  "amaryllis": {
+   "einstufung": "giftig",
+   "name": "Amaryllis (Many, including: Belladonna lily, Saint Joseph lily, Cape Belladonna, Naked Lady)",
+   "botanisch": "Amaryllis spp."
+  },
+  "ambrosia-mexicana": {
+   "einstufung": "giftig",
+   "name": "Ambrosia Mexicana (Jerusalem Oak, Feather Geranium)",
+   "botanisch": "Chenopodium botrys"
+  },
+  "american-bittersweet": {
+   "einstufung": "giftig",
+   "name": "American Bittersweet (Bittersweet, Waxwork, Shrubby Bittersweet, False Bittersweet, Climbing Bittersweet)",
+   "botanisch": "Celastrus scandens"
+  },
+  "american-holly": {
+   "einstufung": "giftig",
+   "name": "American Holly (English Holly, European Holly, Oregon Holly, Inkberry, Winterberry)",
+   "botanisch": "Ilex opaca"
+  },
+  "american-mandrake": {
+   "einstufung": "giftig",
+   "name": "American Mandrake (Mayapple, Indian Apple Root, Umbrella Leaf, Wild Lemon, Hog Apple, Duck's Foot, Raccoonberry)",
+   "botanisch": "Podophyllum peltatum"
+  },
+  "american-yew": {
+   "einstufung": "giftig",
+   "name": "American Yew (Canada Yew, Canadian Yew)",
+   "botanisch": "Taxus canadensus"
+  },
+  "andromeda-japonica": {
+   "einstufung": "giftig",
+   "name": "Andromeda Japonica (Pieris, Lily-of-the-Valley Bush)",
+   "botanisch": "Pieris japonica"
+  },
+  "angelica-tree": {
+   "einstufung": "giftig",
+   "name": "Angelica Tree (Hercules' Club, Devil's Walking Stick, Prickly Ash, Prickly Elder)",
+   "botanisch": "Aralia spinosa"
+  },
+  "apple": {
+   "einstufung": "giftig",
+   "name": "Apple (Includes crabapples)",
+   "botanisch": "Malus sylvestrus"
+  },
+  "apricot": {
+   "einstufung": "giftig",
+   "name": "Apricot (Group also includes Plum, Peach, Cherry)",
+   "botanisch": "Prunus armeniaca"
+  },
+  "arrow-head-vine": {
+   "einstufung": "giftig",
+   "name": "Arrow-Head Vine (Nephthytis, Green Gold Naphthysis, African Evergreen, Trileaf Wonder)",
+   "botanisch": "Syngonium podophyllum"
+  },
+  "arum": {
+   "einstufung": "giftig",
+   "name": "Arum (Cuckoo-pint, Lord-and-Ladies, Adam-and-Eve, Starch Root, Bobbins, Wake Robin)",
+   "botanisch": "Arum maculatum"
+  },
+  "arum-lily": {
+   "einstufung": "giftig",
+   "name": "Arum Lily (Calla Lily, Pig Lily, White Arum, Trumpet Lily, Florist's Calla, Garden Calla)",
+   "botanisch": "Zantedeschia aethiopica"
+  },
+  "asian-lily": {
+   "einstufung": "giftig",
+   "name": "Asian Lily (Asiatic Lily)",
+   "botanisch": "Lilium asiatica"
+  },
+  "asparagus-fern": {
+   "einstufung": "giftig",
+   "name": "Asparagus Fern (Asparagus, Emerald Feather, Emerald Fern, Sprengeri Fern, Plumosa Fern, Lace Fern, Racemose Asparagus, Shatavari)",
+   "botanisch": "Asparagus densiflorus cv sprengeri"
+  },
+  "australian-ivy-palm": {
+   "einstufung": "giftig",
+   "name": "Australian Ivy Palm (Schefflera, Umbrella Tree, Octopus Tree, Starleaf)",
+   "botanisch": "Brassaia actinophylla"
+  },
+  "autumn-crocus": {
+   "einstufung": "giftig",
+   "name": "Autumn Crocus (Meadow Saffron)",
+   "botanisch": "Colchicum autumnale"
+  },
+  "azalea": {
+   "einstufung": "giftig",
+   "name": "Azalea (Rosebay, Rhododendron)",
+   "botanisch": "Rhododendron spp"
+  },
+  "baby-doll-ti-plant": {
+   "einstufung": "giftig",
+   "name": "Baby Doll Ti Plant (Ti-Plant, Good-Luck Plant, Hawaiian Ti Plant)",
+   "botanisch": "Cordyline terminalis"
+  },
+  "barbados-aloe": {
+   "einstufung": "giftig",
+   "name": "Barbados Aloe (Medicine Plant, True Aloe)",
+   "botanisch": "Aloe barbadensis"
+  },
+  "barbados-lily": {
+   "einstufung": "giftig",
+   "name": "Barbados Lily (Amaryllis, Fire Lily, Lily of the Palace, Ridderstjerne)",
+   "botanisch": "Hippeastrum spp."
+  },
+  "barbados-pride": {
+   "einstufung": "giftig",
+   "name": "Barbados Pride (Peacock Flower, Dwarf Poinciana)",
+   "botanisch": "Caesalpinia pulcherrima"
+  },
+  "barbados-pride-2": {
+   "einstufung": "giftig",
+   "name": "Barbados Pride 2 (Bird of Paradise, Poinciana, Brazilwood)",
+   "botanisch": "Poinciana gilliesii"
+  },
+  "bay-laurel": {
+   "einstufung": "giftig",
+   "name": "Bay Laurel (Sweet Bag, Bay Tree, Tree Laurel, Laurel Tree, Laurel)",
+   "botanisch": "Laurus nobilis"
+  },
+  "bead-tree": {
+   "einstufung": "giftig",
+   "name": "Bead Tree (China Ball Tree, Paradise Tree, Persian Lilac, White Cedar, Japanese Bead Tree, Texas Umbrella Tree, Pride-of-India, Chinaberry Tree)",
+   "botanisch": "Melia azedarach"
+  },
+  "begonia": {
+   "einstufung": "giftig",
+   "name": "Begonia (Over 1,000 species and 10,000 hybrids)",
+   "botanisch": "Begonia spp."
+  },
+  "bergamot-orange": {
+   "einstufung": "giftig",
+   "name": "Bergamot Orange (Bergamot, Citrus bergamia)",
+   "botanisch": "Citrus Aurantium"
+  },
+  "bird-paradise": {
+   "einstufung": "giftig",
+   "name": "Bird of Paradise (Peacock Flower, Barbados Pride, Poinciana, Pride of Barbados)",
+   "botanisch": "Caesalpinia gilliesii"
+  },
+  "bird-paradise-2": {
+   "einstufung": "giftig",
+   "name": "Bird of Paradise 2 (Peacock Flower, Barbados Pride, Poinciana, Pride of Barbados)",
+   "botanisch": "Poinciana gilliesii"
+  },
+  "bird-paradise-flower": {
+   "einstufung": "giftig",
+   "name": "Bird of Paradise Flower (Crane Flower, Bird's Tongue Flower)",
+   "botanisch": "Strelitzia reginae"
+  },
+  "birds-tongue-flower": {
+   "einstufung": "giftig",
+   "name": "Bird's Tongue Flower (Bird of Paradise Flower, Crane Flower)",
+   "botanisch": "Strelitzia reginae"
+  },
+  "bishops-weed": {
+   "einstufung": "giftig",
+   "name": "Bishop’s Weed (Greater Ammi, False Queen Anne's Lace)",
+   "botanisch": "Ammi majus"
+  },
+  "bitter-root": {
+   "einstufung": "giftig",
+   "name": "Bitter Root (Dogbane Hemp, Indian Hemp)",
+   "botanisch": "Apocynum androsaemifolium"
+  },
+  "black-calla": {
+   "einstufung": "giftig",
+   "name": "Black Calla (Solomon's Lily, Wild Calla, Wild Arum)",
+   "botanisch": "Arum palestinum"
+  },
+  "black-cherry": {
+   "einstufung": "giftig",
+   "name": "Black Cherry ()",
+   "botanisch": "Prunus serotina"
+  },
+  "black-laurel": {
+   "einstufung": "giftig",
+   "name": "Black Laurel (Dog Hobble, Dog Laurel, Fetter Bush, Sierra Laurel)",
+   "botanisch": "Leucothoe spp."
+  },
+  "black-nightshade": {
+   "einstufung": "giftig",
+   "name": "Black Nightshade (Nightshade, Deadly Nightshade)",
+   "botanisch": "Solanum nigrum"
+  },
+  "bobbins": {
+   "einstufung": "giftig",
+   "name": "Bobbins (Arum, Lord-and-Ladies, Adam-and-Eve, Starch Root, Wake Robin, Cuckoo Plant)",
+   "botanisch": "Arum maculatum"
+  },
+  "bog-laurel": {
+   "einstufung": "giftig",
+   "name": "Bog Laurel (Pale Laurel, Bog Kalmia)",
+   "botanisch": "Kalmia poliifolia"
+  },
+  "borage": {
+   "einstufung": "giftig",
+   "name": "Borage (Starflower)",
+   "botanisch": "Borage officinalis"
+  },
+  "boxwood": {
+   "einstufung": "giftig",
+   "name": "Boxwood ()",
+   "botanisch": "Buxus spp."
+  },
+  "branching-ivy": {
+   "einstufung": "giftig",
+   "name": "Branching Ivy (English Ivy, Glacier Ivy, Needlepoint Ivy, Sweetheart Ivy, California Ivy)",
+   "botanisch": "Hedera helix"
+  },
+  "brazilwood": {
+   "einstufung": "giftig",
+   "name": "Brazilwood (Bird of Paradise, Poinciana, Barbados Pride)",
+   "botanisch": "Poinciana gilliesii"
+  },
+  "bread-and-butter-plant": {
+   "einstufung": "giftig",
+   "name": "Bread and Butter Plant (Indian Borage, Spanish Thyme, Coleus, Maratha, Militini, East Indian Thyme)",
+   "botanisch": "Coleus ampoinicus"
+  },
+  "brunfelsia": {
+   "einstufung": "giftig",
+   "name": "Brunfelsia (Yesterday, Today, Tomorrow, Kiss-Me-Quick, Lady-of-the-Night, Fransiscan Rain Tree)",
+   "botanisch": "Brunfelsia species"
+  },
+  "buckeye": {
+   "einstufung": "giftig",
+   "name": "Buckeye (Horse Chestnut)",
+   "botanisch": "Aesculus spp"
+  },
+  "buckwheat": {
+   "einstufung": "giftig",
+   "name": "Buckwheat ()",
+   "botanisch": "Fagopyrum spp."
+  },
+  "buddhist-pine": {
+   "einstufung": "giftig",
+   "name": "Buddhist Pine (Yew Pine, Japanese Yew, Southern Yew, Podocarpus)",
+   "botanisch": "Podocarpus macrophylla"
+  },
+  "burning-bush": {
+   "einstufung": "giftig",
+   "name": "Burning Bush (Wahoo, Spindle Tree)",
+   "botanisch": "Euonymus atropurpurea"
+  },
+  "buttercup": {
+   "einstufung": "giftig",
+   "name": "Buttercup (Butter Cress, Figwort)",
+   "botanisch": "Ranunculus spp."
+  },
+  "butterfly-iris": {
+   "einstufung": "giftig",
+   "name": "Butterfly Iris (Spuria Iris)",
+   "botanisch": "Iris spuria"
+  },
+  "caladium": {
+   "einstufung": "giftig",
+   "name": "Caladium (Malanga, Elephant's Ears, Stoplight, Seagull, Mother-in-law Plant, Pink Cloud, Texas Wonder, Angel-Wings, Exposition, Candidum, Fancy-leaved Caladium)",
+   "botanisch": "Caladium hortulanum"
+  },
+  "calamondin-orange": {
+   "einstufung": "giftig",
+   "name": "Calamondin Orange ()",
+   "botanisch": "Citrus mitis"
+  },
+  "california-ivy": {
+   "einstufung": "giftig",
+   "name": "California Ivy (Branching Ivy, Glacier Ivy, Needlepoint Ivy, Sweetheart Ivy, English Ivy)",
+   "botanisch": "Hedera helix"
+  },
+  "calla-lily": {
+   "einstufung": "giftig",
+   "name": "Calla Lily (Calla Lily, Pig Lily, White Arum, Trumpet Lily, Florist's Calla, Garden Calla, Arum Lily)",
+   "botanisch": "Zantedeschia aethiopica"
+  },
+  "cape-jasmine": {
+   "einstufung": "giftig",
+   "name": "Cape Jasmine (Gardenia)",
+   "botanisch": "Gardenia jasminoides"
+  },
+  "caraway": {
+   "einstufung": "giftig",
+   "name": "Caraway (Meridian Fennel, Persian Cumin)",
+   "botanisch": "Carum carvi"
+  },
+  "cardboard-cycad": {
+   "einstufung": "giftig",
+   "name": "Cardboard Cycad ()",
+   "botanisch": "Zamia furfuracea"
+  },
+  "cardboard-palm": {
+   "einstufung": "giftig",
+   "name": "Cardboard Palm (cycads and zamias)",
+   "botanisch": "Zamia spp."
+  },
+  "cardinal-flower": {
+   "einstufung": "giftig",
+   "name": "Cardinal Flower (Lobelia, Indian Pink)",
+   "botanisch": "Lobelia cardinalis"
+  },
+  "carnation": {
+   "einstufung": "giftig",
+   "name": "Carnation (Pinks, Wild Carnation, Sweet William)",
+   "botanisch": "Dianthus caryophyllus"
+  },
+  "castor-bean-plant": {
+   "einstufung": "giftig",
+   "name": "Castor Bean Plant (Castor Oil Plant, Mole Bean Plant, African Wonder Tree, Castor Bean)",
+   "botanisch": "Ricinus communis"
+  },
+  "catnip": {
+   "einstufung": "giftig",
+   "name": "Catnip (Catswort, Catmint)",
+   "botanisch": "Nepeta cataria"
+  },
+  "ceriman": {
+   "einstufung": "giftig",
+   "name": "Ceriman (Cutleaf Philodendron, Hurricane Plant, Swiss Cheese Plant, Mexican Breadfruit)",
+   "botanisch": "Monstera deliciosa"
+  },
+  "chamomile": {
+   "einstufung": "giftig",
+   "name": "Chamomile (Manzanilla, Garden Chamomile, Roman Chamomile, True Chamomile, Corn Feverfew, Barnyard Daisy, Ground-apple, Turkey-weed)",
+   "botanisch": "Anthemis nobilis"
+  },
+  "chandelier-plant": {
+   "einstufung": "giftig",
+   "name": "Chandelier Plant (Mother-In-Law-Plant, Kalanchoe, Devils Backbone, Mother of Millions)",
+   "botanisch": "Kalanchoe tubiflora"
+  },
+  "charming-dieffenbachia": {
+   "einstufung": "giftig",
+   "name": "Charming Dieffenbachia ()",
+   "botanisch": "Dieffenbachia amoena"
+  },
+  "cherry": {
+   "einstufung": "giftig",
+   "name": "Cherry ()",
+   "botanisch": "Prunus spp."
+  },
+  "chinaberry-tree": {
+   "einstufung": "giftig",
+   "name": "Chinaberry Tree (Bead Tree, China Ball Tree, Paradise Tree, Persian Lilac, White Cedar, Japanese Bead Tree, Texas Umbrella Tree, Pride-of-India)",
+   "botanisch": "Melia azedarach"
+  },
+  "chinese-evergreen": {
+   "einstufung": "giftig",
+   "name": "Chinese Evergreen ()",
+   "botanisch": "Aglaonema modestum"
+  },
+  "chinese-jade": {
+   "einstufung": "giftig",
+   "name": "Chinese Jade (Silver Jade Plant, Silver Dollar)",
+   "botanisch": "Crassula arborescens"
+  },
+  "chives": {
+   "einstufung": "giftig",
+   "name": "Chives ()",
+   "botanisch": "Allium schoenoprasum"
+  },
+  "choke-cherry": {
+   "einstufung": "giftig",
+   "name": "Choke Cherry ()",
+   "botanisch": "Prunus virginiana"
+  },
+  "christmas-rose": {
+   "einstufung": "giftig",
+   "name": "Christmas Rose (Hellebore, Lenten Rose, Easter Rose)",
+   "botanisch": "Helleborus niger"
+  },
+  "chrysanthemum": {
+   "einstufung": "giftig",
+   "name": "Chrysanthemum (Daisy, Mum; many varieties)",
+   "botanisch": "Chrysanthemum spp."
+  },
+  "clematis": {
+   "einstufung": "giftig",
+   "name": "Clematis (Virgin’s Bower, Leatherflower)",
+   "botanisch": "Clematis spp."
+  },
+  "climbing-bittersweet": {
+   "einstufung": "giftig",
+   "name": "Climbing Bittersweet (Bittersweet, Waxwork, Shrubby Bittersweet, False Bittersweet, Climbing Bittersweet, American Bittersweet)",
+   "botanisch": "Celastrus scandens"
+  },
+  "climbing-lily": {
+   "einstufung": "giftig",
+   "name": "Climbing Lily (Gloriosa Lily, Glory Lily, Superb Lily)",
+   "botanisch": "Gloriosa superba"
+  },
+  "climbing-nightshade": {
+   "einstufung": "giftig",
+   "name": "Climbing Nightshade (European Bittersweet, Deadly Nightshade, Violet Bloom, Blue Nightshade, Soda Apple, Poisonous Nightshade, Felonwort, Devil's Apple, Scarlet Berry, Woody Nightshade, Blue Blindweed)",
+   "botanisch": "Solanum dulcamara"
+  },
+  "clivia-lily": {
+   "einstufung": "giftig",
+   "name": "Clivia Lily (Kaffir Lily, Clivies, Caffre Lily, Cape Clivia, Klivia)",
+   "botanisch": "Clivia spp."
+  },
+  "clusia-rosea": {
+   "einstufung": "giftig",
+   "name": "Clusia Rosea (Clusia)",
+   "botanisch": "Clusia major"
+  },
+  "coffee-tree": {
+   "einstufung": "giftig",
+   "name": "Coffee Tree (Wild Coffee, Geranium-Leaf Aralia)",
+   "botanisch": "Polyscias guilfoylei"
+  },
+  "coleus": {
+   "einstufung": "giftig",
+   "name": "Coleus (Indian Borage, Bread and Butter Plant, Spanish Thyme, East Indian Thyme, Stinging Thyme, Country Boarage; many others)",
+   "botanisch": "Coleus ampoinicus"
+  },
+  "common-privet": {
+   "einstufung": "giftig",
+   "name": "Common Privet (Privet, Amur, Wax-leaf)",
+   "botanisch": "Ligustrum vulgare"
+  },
+  "coontie-palm": {
+   "einstufung": "giftig",
+   "name": "Coontie Palm (Sago Palm, Cardboard Palm, cycads and zamias)",
+   "botanisch": "Zamia pumila"
+  },
+  "copperleaf": {
+   "einstufung": "giftig",
+   "name": "Copperleaf (Firestorm, match-me-if-you-can)",
+   "botanisch": "Acalypha godseffiana"
+  },
+  "cordatum": {
+   "einstufung": "giftig",
+   "name": "Cordatum (Fiddle-Leaf, Horsehead Philodendron, Heartleaf Philodendron, Panda Plant, Split Leaf Philodendron, Fruit Salad Plant, Red Emerald, Red Princess, Saddle Leaf)",
+   "botanisch": "Philodendron oxycardium"
+  },
+  "corn-plant": {
+   "einstufung": "giftig",
+   "name": "Corn Plant (Corn Plant, Cornstalk Plant, Dracaena, Dragon Tree, Ribbon Plant)",
+   "botanisch": "Dracaena fragrans"
+  },
+  "cornstalk-plant": {
+   "einstufung": "giftig",
+   "name": "Cornstalk Plant (Corn Plant, Dracaena, Dragon Tree, Ribbon Plant)",
+   "botanisch": "Dracaena fragrans"
+  },
+  "cow-parsnip": {
+   "einstufung": "giftig",
+   "name": "Cow parsnip (Giant Hogweed)",
+   "botanisch": "Heracleum maximum"
+  },
+  "cowbane": {
+   "einstufung": "giftig",
+   "name": "Cowbane (Water Hemlock, Poison Parsnip)",
+   "botanisch": "Cicuta species"
+  },
+  "cuckoo-pint": {
+   "einstufung": "giftig",
+   "name": "Cuckoo-pint (Arum, Lord-and-Ladies, Adam-and-Eve, Starch Root, Bobbins, Wake Robin)",
+   "botanisch": "Arum maculatum"
+  },
+  "cutleaf-philodendron": {
+   "einstufung": "giftig",
+   "name": "Cutleaf Philodendron (Hurricane Plant, Swiss Cheese Plant, Ceriman, Mexican Breadfruit, Split-leaf Philodendron, Window Leaf Plant)",
+   "botanisch": "Monstera deliciosa"
+  },
+  "cycads": {
+   "einstufung": "giftig",
+   "name": "Cycads (Sago Palm, Fern Palm)",
+   "botanisch": "Cycas and Zamia species"
+  },
+  "cyclamen": {
+   "einstufung": "giftig",
+   "name": "Cyclamen (Sowbread)",
+   "botanisch": "Cyclamen spp"
+  },
+  "daffodil": {
+   "einstufung": "giftig",
+   "name": "Daffodil (Narcissus, Jonquil, Paper White)",
+   "botanisch": "Narcissus spp"
+  },
+  "dahlia": {
+   "einstufung": "giftig",
+   "name": "Dahlia (Many varieties)",
+   "botanisch": "Dahlia species"
+  },
+  "daisy": {
+   "einstufung": "giftig",
+   "name": "Daisy (Chrysanthemum, Mum)",
+   "botanisch": "Chrysanthemum species"
+  },
+  "day-lilies-many-varieties": {
+   "einstufung": "giftig",
+   "name": "Day Lilies (many varieties) ()",
+   "botanisch": "Hemerocallis spp."
+  },
+  "deadly-nightshade": {
+   "einstufung": "giftig",
+   "name": "Deadly Nightshade (Nightshade, Black Nightshade, European Bittersweet, Climbing Nightshade)",
+   "botanisch": "Solanum spp"
+  },
+  "desert-azalea": {
+   "einstufung": "giftig",
+   "name": "Desert Azalea (Desert Rose, Mock Azalea, Sabi Star, Impala Lily, Kudu Lily)",
+   "botanisch": "Adenium obesum"
+  },
+  "desert-rose": {
+   "einstufung": "giftig",
+   "name": "Desert Rose (Desert Azalea, Impala Lily, Kudu Lily, Mock Azalea, Sabi Star)",
+   "botanisch": "Adenium obesum"
+  },
+  "devils-backbone": {
+   "einstufung": "giftig",
+   "name": "Devil's Backbone (Mother-In-Law-Plant, Kalanchoe, Chandelier Plant, Mother of Millions)",
+   "botanisch": "Kalanchoe tubiflora"
+  },
+  "devils-ivy": {
+   "einstufung": "giftig",
+   "name": "Devils Ivy (Pothos, Golden Pothos, Taro Vine, Ivy Arum)",
+   "botanisch": "Epipremnum aureum"
+  },
+  "dieffenbachia": {
+   "einstufung": "giftig",
+   "name": "Dieffenbachia (Charming Dieffenbachia, Giant Dumb Cane, Tropic Snow, Dumbcane, Exotica, Spotted Dumb Cane, Exotica Perfection)",
+   "botanisch": "Dieffenbachia"
+  },
+  "dock": {
+   "einstufung": "giftig",
+   "name": "Dock (Sorrel)",
+   "botanisch": "Rumex sp."
+  },
+  "dog-daisy": {
+   "einstufung": "giftig",
+   "name": "Dog Daisy (Dog Fennel)",
+   "botanisch": "Achillea millefolium"
+  },
+  "dog-hobble": {
+   "einstufung": "giftig",
+   "name": "Dog Hobble (Dog Laurel, Fetter Bush, Black Laurel)",
+   "botanisch": "Leucothoe sp."
+  },
+  "dogbane-hemp": {
+   "einstufung": "giftig",
+   "name": "Dogbane Hemp (Bitterroot, Indian Hemp)",
+   "botanisch": "Apocynum spp."
+  },
+  "dracaena": {
+   "einstufung": "giftig",
+   "name": "Dracaena (Corn Plant, Cornstalk Plant, Dragon Tree, Ribbon Plant)",
+   "botanisch": "Dracaena spp."
+  },
+  "dumbcane": {
+   "einstufung": "giftig",
+   "name": "Dumbcane (Charming Dieffenbachia, Giant Dumb Cane, Tropic Snow, Exotica, Spotted Dumb Cane, Exotica Perfection, Dieffenbachia)",
+   "botanisch": "Dieffenbachia"
+  },
+  "dwarf-poinciana": {
+   "einstufung": "giftig",
+   "name": "Dwarf Poinciana (Barbados Pride, Peacock Flower)",
+   "botanisch": "Caesalpinia pulcherrima"
+  },
+  "easter-lily": {
+   "einstufung": "giftig",
+   "name": "Easter Lily ()",
+   "botanisch": "Lilium longiflorum"
+  },
+  "easter-rose": {
+   "einstufung": "giftig",
+   "name": "Easter Rose (Hellebore, Christmas Rose, Lenten Rose)",
+   "botanisch": "Helleborus niger"
+  },
+  "eastern-star": {
+   "einstufung": "giftig",
+   "name": "Eastern Star ()",
+   "botanisch": "Dianthus spp."
+  },
+  "elephant-ears-caladium-hortulanum": {
+   "einstufung": "giftig",
+   "name": "Elephant Ears (Caladium hortulanum) (Caladium, Taro, Pai, Ape, Cape, Via, Via sori, Malanga)",
+   "botanisch": "Caladium hortulanum"
+  },
+  "elephant-ears-colocasia-esculenta": {
+   "einstufung": "giftig",
+   "name": "Elephant Ears (Colocasia esculenta) (Caladium, Malanga)",
+   "botanisch": "Colocasia esculenta"
+  },
+  "elephant-ear-begonia": {
+   "einstufung": "giftig",
+   "name": "Elephant-Ear Begonia ()",
+   "botanisch": "Begonia scharfii"
+  },
+  "emerald-feather": {
+   "einstufung": "giftig",
+   "name": "Emerald Feather (Emerald Fern, Asparagus, Asparagus fern, Sprengeri fern, Plumosa fern, Lace fern, Racemose asparagus, Shatavari)",
+   "botanisch": "Asparagus densiflorus"
+  },
+  "english-holly": {
+   "einstufung": "giftig",
+   "name": "English Holly (European Holly, Oregon Holly, Inkberry, Winterberry, American Holly)",
+   "botanisch": "Ilex aquifolium"
+  },
+  "english-ivy": {
+   "einstufung": "giftig",
+   "name": "English Ivy (Branching Ivy, Glacier Ivy, Needlepoint Ivy, Sweetheart Ivy, California Ivy)",
+   "botanisch": "Hedera helix"
+  },
+  "english-yew": {
+   "einstufung": "giftig",
+   "name": "English Yew (Western Yew, Pacific Yew, Japanese Yew, Anglo-Japanese Yew)",
+   "botanisch": "Taxus baccata"
+  },
+  "epazote": {
+   "einstufung": "giftig",
+   "name": "Epazote (Wormseed, Jusuit's Tea, Mexican Tea, Paico)",
+   "botanisch": "Chenopodium ambrosioides"
+  },
+  "eucalyptus": {
+   "einstufung": "giftig",
+   "name": "Eucalyptus (Many cultivars)",
+   "botanisch": "Eucalyptus species"
+  },
+  "european-bittersweet": {
+   "einstufung": "giftig",
+   "name": "European Bittersweet (Climbing Nightshade, Deadly Nightshade)",
+   "botanisch": "Solanum dulcamara"
+  },
+  "european-holly": {
+   "einstufung": "giftig",
+   "name": "European Holly (European Holly, Oregon Holly, Inkberry, Winterberry, American Holly, English Holly)",
+   "botanisch": "Ilex aquifolium"
+  },
+  "exotica": {
+   "einstufung": "giftig",
+   "name": "Exotica (Charming Dieffenbachia, Giant Dumb Cane, Tropic Snow, Dumbcane, Spotted Dumb Cane, Exotica Perfection, Dieffenbachia)",
+   "botanisch": "Dieffenbachia amoena"
+  },
+  "false-bittersweet": {
+   "einstufung": "giftig",
+   "name": "False Bittersweet (American Bittersweet)",
+   "botanisch": "Celastrus scandens"
+  },
+  "false-queen-annes-lace": {
+   "einstufung": "giftig",
+   "name": "False Queen Anne’s Lace (Bishop's Weed, Greater Ammi)",
+   "botanisch": "Ammi majus"
+  },
+  "feather-geranium": {
+   "einstufung": "giftig",
+   "name": "Feather Geranium (Jerusalem Oak, Ambrosia Mexicana)",
+   "botanisch": "Ambrosia mexicana"
+  },
+  "fern-palm": {
+   "einstufung": "giftig",
+   "name": "Fern Palm (Sago Palm, Cycads)",
+   "botanisch": "Zamia spp."
+  },
+  "fetter-bush": {
+   "einstufung": "giftig",
+   "name": "Fetter Bush (Dog Laurel, Dog Hobble, Black Laurel)",
+   "botanisch": "Leucothoe spp."
+  },
+  "fetterbush": {
+   "einstufung": "giftig",
+   "name": "Fetterbush (Staggerberry, Maleberry)",
+   "botanisch": "Lyonia spp."
+  },
+  "fiddle-leaf": {
+   "einstufung": "giftig",
+   "name": "Fiddle-Leaf (Horsehead Philodendron, Cordatum, Heartleaf Philodendron, Panda Plant, Split Leaf Philodendron, Fruit Salad Plant, Red Emerald, Red Princess, Saddle Leaf)",
+   "botanisch": "Philodendron bipennifolium"
+  },
+  "fig": {
+   "einstufung": "giftig",
+   "name": "Fig (Weeping Fig, Indian Rubber Plant)",
+   "botanisch": "Ficus benjamina"
+  },
+  "figwort": {
+   "einstufung": "giftig",
+   "name": "Figwort (Buttercup, Butter Cress, Burwort, Crowfoot burwort)",
+   "botanisch": "Ranunculus acris"
+  },
+  "fire-lily": {
+   "einstufung": "giftig",
+   "name": "Fire Lily (Amaryllis, Barbados Lily, Lily of the Palace, Ridderstjerne)",
+   "botanisch": "Hippeastrum spp."
+  },
+  "flag": {
+   "einstufung": "giftig",
+   "name": "Flag (Iris, Snake Lily, Water Flag)",
+   "botanisch": "Iris species"
+  },
+  "flamingo-flower": {
+   "einstufung": "giftig",
+   "name": "Flamingo Flower (Flamingo Lily, Tail Flower, Oilcloth Flower, Pigtail Plant, Painter's Pallet)",
+   "botanisch": "Anthurium scherzeranum"
+  },
+  "fleabane": {
+   "einstufung": "giftig",
+   "name": "Fleabane (Showy Daisy, Horseweed, Seaside Daisy)",
+   "botanisch": "Erigeron speciosus"
+  },
+  "florida-beauty": {
+   "einstufung": "giftig",
+   "name": "Florida Beauty (Gold Dust Dracaena, Spotted Dracaena)",
+   "botanisch": "Dracaena surculosa"
+  },
+  "florists-calla": {
+   "einstufung": "giftig",
+   "name": "Florist's Calla (Calla Lily, Pig Lily, White Arum, Trumpet Lily, Arum Lily, Garden Calla, Arum Lily)",
+   "botanisch": "Zantedeschia aethiopica"
+  },
+  "foxglove": {
+   "einstufung": "giftig",
+   "name": "Foxglove ()",
+   "botanisch": "Digitalis purpurea"
+  },
+  "foxtail": {
+   "einstufung": "giftig",
+   "name": "Foxtail (Bristly copperleaf, chenille, red hot cat's tail, red cattail, cat's tail)",
+   "botanisch": "Acalypha hispida"
+  },
+  "franciscan-rain-tree": {
+   "einstufung": "giftig",
+   "name": "Franciscan Rain Tree (Yesterday, Today, Tomorrow, Lady-of-the-Night, Morning-Noon-and-Night, Kiss-Me-Quick)",
+   "botanisch": "Brunfelsia species"
+  },
+  "garden-calla": {
+   "einstufung": "giftig",
+   "name": "Garden Calla (Calla Lily, Pig Lily, White Arum, Trumpet Lily, Florist's Calla, Arum Lily)",
+   "botanisch": "Zantedeschia aethiopica"
+  },
+  "garden-chamomile": {
+   "einstufung": "giftig",
+   "name": "Garden Chamomile (Chamomile, Ground Apple, Roman Chamomile)",
+   "botanisch": "Anthemis nobilis"
+  },
+  "garden-hyacinth": {
+   "einstufung": "giftig",
+   "name": "Garden Hyacinth (Hyacinth)",
+   "botanisch": "Hyacinthus orientalis"
+  },
+  "gardenia": {
+   "einstufung": "giftig",
+   "name": "Gardenia (Cape Jasmine)",
+   "botanisch": "Gardenia jasminoides"
+  },
+  "garlic": {
+   "einstufung": "giftig",
+   "name": "Garlic (Stinking Rose, Rustic Treacle, Camphor of the Poor, Nectar of the Gods, Serpent Garlic, Rocambole)",
+   "botanisch": "Allium sativum"
+  },
+  "geranium": {
+   "einstufung": "giftig",
+   "name": "Geranium (Many cultivars)",
+   "botanisch": "Pelargonium species"
+  },
+  "geranium-leaf-aralia": {
+   "einstufung": "giftig",
+   "name": "Geranium-Leaf Aralia (Wild Coffee, Coffee Tree)",
+   "botanisch": "Polyscias guilfoylei"
+  },
+  "giant-dracaena": {
+   "einstufung": "giftig",
+   "name": "Giant Dracaena (Palm Lily, Grass Palm)",
+   "botanisch": "Cordyline australis"
+  },
+  "giant-dumb-cane": {
+   "einstufung": "giftig",
+   "name": "Giant Dumb Cane (Charming Dieffenbachia, Tropic Snow, Dumbcane, Exotica, Spotted Dumb Cane, Exotica Perfection, Dieffenbachia)",
+   "botanisch": "Dieffenbachia amoena"
+  },
+  "giant-hogweed": {
+   "einstufung": "giftig",
+   "name": "Giant Hogweed (Cow Parsnip)",
+   "botanisch": "Heracleum maximum"
+  },
+  "glacier-ivy": {
+   "einstufung": "giftig",
+   "name": "Glacier Ivy (English Ivy, Branching Ivy, Needlepoint Ivy, Sweetheart Ivy, California Ivy)",
+   "botanisch": "Hedera helix"
+  },
+  "gladiola": {
+   "einstufung": "giftig",
+   "name": "Gladiola (Many cultivars)",
+   "botanisch": "Gladiolus species"
+  },
+  "gloriosa-lily": {
+   "einstufung": "giftig",
+   "name": "Gloriosa Lily (Glory Lily, Climbing Lily, Superb Lily)",
+   "botanisch": "Gloriosa superba"
+  },
+  "gold-dieffenbachia": {
+   "einstufung": "giftig",
+   "name": "Gold Dieffenbachia ()",
+   "botanisch": "Dieffenbachia picta"
+  },
+  "gold-dust-dracaena": {
+   "einstufung": "giftig",
+   "name": "Gold Dust Dracaena (Florida Beauty)",
+   "botanisch": "Dracaena surculosa"
+  },
+  "golden-birds-nest": {
+   "einstufung": "giftig",
+   "name": "Golden Birds Nest (Snake Plant, Mother-in-Law’s Tongue, Good Luck Plant)",
+   "botanisch": "Sansevieria trifasciata"
+  },
+  "golden-pothos": {
+   "einstufung": "giftig",
+   "name": "Golden Pothos (Pothos, Devil's Ivy, Taro Vine, Ivy Arum)",
+   "botanisch": "Epipremnum aureum"
+  },
+  "golden-ragwort": {
+   "einstufung": "giftig",
+   "name": "Golden Ragwort (Ragwort)",
+   "botanisch": "Senecio species"
+  },
+  "good-luck-plant": {
+   "einstufung": "giftig",
+   "name": "Good Luck Plant (Shamrock Plant, Sorrel)",
+   "botanisch": "Oxalis spp."
+  },
+  "grapefruit": {
+   "einstufung": "giftig",
+   "name": "Grapefruit ()",
+   "botanisch": "Citrus paradisii"
+  },
+  "grass-palm": {
+   "einstufung": "giftig",
+   "name": "Grass Palm (Giant Dracaena, Palm Lily)",
+   "botanisch": "Cordyline australis"
+  },
+  "greater-ammi": {
+   "einstufung": "giftig",
+   "name": "Greater Ammi (Bishop's Weed, False Queen Anne's Lace)",
+   "botanisch": "Ammi majus"
+  },
+  "green-gold-naphthysis": {
+   "einstufung": "giftig",
+   "name": "Green Gold Naphthysis (Nephthytis, Arrow-Head Vine)",
+   "botanisch": "Syngonium podophyllum"
+  },
+  "ground-apple": {
+   "einstufung": "giftig",
+   "name": "Ground Apple (Chamomile, Garden Chamomile, Roman Chamomile)",
+   "botanisch": "Anthemis nobilis"
+  },
+  "groundsel": {
+   "einstufung": "giftig",
+   "name": "Groundsel (Ragwort, Senecio)",
+   "botanisch": "Senecio species"
+  },
+  "hahns-self-branching-english-ivy": {
+   "einstufung": "giftig",
+   "name": "Hahn's Self Branching English Ivy (Branching Ivy, Glacier Ivy, Needlepoint Ivy, Sweetheart Ivy, California Ivy, English Ivy)",
+   "botanisch": "Hedera helix"
+  },
+  "hashish": {
+   "einstufung": "giftig",
+   "name": "Hashish (Marijuana, Indian Hemp)",
+   "botanisch": "Cannabis sativa"
+  },
+  "hawaiian-ti": {
+   "einstufung": "giftig",
+   "name": "Hawaiian Ti (Snake Plant, Giant Dracaena)",
+   "botanisch": "Giant Dracaena"
+  },
+  "heartleaf-philodendron": {
+   "einstufung": "giftig",
+   "name": "Heartleaf Philodendron (Cordatum, Sweetheart Plant)",
+   "botanisch": "Philodendron hederaceum"
+  },
+  "heavenly-bamboo": {
+   "einstufung": "giftig",
+   "name": "Heavenly Bamboo (Sacred Bamboo, Nandina)",
+   "botanisch": "Nandina domestica"
+  },
+  "hellebore": {
+   "einstufung": "giftig",
+   "name": "Hellebore (Christmas Rose, Lenten Rose, Easter Rose)",
+   "botanisch": "Helleborus niger"
+  },
+  "hercules-club": {
+   "einstufung": "giftig",
+   "name": "Hercules' Club (Angelica Tree, Devil's Walking Stick, Prickly Ash, Prickly Elder)",
+   "botanisch": "Aralia spinosa"
+  },
+  "hills-snow": {
+   "einstufung": "giftig",
+   "name": "Hills of Snow (Hydrangea, Hortensia, Seven Bark)",
+   "botanisch": "Hydrangea arborescens"
+  },
+  "holly": {
+   "einstufung": "giftig",
+   "name": "Holly (English Holly, European Holly, Oregon Holly, Inkberry, Winterberry, American Holly)",
+   "botanisch": "Ilex opaca"
+  },
+  "horse-chestnut": {
+   "einstufung": "giftig",
+   "name": "Horse Chestnut (Buckeye, Ohio Buckeye, Fetid Buckeye)",
+   "botanisch": "Aesculus glabra"
+  },
+  "horsehead-philodendron": {
+   "einstufung": "giftig",
+   "name": "Horsehead Philodendron (Horsehead Philodendron, Lacy Tree Philodendron, Selloum, Violin Philodendron, and Fiddle Leaf Philodendron)",
+   "botanisch": "Philodendron bipennifolium"
+  },
+  "horseweed": {
+   "einstufung": "giftig",
+   "name": "Horseweed (Showy Daisy, Fleabane, Seaside Daisy)",
+   "botanisch": "Erigeron speciosus"
+  },
+  "hortensia": {
+   "einstufung": "giftig",
+   "name": "Hortensia (Hydrangea, Hills of Snow, Seven Bark)",
+   "botanisch": "Hydrangea arborescens"
+  },
+  "hosta": {
+   "einstufung": "giftig",
+   "name": "Hosta (Plantain Lily, Funkia)",
+   "botanisch": "Hosta plataginea"
+  },
+  "hurricane-plant": {
+   "einstufung": "giftig",
+   "name": "Hurricane Plant (Cutleaf Philodendron, Swiss Cheese Plant, Ceriman, Mexican Breadfruit)",
+   "botanisch": "Monstera deliciosa"
+  },
+  "hyacinth": {
+   "einstufung": "giftig",
+   "name": "Hyacinth ()",
+   "botanisch": "Hyacinthus orientalis"
+  },
+  "hydrangea": {
+   "einstufung": "giftig",
+   "name": "Hydrangea (Hortensia, Hills of Snow, Seven Bark)",
+   "botanisch": "Hydrangea arborescens"
+  },
+  "impala-lily": {
+   "einstufung": "giftig",
+   "name": "Impala Lily (Desert Rose, Mock Azalea, Sabi Star, Desert Azalea, Kudu Lily)",
+   "botanisch": "Adenium obesum"
+  },
+  "inch-plant": {
+   "einstufung": "giftig",
+   "name": "Inch Plant (Speedy Henry)",
+   "botanisch": "Tradescantia flumeninsis"
+  },
+  "indian-apple": {
+   "einstufung": "giftig",
+   "name": "Indian Apple (Mayapple, Indian Apple Root, Umbrella Leaf, Wild Lemon, Hog Apple, Duck's Foot, Raccoonberry, American Mandrake)",
+   "botanisch": "Podophyllum peltatum"
+  },
+  "indian-borage": {
+   "einstufung": "giftig",
+   "name": "Indian Borage (Bread and Butter Plant, Country Borage, Spanish Thyme, Coleus, Maratha, Militini, East Indian Thyme)",
+   "botanisch": "Coleus ampoinicus"
+  },
+  "indian-hemp-apocynum-androsaemifolium": {
+   "einstufung": "giftig",
+   "name": "Indian Hemp (Apocynum androsaemifolium) (Dogbane Hemp, Bitter Root)",
+   "botanisch": "Apocynum androsaemifolium"
+  },
+  "indian-hemp-cannabis-sativa": {
+   "einstufung": "giftig",
+   "name": "Indian Hemp (Cannabis sativa) (Marijuana, Hashish)",
+   "botanisch": "Cannabis sativa"
+  },
+  "indian-pink": {
+   "einstufung": "giftig",
+   "name": "Indian Pink (Lobelia, Cardinal Flower)",
+   "botanisch": "Lobelia cardinalis"
+  },
+  "indian-rubber-plant": {
+   "einstufung": "giftig",
+   "name": "Indian Rubber Plant (Fig, Weeping Fig)",
+   "botanisch": "Ficus benjamina"
+  },
+  "inkberry": {
+   "einstufung": "giftig",
+   "name": "Inkberry (English Holly, European Holly, Oregon Holly, American Holly, Winterberry)",
+   "botanisch": "Ilex opaca"
+  },
+  "iris": {
+   "einstufung": "giftig",
+   "name": "Iris (Flag, Snake Lily, Water Flag)",
+   "botanisch": "Iris species"
+  },
+  "iron-cross-begonia": {
+   "einstufung": "giftig",
+   "name": "Iron Cross Begonia ()",
+   "botanisch": "Begonia masoniana"
+  },
+  "ivy-arum": {
+   "einstufung": "giftig",
+   "name": "Ivy Arum (Pothos, Golden Pothos, Taro Vine, Devil's Ivy)",
+   "botanisch": "Epipremnum aureum"
+  },
+  "jack-pulpit": {
+   "einstufung": "giftig",
+   "name": "Jack-in-the-pulpit (Three-leaved indian turnip, Devil's dear, Wake robin, Starch wort, Wild turnip, Dragon root, Bog onion, Pepper turnip, Brown dragon, Memory root)",
+   "botanisch": "Arisaema triphyllum"
+  },
+  "jade-plant": {
+   "einstufung": "giftig",
+   "name": "Jade Plant (Baby Jade, Dwarf rubber plant, Jade tree, Chinese rubber plant, Japanese rubber plant)",
+   "botanisch": "Crassula argentea"
+  },
+  "japanese-show-lily": {
+   "einstufung": "giftig",
+   "name": "Japanese Show Lily ()",
+   "botanisch": "Lilium speciosum"
+  },
+  "japanese-yew": {
+   "einstufung": "giftig",
+   "name": "Japanese Yew (English Yew, Western Yew, Pacific Yew, Anglo-Japanese Yew)",
+   "botanisch": "Taxus sp."
+  },
+  "jerusalem-cherry": {
+   "einstufung": "giftig",
+   "name": "Jerusalem Cherry (Natal cherry, Winter cherry)",
+   "botanisch": "Solanum pseudocapsicum"
+  },
+  "jerusalem-oak": {
+   "einstufung": "giftig",
+   "name": "Jerusalem Oak (Feather Geranium, Ambrosia Mexicana)",
+   "botanisch": "Ambrosia mexicana"
+  },
+  "jonquil": {
+   "einstufung": "giftig",
+   "name": "Jonquil (Daffodil, Narcissus, Paper White)",
+   "botanisch": "Narcissus jonquilla"
+  },
+  "kaffir-lily": {
+   "einstufung": "giftig",
+   "name": "Kaffir Lily (Clivia Lily)",
+   "botanisch": "Clivia minata"
+  },
+  "kalanchoe": {
+   "einstufung": "giftig",
+   "name": "Kalanchoe (Mother-In-Law-Plant, Devils Backbone, Chandelier Plant, Mother of Millions)",
+   "botanisch": "Kalanchoe spp"
+  },
+  "kiss-me-quick": {
+   "einstufung": "giftig",
+   "name": "Kiss-me-quick (Yesterday, Today, Tomorrow, Lady-of-the-Night, Morning-Noon-and-Night, Fransiscan Rain Tree)",
+   "botanisch": "Brunfelsia species"
+  },
+  "klamath-weed": {
+   "einstufung": "giftig",
+   "name": "Klamath Weed (St. John's Wort)",
+   "botanisch": "Hypericum perforatum"
+  },
+  "kudu-lily": {
+   "einstufung": "giftig",
+   "name": "Kudu Lily (Desert Azalea, Mock Azalea, Sabi Star, Impala Lily, Desert Rose)",
+   "botanisch": "Adenium obesum"
+  },
+  "lace-fern": {
+   "einstufung": "giftig",
+   "name": "Lace Fern (Asparagus, Emerald Feather, Emerald Fern, Sprengeri Fern, Plumosa Fern, Asparagus Fern, Racemose Asparagus, Shatavari)",
+   "botanisch": "Asparagus densiflorus cv sprengeri"
+  },
+  "lacy-tree-philodendron": {
+   "einstufung": "giftig",
+   "name": "Lacy Tree Philodendron ()",
+   "botanisch": "Philodendron selloum"
+  },
+  "lady-night": {
+   "einstufung": "giftig",
+   "name": "Lady-of-the-night (Yesterday, Today, Tomorrow, Kiss-Me-Quick, Morning-Noon-and-Night, Fransiscan Rain Tree)",
+   "botanisch": "Brunfelsia species"
+  },
+  "lambkill": {
+   "einstufung": "giftig",
+   "name": "Lambkill (Sheep Laurel)",
+   "botanisch": "Kalmia augustifolia"
+  },
+  "lantana": {
+   "einstufung": "giftig",
+   "name": "Lantana (Shrub Verbena, Yellow Sage, Red Sage)",
+   "botanisch": "Lantana camara"
+  },
+  "larkspur": {
+   "einstufung": "giftig",
+   "name": "Larkspur ()",
+   "botanisch": "Delphinium species"
+  },
+  "laurel": {
+   "einstufung": "giftig",
+   "name": "Laurel (Mountain laurel, Spoonwood, Mountain Ivy, Calico Bush, Ivy Bush)",
+   "botanisch": "Kalmia latifolia"
+  },
+  "lavender": {
+   "einstufung": "giftig",
+   "name": "Lavender (Common Lavender, English Lavender)",
+   "botanisch": "Lavendula angustifolia"
+  },
+  "leatherflower": {
+   "einstufung": "giftig",
+   "name": "Leatherflower (Clematis, Virgin's Bower)",
+   "botanisch": "Clematis sp."
+  },
+  "leek": {
+   "einstufung": "giftig",
+   "name": "Leek (Elephant Garlic)",
+   "botanisch": "Allium ampeloprasum"
+  },
+  "lemon": {
+   "einstufung": "giftig",
+   "name": "Lemon ()",
+   "botanisch": "Citrus limonia"
+  },
+  "lemon-grass": {
+   "einstufung": "giftig",
+   "name": "Lemon Grass (Oil Grass)",
+   "botanisch": "Cymbopogon citratus"
+  },
+  "lemon-verbena": {
+   "einstufung": "giftig",
+   "name": "Lemon Verbena (Lemon Beebrush)",
+   "botanisch": "Aloysia triphylla"
+  },
+  "lenten-rose": {
+   "einstufung": "giftig",
+   "name": "Lenten Rose (Hellebore, Christmas Rose, Easter Rose)",
+   "botanisch": "Helleborus niger"
+  },
+  "lily": {
+   "einstufung": "giftig",
+   "name": "Lily ()",
+   "botanisch": "Lilium species"
+  },
+  "lily-palace": {
+   "einstufung": "giftig",
+   "name": "Lily of the Palace (Amaryllis, Fire Lily, Barbados Lily, Ridderstjerne)",
+   "botanisch": "Hippeastrum spp."
+  },
+  "lily-valley": {
+   "einstufung": "giftig",
+   "name": "Lily of the Valley ()",
+   "botanisch": "Convallaria majalis"
+  },
+  "lily-valley-bush": {
+   "einstufung": "giftig",
+   "name": "Lily-of-the-Valley Bush (Andromeda Japonica, Pieris)",
+   "botanisch": "Pieris japonica"
+  },
+  "lime": {
+   "einstufung": "giftig",
+   "name": "Lime ()",
+   "botanisch": "Citrus aurantifolia"
+  },
+  "lobelia": {
+   "einstufung": "giftig",
+   "name": "Lobelia (Cardinal Flower, Indian Pink)",
+   "botanisch": "Lobelia cardinalis"
+  },
+  "locust": {
+   "einstufung": "giftig",
+   "name": "Locust ()",
+   "botanisch": "Robinia spp."
+  },
+  "lord-and-ladies": {
+   "einstufung": "giftig",
+   "name": "Lord-and-Ladies (Arum, Wake Robin, Adam-and-Eve, Starch Root, Bobbins, Cuckoo Plant)",
+   "botanisch": "Arum maculatum"
+  },
+  "lovage": {
+   "einstufung": "giftig",
+   "name": "Lovage (Maggi plant, Smellage)",
+   "botanisch": "Levisticum officinale"
+  },
+  "madagascar-dragon-tree": {
+   "einstufung": "giftig",
+   "name": "Madagascar Dragon Tree ()",
+   "botanisch": "Dracaena marginata"
+  },
+  "malanga": {
+   "einstufung": "giftig",
+   "name": "Malanga (Caladium, Elephant's Ears)",
+   "botanisch": "Colocasia esculenta"
+  },
+  "malaysian-dracaena": {
+   "einstufung": "giftig",
+   "name": "Malaysian Dracaena (Song of India, Pleomele)",
+   "botanisch": "Dracaena reflexa"
+  },
+  "maleberry": {
+   "einstufung": "giftig",
+   "name": "Maleberry (Staggerbush, Fetterbush)",
+   "botanisch": "Lyonia sp."
+  },
+  "mapleleaf-begonia": {
+   "einstufung": "giftig",
+   "name": "Mapleleaf Begonia ()",
+   "botanisch": "Begonia cleopatra"
+  },
+  "marble-queen": {
+   "einstufung": "giftig",
+   "name": "Marble Queen (Golden Pothos)",
+   "botanisch": "Scindapsus aureus"
+  },
+  "marijuana": {
+   "einstufung": "giftig",
+   "name": "Marijuana (Indian Hemp, Hashish)",
+   "botanisch": "Cannabis sativa"
+  },
+  "marjoram": {
+   "einstufung": "giftig",
+   "name": "Marjoram (Knotted Marjoram, Pot Marjoram)",
+   "botanisch": "Origanum majorana"
+  },
+  "mauna-loa-peace-lily": {
+   "einstufung": "giftig",
+   "name": "Mauna Loa Peace Lily (Peace Lily)",
+   "botanisch": "Spathiphyllum"
+  },
+  "mayapple": {
+   "einstufung": "giftig",
+   "name": "Mayapple (Indian Apple Root, Umbrella Leaf, Wild Lemon, Hog Apple, Duck's Foot, Raccoonberry, American Mandrake)",
+   "botanisch": "Podophyllum peltatum"
+  },
+  "mayweed": {
+   "einstufung": "giftig",
+   "name": "Mayweed (Poison Daisy, Stinking Chamomile)",
+   "botanisch": "Anthemis cotula"
+  },
+  "meadow-saffron": {
+   "einstufung": "giftig",
+   "name": "Meadow Saffron (Autumn Crocus)",
+   "botanisch": "Colchicum autumnale"
+  },
+  "medicine-plant": {
+   "einstufung": "giftig",
+   "name": "Medicine Plant (Aloe, True Aloe, Barbados Aloe)",
+   "botanisch": ""
+  },
+  "metallic-leaf-begonia": {
+   "einstufung": "giftig",
+   "name": "Metallic Leaf Begonia ()",
+   "botanisch": "Begonia metallica"
+  },
+  "mexican-breadfruit": {
+   "einstufung": "giftig",
+   "name": "Mexican Breadfruit (Cutleaf Philodendron, Hurricane Plant, Swiss Cheese Plant, Ceriman, Split-leaf Philodendron, Window Leaf Plant)",
+   "botanisch": "Monstera deliciosa"
+  },
+  "milfoil": {
+   "einstufung": "giftig",
+   "name": "Milfoil (Yarrow)",
+   "botanisch": "Achillea millefolium"
+  },
+  "milkweed": {
+   "einstufung": "giftig",
+   "name": "Milkweed ()",
+   "botanisch": "Asclepias species"
+  },
+  "mint": {
+   "einstufung": "giftig",
+   "name": "Mint (Garden Mint)",
+   "botanisch": "Mentha sp."
+  },
+  "mistletoe-american": {
+   "einstufung": "giftig",
+   "name": "Mistletoe \"American\" (American Mistletoe)",
+   "botanisch": "Phoradendron flavescens"
+  },
+  "mock-azalea": {
+   "einstufung": "giftig",
+   "name": "Mock Azalea (Desert Rose, Desert Azalea, Sabi Star, Impala Lily, Kudu Lily)",
+   "botanisch": "Adenium obesum"
+  },
+  "mole-bean-plant": {
+   "einstufung": "giftig",
+   "name": "Mole Bean Plant ()",
+   "botanisch": "Ricinus communis"
+  },
+  "morning-glory": {
+   "einstufung": "giftig",
+   "name": "Morning Glory ()",
+   "botanisch": "Ipomoea spp"
+  },
+  "morning-noon-and-night": {
+   "einstufung": "giftig",
+   "name": "Morning-Noon-and-Night (Yesterday, Today, Tomorrow, Kiss-Me-Quick, Lady-of-the-Night, Fransiscan Rain Tree)",
+   "botanisch": "Brunfelsia species"
+  },
+  "moss-rose": {
+   "einstufung": "giftig",
+   "name": "Moss Rose (Wild Portulaca, Rock Moss, Purslane, Pigwee, Pusley)",
+   "botanisch": "Portulaca oleracea"
+  },
+  "mother-millions": {
+   "einstufung": "giftig",
+   "name": "Mother of Millions (Mother-In-Law-Plant, Kalanchoe, Devils Backbone, Chandelier Plant)",
+   "botanisch": "Kalanchoe tubiflora"
+  },
+  "mother-law": {
+   "einstufung": "giftig",
+   "name": "Mother-in-Law ()",
+   "botanisch": "Monstera deliciosa"
+  },
+  "mother-law-plant": {
+   "einstufung": "giftig",
+   "name": "Mother-In-Law Plant (Mother of Millions, Kalanchoe, Devils Backbone, Chandelier Plant)",
+   "botanisch": "Kalanchoe tubiflora"
+  },
+  "mother-laws-tongue": {
+   "einstufung": "giftig",
+   "name": "Mother-in-Law’s Tongue (Snake Plant, Golden Bird's Nest, Good Luck Plant)",
+   "botanisch": "Sansevieria trifasciata"
+  },
+  "mum": {
+   "einstufung": "giftig",
+   "name": "Mum (Chrysanthemum, Daisy)",
+   "botanisch": "Chrysanthemum spp."
+  },
+  "naked-lady": {
+   "einstufung": "giftig",
+   "name": "Naked Lady ()",
+   "botanisch": "Amaryllis spp."
+  },
+  "nandina": {
+   "einstufung": "giftig",
+   "name": "Nandina (Sacred Bamboo, Heavenly Bamboo)",
+   "botanisch": "Nandina domestica"
+  },
+  "narcissus": {
+   "einstufung": "giftig",
+   "name": "Narcissus (Daffodil, Jonquil, Paper White)",
+   "botanisch": "Narcissus spp"
+  },
+  "nasturtium-watercress": {
+   "einstufung": "giftig",
+   "name": "Nasturtium (Watercress) (Watercress, Brunnenkress)",
+   "botanisch": "Nasturtium officinale"
+  },
+  "needlepoint-ivy": {
+   "einstufung": "giftig",
+   "name": "Needlepoint Ivy (Branching Ivy, Glacier Ivy, English Ivy, Sweetheart Ivy, California Ivy)",
+   "botanisch": "Hedera helix"
+  },
+  "nephthytis": {
+   "einstufung": "giftig",
+   "name": "Nephthytis (Arrow-Head Vine, Green Gold Naphthysis, African Evergreen, Trileaf Wonder)",
+   "botanisch": "Syngonium podophyllum"
+  },
+  "nicotiana": {
+   "einstufung": "giftig",
+   "name": "Nicotiana (Tree Tobacco, Tobacco, Mustard Tree)",
+   "botanisch": "Nicotiana glauca"
+  },
+  "nightshade": {
+   "einstufung": "giftig",
+   "name": "Nightshade (Deadly Nightshade, Black Nightshade)",
+   "botanisch": "Solanum spp"
+  },
+  "octopus-tree": {
+   "einstufung": "giftig",
+   "name": "Octopus Tree (Schefflera, Umbrella Tree, Australian Ivy Palm, Starleaf)",
+   "botanisch": "Schefflera or Brassia actinoplylla"
+  },
+  "oilcloth-flower": {
+   "einstufung": "giftig",
+   "name": "Oilcloth Flower (Flamingo Plant, Flamingo Lily, Tail Flower, Pigtail Plant, Flamingo Flower, Painter's Pallet)",
+   "botanisch": "Anthurium scherzeranum"
+  },
+  "oleander": {
+   "einstufung": "giftig",
+   "name": "Oleander (Rose-Bay)",
+   "botanisch": "Nerium oleander"
+  },
+  "onion": {
+   "einstufung": "giftig",
+   "name": "Onion ()",
+   "botanisch": "Allium cepa"
+  },
+  "orange": {
+   "einstufung": "giftig",
+   "name": "Orange ()",
+   "botanisch": "Citrus sinensis"
+  },
+  "orange-day-lily": {
+   "einstufung": "giftig",
+   "name": "Orange Day Lily ()",
+   "botanisch": "Hemerocallis graminea"
+  },
+  "oregano": {
+   "einstufung": "giftig",
+   "name": "Oregano (Greek Oregano)",
+   "botanisch": "Origanum vulgare hirtum"
+  },
+  "oregon-holly": {
+   "einstufung": "giftig",
+   "name": "Oregon Holly (English Holly, European Holly, Inkberry, American Holly, Winterberry)",
+   "botanisch": "Ilex opaca"
+  },
+  "ornamental-pepper": {
+   "einstufung": "giftig",
+   "name": "Ornamental Pepper (Natal Cherry, Winter Cherry, Jerusalem Cherry)",
+   "botanisch": "Solanum pseudocapsicum"
+  },
+  "pacific-yew": {
+   "einstufung": "giftig",
+   "name": "Pacific Yew (English Yew, Western Yew, Japanese Yew, Anglo-Japanese Yew)",
+   "botanisch": "Taxus brevifolia"
+  },
+  "painters-pallette": {
+   "einstufung": "giftig",
+   "name": "Painter's Pallette (Flamingo Plant, Flamingo Lily, Tail Flower, Oilcloth Flower, Pigtail Plant, Flamingo Flower)",
+   "botanisch": "Anthurium scherzeranum"
+  },
+  "palm-lily": {
+   "einstufung": "giftig",
+   "name": "Palm Lily (Giant Dracaena, Grass palm)",
+   "botanisch": "Cordyline australis"
+  },
+  "panda-plant": {
+   "einstufung": "giftig",
+   "name": "Panda Plant (Horsehead Philodendron, Cordatum, Heartleaf Philodendron, Panda Plant, Split Leaf Philodendron, Fruit Salad Plant, Red Emerald, Red Princess, Saddle Leaf , Fiddle-leaf)",
+   "botanisch": "Philodendron bipennifolium"
+  },
+  "paper-white": {
+   "einstufung": "giftig",
+   "name": "Paper White (Daffodil, Jonquil, Narcissus)",
+   "botanisch": "Narcissus spp"
+  },
+  "paraguayan-jasmine": {
+   "einstufung": "giftig",
+   "name": "Paraguayan Jasmine (Yesterday, Today, Tomorrow, Lady-of-the-Night, Morning-Noon-and-Night, Kiss-Me-Quick , Fransiscan Rain Tree)",
+   "botanisch": "Brunfelsia species"
+  },
+  "parsley": {
+   "einstufung": "giftig",
+   "name": "Parsley (Italian Parsley, Hamburg Parsley, Turnip-rooted Parsley)",
+   "botanisch": "Petroselinum crispum"
+  },
+  "peace-begonia": {
+   "einstufung": "giftig",
+   "name": "Peace Begonia ()",
+   "botanisch": "Begonia rex 'peace'"
+  },
+  "peace-lily": {
+   "einstufung": "giftig",
+   "name": "Peace Lily (Mauna Loa Peace Lily)",
+   "botanisch": "Spathiphyllum"
+  },
+  "peach": {
+   "einstufung": "giftig",
+   "name": "Peach (Similar plants: Plum, Apricot, Cherry)",
+   "botanisch": "Prunus persica"
+  },
+  "peacock-flower": {
+   "einstufung": "giftig",
+   "name": "Peacock Flower (Barbados Pride, Dwarf Poinciana)",
+   "botanisch": "Caesalpinia pulcherrima"
+  },
+  "pencil-cactus": {
+   "einstufung": "giftig",
+   "name": "Pencil Cactus (Sticks of Fire)",
+   "botanisch": "Euphorbia tirucalli"
+  },
+  "peony": {
+   "einstufung": "giftig",
+   "name": "Peony ()",
+   "botanisch": "Paeonis officinalis"
+  },
+  "periwinkle": {
+   "einstufung": "giftig",
+   "name": "Periwinkle (Running Myrtle. Vinca)",
+   "botanisch": "Vinca rosea"
+  },
+  "philodendron-pertusum": {
+   "einstufung": "giftig",
+   "name": "Philodendron Pertusum ()",
+   "botanisch": "Philodendron spp"
+  },
+  "pie-plant": {
+   "einstufung": "giftig",
+   "name": "Pie Plant (Rhubarb)",
+   "botanisch": "Rheum rhabarbarium"
+  },
+  "pieris": {
+   "einstufung": "giftig",
+   "name": "Pieris (Lily-of-the-Valley Bush, Andromeda Japonica, Fetterbush)",
+   "botanisch": "Pieris japonica"
+  },
+  "pig-lily": {
+   "einstufung": "giftig",
+   "name": "Pig Lily (Calla Lily, Arum Lily, White Arum, Trumpet Lily, Florist's Calla, Garden Calla)",
+   "botanisch": "Zantedeschia aethiopica"
+  },
+  "pigtail-plant": {
+   "einstufung": "giftig",
+   "name": "Pigtail Plant (Flamingo Plant, Flamingo Lily, Tail Flower, Oilcloth Flower, Painter's Pallet, Flamingo Flower)",
+   "botanisch": "Anthurium scherzeranum"
+  },
+  "pink-pearl": {
+   "einstufung": "giftig",
+   "name": "Pink Pearl ()",
+   "botanisch": "Begonia semperflorens cultivar"
+  },
+  "pinks": {
+   "einstufung": "giftig",
+   "name": "Pinks (Carnation, Wild Carnation, Sweet William)",
+   "botanisch": "Dianthus caryophyllus"
+  },
+  "plantain-lily": {
+   "einstufung": "giftig",
+   "name": "Plantain Lily (Hosta)",
+   "botanisch": "Hosta plantaginea"
+  },
+  "plum": {
+   "einstufung": "giftig",
+   "name": "Plum (similar plants: apricot, peach, cherry)",
+   "botanisch": "Prunus domestica"
+  },
+  "plumosa-fern": {
+   "einstufung": "giftig",
+   "name": "Plumosa Fern (Asparagus, Emerald Feather, Emerald Fern, Sprengeri Fern, Asparagus Fern, Lace Fern, Racemose Asparagus, Shatavari)",
+   "botanisch": "Asparagus densiflorus cv sprengeri"
+  },
+  "poinciana": {
+   "einstufung": "giftig",
+   "name": "Poinciana (Peacock Flower, Bird of Paradise, Barbados Pride, Pride of Barbados)",
+   "botanisch": "Caesalpinia gilliessi"
+  },
+  "poinsettia": {
+   "einstufung": "giftig",
+   "name": "Poinsettia ()",
+   "botanisch": "Euphorbia pulcherrima"
+  },
+  "poison-daisy": {
+   "einstufung": "giftig",
+   "name": "Poison Daisy (Mayweed, Stinking Chamomile)",
+   "botanisch": "Anthemis cotula"
+  },
+  "poison-hemlock": {
+   "einstufung": "giftig",
+   "name": "Poison Hemlock (Poison Parsley, Spotted Hemlock, Winter Fern, California Fern, Nebraska Fern, Deadly Hemlock)",
+   "botanisch": "Conium maculatum"
+  },
+  "poison-parsnip": {
+   "einstufung": "giftig",
+   "name": "Poison Parsnip (water hemlock, cowbane)",
+   "botanisch": "Cicuta maculata"
+  },
+  "portulaca": {
+   "einstufung": "giftig",
+   "name": "Portulaca (Wild Portulaca, Rock Moss, Purslane, Pigwee, Pusley, Moss Rose)",
+   "botanisch": "Portulaca oleracea"
+  },
+  "pride-india": {
+   "einstufung": "giftig",
+   "name": "Pride-of-India (China Ball Tree, Paradise Tree, Persian Lilac, White Cedar, Japanese Bead Tree, Texas Umbrella Tree, Bead Tree, Chinaberry Tree)",
+   "botanisch": "Melia azedarach"
+  },
+  "primrose": {
+   "einstufung": "giftig",
+   "name": "Primrose ()",
+   "botanisch": "Primula vulgaris"
+  },
+  "privet": {
+   "einstufung": "giftig",
+   "name": "Privet (amur, wax-leaf, common privet)",
+   "botanisch": "Ligustrum japonicum"
+  },
+  "purslane": {
+   "einstufung": "giftig",
+   "name": "Purslane (Wild Portulaca, Rock Moss, Portulaca, Pigwee, Pusley, Moss Rose)",
+   "botanisch": "Portulaca oleracea"
+  },
+  "racemose-asparagus": {
+   "einstufung": "giftig",
+   "name": "Racemose asparagus (Asparagus, Emerald Feather, Emerald Fern, Sprengeri Fern, Plumosa Fern, Lace Fern, Asparagus Fern, Shatavari)",
+   "botanisch": "Asparagus densiflorus cv sprengeri"
+  },
+  "ragwort": {
+   "einstufung": "giftig",
+   "name": "Ragwort (Golden Ragwort, Tansy)",
+   "botanisch": "Senecio species"
+  },
+  "rangers-button": {
+   "einstufung": "giftig",
+   "name": "Ranger's Button (White Heads)",
+   "botanisch": "Sphenosciadium capitellatum"
+  },
+  "red-emerald": {
+   "einstufung": "giftig",
+   "name": "Red Emerald (Horsehead Philodendron, Cordatum, Heartleaf Philodendron, Panda Plant, Split Leaf Philodendron, Fruit Salad Plant, Fiddle Leaf, Red Princess, Saddle Leaf)",
+   "botanisch": "Philodendron bipennifolium"
+  },
+  "red-lily": {
+   "einstufung": "giftig",
+   "name": "Red Lily ()",
+   "botanisch": "Lilium umbellatum"
+  },
+  "red-princess": {
+   "einstufung": "giftig",
+   "name": "Red Princess (Horsehead Philodendron, Cordatum, Heartleaf Philodendron, Panda Plant, Split Leaf Philodendron, Fruit Salad Plant, Fiddle Leaf, Red Emerald, Saddle Leaf)",
+   "botanisch": "Philodendron bipennifolium"
+  },
+  "red-marginated-dracaena": {
+   "einstufung": "giftig",
+   "name": "Red-Marginated Dracaena (straight-marginated dracaena)",
+   "botanisch": "Dracaena marginata"
+  },
+  "rex-begonia": {
+   "einstufung": "giftig",
+   "name": "Rex Begonia ()",
+   "botanisch": "Begonia rex"
+  },
+  "rhododendron": {
+   "einstufung": "giftig",
+   "name": "Rhododendron (Rosebay, Azalea)",
+   "botanisch": "Rhododendron spp"
+  },
+  "rhubarb": {
+   "einstufung": "giftig",
+   "name": "Rhubarb (Pie Plant)",
+   "botanisch": "Rheum rhabarbarium"
+  },
+  "ribbon-plant": {
+   "einstufung": "giftig",
+   "name": "Ribbon Plant (Corn Plant, Cornstalk Plant, Dracaena, Dragon Tree)",
+   "botanisch": "Dracaena spp."
+  },
+  "ridderstjerne": {
+   "einstufung": "giftig",
+   "name": "Ridderstjerne (Amaryllis, Fire Lily, Lily of the Palace, Barbados Lily)",
+   "botanisch": "Hippeastrum spp."
+  },
+  "rock-moss": {
+   "einstufung": "giftig",
+   "name": "Rock Moss (Wild Portulaca, Moss Rose, Purslane, Pigwee, Pusley)",
+   "botanisch": "Portulaca oleracea"
+  },
+  "roman-chamomile": {
+   "einstufung": "giftig",
+   "name": "Roman Chamomile (Chamomile, Garden Chamomile, Ground Apple)",
+   "botanisch": "Anthemis nobilis"
+  },
+  "rosary-pea": {
+   "einstufung": "giftig",
+   "name": "Rosary Pea ()",
+   "botanisch": "Abrus precatorius"
+  },
+  "rosebay": {
+   "einstufung": "giftig",
+   "name": "Rosebay (Rhododendron, Azalea)",
+   "botanisch": "Rhododendron spp"
+  },
+  "rubrum-lily": {
+   "einstufung": "giftig",
+   "name": "Rubrum Lily ()",
+   "botanisch": "Lilium speciosum"
+  },
+  "running-myrtle": {
+   "einstufung": "giftig",
+   "name": "Running Myrtle (Periwinkle, Vinca)",
+   "botanisch": "Vinca rosea"
+  },
+  "sabi-star": {
+   "einstufung": "giftig",
+   "name": "Sabi Star (Desert Azalea, Mock Azalea, Desert Rose, Impala Lily, Kudu Lily)",
+   "botanisch": "Adenium obesum"
+  },
+  "sacred-bamboo": {
+   "einstufung": "giftig",
+   "name": "Sacred Bamboo (Heavenly Bamboo, Nandina)",
+   "botanisch": "Nandina domestica"
+  },
+  "saddle-leaf": {
+   "einstufung": "giftig",
+   "name": "Saddle Leaf (Horsehead Philodendron, Cordatum, Heartleaf Philodendron, Panda Plant, Split Leaf Philodendron, Fruit Salad Plant, Red Emerald, Red Princess, Fiddle Leaf)",
+   "botanisch": "Philodendron bipennifolium"
+  },
+  "sago-palm": {
+   "einstufung": "giftig",
+   "name": "Sago Palm (Coontie Palm, Cardboard Palm, cycads and zamias)",
+   "botanisch": "Cycas revoluta, zamia species"
+  },
+  "satin-pothos": {
+   "einstufung": "giftig",
+   "name": "Satin Pothos (Silk Pothos)",
+   "botanisch": "Scindapsus pictus"
+  },
+  "scented-geranium": {
+   "einstufung": "giftig",
+   "name": "Scented Geranium (Geraniums)",
+   "botanisch": "Pelargonium sp."
+  },
+  "schefflera": {
+   "einstufung": "giftig",
+   "name": "Schefflera (Umbrella Tree, Australian Ivy Palm, Octopus Tree, Starleaf)",
+   "botanisch": "Schefflera"
+  },
+  "seaside-daisy": {
+   "einstufung": "giftig",
+   "name": "Seaside Daisy (Showy Daisy, Horseweed, Fleabane)",
+   "botanisch": "Erigeron speciosus"
+  },
+  "seven-bark": {
+   "einstufung": "giftig",
+   "name": "Seven Bark (Hydrangea, Hortensia, Hills of Snow)",
+   "botanisch": "Hydrangea arborescens"
+  },
+  "shamrock-plant": {
+   "einstufung": "giftig",
+   "name": "Shamrock Plant (Good Luck Plant, Sorrel)",
+   "botanisch": "Oxalis spp."
+  },
+  "shatavari": {
+   "einstufung": "giftig",
+   "name": "Shatavari (Asparagus, Emerald Feather, Emerald Fern, Sprengeri Fern, Plumosa Fern, Lace Fern, Racemose Asparagus)",
+   "botanisch": "Asparagus densiflorus cv sprengeri"
+  },
+  "showy-daisy": {
+   "einstufung": "giftig",
+   "name": "Showy Daisy (Seaside Daisy, Horseweed, Fleabane)",
+   "botanisch": "Erigeron speciosus"
+  },
+  "silver-dollar": {
+   "einstufung": "giftig",
+   "name": "Silver Dollar (Silver Jade Plant, Chinese Jade)",
+   "botanisch": "Crassula arborescens"
+  },
+  "silver-jade-plant": {
+   "einstufung": "giftig",
+   "name": "Silver Jade Plant (Chinese Jade, Silver Dollar)",
+   "botanisch": "Crassula arborescens"
+  },
+  "skunk-cabbage": {
+   "einstufung": "giftig",
+   "name": "Skunk Cabbage (Skunk Weed, Polecat Weed, Meadow Cabbage, Swamp Cabbage)",
+   "botanisch": "Symplocarpus foetidus"
+  },
+  "snake-lilly": {
+   "einstufung": "giftig",
+   "name": "Snake Lilly (Iris, Flag, Water Flag)",
+   "botanisch": "Iris species"
+  },
+  "snake-plant": {
+   "einstufung": "giftig",
+   "name": "Snake Plant (Golden Bird's Nest, Mother-in-Law’s Tongue, Good Luck Plant)",
+   "botanisch": "Sansevieria trifasciata"
+  },
+  "solomons-lily": {
+   "einstufung": "giftig",
+   "name": "Solomon’s Lily (Black Calla, Wild Calla, Wild Arum)",
+   "botanisch": "Arum palestinum"
+  },
+  "sorrel": {
+   "einstufung": "giftig",
+   "name": "Sorrel (Common Sorrel, Spinach-Dock, Narrow-leaved Dock, Garden sorrel)",
+   "botanisch": "Rumex scutatus"
+  },
+  "sowbread": {
+   "einstufung": "giftig",
+   "name": "Sowbread (Cyclamen)",
+   "botanisch": "Cyclamen spp"
+  },
+  "spanish-thyme": {
+   "einstufung": "giftig",
+   "name": "Spanish Thyme (Indian Borage, Bread and Butter Plant, Coleus, East Indian Thyme, Stinging Thyme, Country Boarage; many others)",
+   "botanisch": "Coleus ampoinicus"
+  },
+  "spindle-tree": {
+   "einstufung": "giftig",
+   "name": "Spindle Tree (Wahoo, Burning Bush)",
+   "botanisch": "Euonymus atropurpurea"
+  },
+  "split-leaf-philodendron": {
+   "einstufung": "giftig",
+   "name": "Split Leaf Philodendron (Horsehead Philodendron, Cordatum, Heartleaf Philodendron, Panda Plant, Fiddle-Leaf, Fruit Salad Plant, Red Emerald, Red Princess, Saddle Leaf)",
+   "botanisch": "Philodendron bipennifolium"
+  },
+  "spotted-dumb-cane": {
+   "einstufung": "giftig",
+   "name": "Spotted Dumb Cane (Charming Dieffenbachia, Giant Dumb Cane, Tropic Snow, Dumbcane, Exotica, Exotica Perfection, Dieffenbachia)",
+   "botanisch": "Dieffenbachia amoena"
+  },
+  "sprengeri-fern": {
+   "einstufung": "giftig",
+   "name": "Sprengeri Fern (Asparagus, Emerald Feather, Emerald Fern, Plumosa Fern, Lace Fern, Racemose Asparagus, Shatavari)",
+   "botanisch": "Asparagus densiflorus cv sprengeri"
+  },
+  "spring-parsley": {
+   "einstufung": "giftig",
+   "name": "Spring Parsley ()",
+   "botanisch": "Cymopterus watsonii"
+  },
+  "st-johns-wort": {
+   "einstufung": "giftig",
+   "name": "St. John’s Wort (Klamath Weed)",
+   "botanisch": "Hypericum perforatum"
+  },
+  "staggerbush": {
+   "einstufung": "giftig",
+   "name": "Staggerbush (Fetterbush, Maleberry)",
+   "botanisch": "Lyonia sp."
+  },
+  "starch-root": {
+   "einstufung": "giftig",
+   "name": "Starch Root (Arum, Lord-and-Ladies, Adam-and-Eve, Wake Robin, Bobbins, Cuckoo Plant)",
+   "botanisch": "Arum maculatum"
+  },
+  "stargazer-lily": {
+   "einstufung": "giftig",
+   "name": "Stargazer Lily ()",
+   "botanisch": "Lilium orientalis"
+  },
+  "starleaf": {
+   "einstufung": "giftig",
+   "name": "Starleaf (Schefflera, Umbrella Tree, Octopus Tree, Australian Ivy Palm)",
+   "botanisch": "Brassaia actinophylla"
+  },
+  "stinking-chamomile": {
+   "einstufung": "giftig",
+   "name": "Stinking Chamomile (Mayweed, Poison Daisy)",
+   "botanisch": "Anthemis cotula"
+  },
+  "straight-margined-dracaena": {
+   "einstufung": "giftig",
+   "name": "Straight-Margined Dracaena (red-margined dracaena)",
+   "botanisch": "Dracaena marginata"
+  },
+  "striped-dracaena": {
+   "einstufung": "giftig",
+   "name": "Striped Dracaena (warneckii, janet craig plant)",
+   "botanisch": "Dracaena deremensis"
+  },
+  "superb-lily": {
+   "einstufung": "giftig",
+   "name": "Superb Lily (Glory Lily, Climbing Lily, Gloriosa Lily)",
+   "botanisch": "Gloriosa superba"
+  },
+  "sweet-cherry": {
+   "einstufung": "giftig",
+   "name": "Sweet Cherry ()",
+   "botanisch": "Prunus avium"
+  },
+  "sweet-william": {
+   "einstufung": "giftig",
+   "name": "Sweet William (Carnation, Wild Carnation, Pinks)",
+   "botanisch": "Dianthus caryophyllus"
+  },
+  "sweetheart-ivy": {
+   "einstufung": "giftig",
+   "name": "Sweetheart Ivy (English Ivy, Glacier Ivy, Needlepoint Ivy, Branching Ivy, California Ivy)",
+   "botanisch": "Hedera helix"
+  },
+  "swiss-cheese-plant": {
+   "einstufung": "giftig",
+   "name": "Swiss Cheese Plant (Cutleaf Philodendron, Hurricane Plant, Ceriman, Mexican Breadfruit)",
+   "botanisch": "Monstera deliciosa"
+  },
+  "tahitian-bridal-veil": {
+   "einstufung": "giftig",
+   "name": "Tahitian Bridal Veil (Gibasis Geniculata)",
+   "botanisch": "tradescantia multiflora"
+  },
+  "tail-flower": {
+   "einstufung": "giftig",
+   "name": "Tail Flower (Flamingo Plant, Flamingo Lily, Oilcloth Flower, Pigtail Plant, Painter's Pallet)",
+   "botanisch": "Anthurium scherzeranum"
+  },
+  "taro-caladium-hortulanum": {
+   "einstufung": "giftig",
+   "name": "Taro (Caladium hortulanum) (Caladium, Elephant Ears, Pai, Ape, Cape, Via, Via sori, Malanga)",
+   "botanisch": "Caladium hortulanum"
+  },
+  "taro-colocasia-esculenta": {
+   "einstufung": "giftig",
+   "name": "Taro (Colocasia esculenta) (Caladium, Elephant's Ears, Malanga)",
+   "botanisch": "Colocasia esculenta"
+  },
+  "taro-vine": {
+   "einstufung": "giftig",
+   "name": "Taro Vine (Golden Pothos, Devil's Ivy, Devil's Vine, Ivy Arum)",
+   "botanisch": "Epipremnum aureum"
+  },
+  "tarragon": {
+   "einstufung": "giftig",
+   "name": "Tarragon (French Tarragon, Estragon)",
+   "botanisch": "Artemisia dracunculus"
+  },
+  "texas-umbrella-tree": {
+   "einstufung": "giftig",
+   "name": "Texas Umbrella Tree (China Ball Tree, Paradise Tree, Persian Lilac, White Cedar, Japanese Bead Tree, Bead Tree, Pride-of-India, Chinaberry Tree)",
+   "botanisch": "Melia azedarach"
+  },
+  "ti-plant": {
+   "einstufung": "giftig",
+   "name": "Ti-Plant (Baby Doll Ti Plant, Hawaiian Ti Plant)",
+   "botanisch": "Cordyline terminalis"
+  },
+  "tiger-lily": {
+   "einstufung": "giftig",
+   "name": "Tiger Lily ()",
+   "botanisch": "Lilium tigrinum"
+  },
+  "tobacco": {
+   "einstufung": "giftig",
+   "name": "Tobacco (Tree Tobacco, Nicotiana, Mustard Tree)",
+   "botanisch": "Nicotiana glauca"
+  },
+  "tomato-plant": {
+   "einstufung": "giftig",
+   "name": "Tomato Plant ()",
+   "botanisch": "Lycopersicon spp"
+  },
+  "tree-philodendron": {
+   "einstufung": "giftig",
+   "name": "Tree Philodendron ()",
+   "botanisch": "Philodendron selloum"
+  },
+  "tree-tobacco": {
+   "einstufung": "giftig",
+   "name": "Tree Tobacco (Nicotania, Tobacco, Mustard Tree)",
+   "botanisch": "Nicotiana glauca"
+  },
+  "tropic-snow": {
+   "einstufung": "giftig",
+   "name": "Tropic Snow (Charming Dieffenbachia, Giant Dumb Cane, Dumbcane, Exotica, Exotica Perfection, Dieffenbachia)",
+   "botanisch": "Dieffenbachia amoena"
+  },
+  "true-aloe": {
+   "einstufung": "giftig",
+   "name": "True Aloe (Medicine Plant, Aloe, Barbados Aloe)",
+   "botanisch": "Aloe barbadensis"
+  },
+  "trumpet-lily": {
+   "einstufung": "giftig",
+   "name": "Trumpet Lily (Calla Lily, Pig Lily, White Arum, Arum Lily, Florist's Calla, Garden Calla, Arum Lily)",
+   "botanisch": "Zantedeschia aethiopica"
+  },
+  "tulip": {
+   "einstufung": "giftig",
+   "name": "Tulip ()",
+   "botanisch": "Tulipa spp."
+  },
+  "umbrella-leaf": {
+   "einstufung": "giftig",
+   "name": "Umbrella Leaf (Indian Apple Root, American Mandrake, Wild Lemon, Hog Apple, Duck's Foot, Raccoonberry, American Mandrake)",
+   "botanisch": "Podophyllum peltatum"
+  },
+  "umbrella-tree": {
+   "einstufung": "giftig",
+   "name": "Umbrella Tree (Schefflera, Australian Ivy Palm, Octopus Tree, Starleaf)",
+   "botanisch": "Brassaia actinophylla"
+  },
+  "variable-dieffenbachia": {
+   "einstufung": "giftig",
+   "name": "Variable Dieffenbachia ()",
+   "botanisch": "Dieffenbachia picta"
+  },
+  "variegated-inch-plant": {
+   "einstufung": "giftig",
+   "name": "Variegated Inch Plant (Speedy Henry)",
+   "botanisch": "Tradescantia flumeninsis"
+  },
+  "variegated-laurel": {
+   "einstufung": "giftig",
+   "name": "Variegated Laurel (speedy henry)",
+   "botanisch": "Tradescantia flumeninsis"
+  },
+  "variegated-philodendron": {
+   "einstufung": "giftig",
+   "name": "Variegated Philodendron ()",
+   "botanisch": "Scindapsus, Philodendron spp"
+  },
+  "vinca": {
+   "einstufung": "giftig",
+   "name": "Vinca (Periwinkle, Running Myrtle)",
+   "botanisch": "Vinca rosea"
+  },
+  "virgins-bower": {
+   "einstufung": "giftig",
+   "name": "Virgin's Bower (Clematis, Leatherflower)",
+   "botanisch": "Clematis sp."
+  },
+  "wahoo": {
+   "einstufung": "giftig",
+   "name": "Wahoo (Burning Bush, Spindle Tree)",
+   "botanisch": "Euonymus occidentalis"
+  },
+  "wake-robin": {
+   "einstufung": "giftig",
+   "name": "Wake Robin (Arum, Lord-and-Ladies, Adam-and-Eve, Starch Root, Bobbins, Cuckoo Plant)",
+   "botanisch": "Arum maculatum"
+  },
+  "warneckei-dracaena": {
+   "einstufung": "giftig",
+   "name": "Warneckei Dracaena (Striped Dracaena, Janet Craig Plant)",
+   "botanisch": "Dracaena deremensis"
+  },
+  "water-flag": {
+   "einstufung": "giftig",
+   "name": "Water Flag (Iris, Snake Lily, Flag)",
+   "botanisch": "Iris species"
+  },
+  "water-hemlock": {
+   "einstufung": "giftig",
+   "name": "Water Hemlock (cowbane, poison parsnip)",
+   "botanisch": "Cicuta maculata"
+  },
+  "wax-leaf": {
+   "einstufung": "giftig",
+   "name": "Wax-Leaf (privet, amur, common privet)",
+   "botanisch": "Ligustrum japonicum"
+  },
+  "weeping-fig": {
+   "einstufung": "giftig",
+   "name": "Weeping Fig (fig, indian rubber plant)",
+   "botanisch": "Ficus sp."
+  },
+  "western-yew": {
+   "einstufung": "giftig",
+   "name": "Western Yew (English Yew, Pacific Yew, Japanese Yew, Anglo-Japanese Yew)",
+   "botanisch": "Taxus brevifolia"
+  },
+  "white-heads": {
+   "einstufung": "giftig",
+   "name": "White Heads (Ranger's Button)",
+   "botanisch": "Sphenosciadium capitellatum"
+  },
+  "wild-arum": {
+   "einstufung": "giftig",
+   "name": "Wild Arum (Black Calla, Wild Calla, Solomon's Lily)",
+   "botanisch": "Arum palestinum"
+  },
+  "wild-calla": {
+   "einstufung": "giftig",
+   "name": "Wild Calla (Black Calla, Wild Arum, Solomon's Lily)",
+   "botanisch": "Arum palestinum"
+  },
+  "wild-carnation": {
+   "einstufung": "giftig",
+   "name": "Wild Carnation (Carnation, Sweet William, Pinks)",
+   "botanisch": "Dianthus caryophyllus"
+  },
+  "wild-coffee": {
+   "einstufung": "giftig",
+   "name": "Wild Coffee (Geranium-Leaf Aralia, Coffee Tree)",
+   "botanisch": "Polyscias guilfoylei"
+  },
+  "winter-cherry": {
+   "einstufung": "giftig",
+   "name": "Winter Cherry (Natal Cherry, Jerusalem Cherry)",
+   "botanisch": "Solanum pseudocapsicum"
+  },
+  "winterberry": {
+   "einstufung": "giftig",
+   "name": "Winterberry (English Holly, European Holly, Oregon Holly, Inkberry, American Holly)",
+   "botanisch": "Ilex opaca"
+  },
+  "wisteria": {
+   "einstufung": "giftig",
+   "name": "Wisteria ()",
+   "botanisch": "Wisteria spp."
+  },
+  "wood-lily": {
+   "einstufung": "giftig",
+   "name": "Wood Lily ()",
+   "botanisch": "Lilium umbellatum"
+  },
+  "yarrow": {
+   "einstufung": "giftig",
+   "name": "Yarrow (Milfoil, Soilder's Woundwort, Dog Daisy Thousand Seal, Devil's Nettle, Old Man's Pepper )",
+   "botanisch": "Achillea millefolium"
+  },
+  "yellow-oleander": {
+   "einstufung": "giftig",
+   "name": "Yellow Oleander ()",
+   "botanisch": "Thevetia peruviana"
+  },
+  "yesterday-today-tomorrow": {
+   "einstufung": "giftig",
+   "name": "Yesterday, Today, Tomorrow (Morning-Noon-and-Night, Kiss-Me-Quick, Lady-of-the-Night, Fransiscan Rain Tree, Brunfelsia)",
+   "botanisch": "Brunfelsia species"
+  },
+  "yew": {
+   "einstufung": "giftig",
+   "name": "Yew (japanese yew)",
+   "botanisch": "Taxus spp."
+  },
+  "yew-pine": {
+   "einstufung": "giftig",
+   "name": "Yew Pine (buddhist pine)",
+   "botanisch": "Podocarpus macrophylla"
+  },
+  "yucca": {
+   "einstufung": "giftig",
+   "name": "Yucca ()",
+   "botanisch": "Yucca spp."
+  },
+  "acorn-squash": {
+   "einstufung": "ungiftig",
+   "name": "Acorn Squash (Similar plants:pumpkin, zucchini)",
+   "botanisch": "Cucurbita pepo"
+  },
+  "african-daisy": {
+   "einstufung": "ungiftig",
+   "name": "African Daisy (Barberton Daisy, Veldt Daisy, Transvaal Daisy, Gerber Daisy)",
+   "botanisch": "Gerbera jamesonii"
+  },
+  "african-violet": {
+   "einstufung": "ungiftig",
+   "name": "African Violet (Cape Marigold)",
+   "botanisch": "Saintpaulia spp."
+  },
+  "algaroba": {
+   "einstufung": "ungiftig",
+   "name": "Algaroba (Kiawe, Mesquite)",
+   "botanisch": "Prosopis limensis"
+  },
+  "aluminum-plant": {
+   "einstufung": "ungiftig",
+   "name": "Aluminum Plant (Watermelon Plant)",
+   "botanisch": "Pilea cadieri"
+  },
+  "alumroot": {
+   "einstufung": "ungiftig",
+   "name": "Alumroot (Coral Bells, Heuchera)",
+   "botanisch": "Heuchera sanguinea"
+  },
+  "alyssum": {
+   "einstufung": "ungiftig",
+   "name": "Alyssum (Alyssum varieties)",
+   "botanisch": "Alyssum spp."
+  },
+  "american-rubber-plant": {
+   "einstufung": "ungiftig",
+   "name": "American Rubber Plant (Pepper Face, Baby Rubber Plant)",
+   "botanisch": "Peperomia obtusifolia"
+  },
+  "amur-maple": {
+   "einstufung": "ungiftig",
+   "name": "Amur Maple (Maple, Amur)",
+   "botanisch": "Acer ginnala"
+  },
+  "anthericum-comosum": {
+   "einstufung": "ungiftig",
+   "name": "Anthericum Comosum (Ribbon Plant, Spider Plant, Spider Ivy)",
+   "botanisch": "Chlorophytum comosum"
+  },
+  "antirrhinum-multiflorum": {
+   "einstufung": "ungiftig",
+   "name": "Antirrhinum Multiflorum (Withered Snapdragon)",
+   "botanisch": "Antirrhinum multiflorum"
+  },
+  "arabian-gentian": {
+   "einstufung": "ungiftig",
+   "name": "Arabian Gentian (Persian Violet, German Violet)",
+   "botanisch": "Exacum affine"
+  },
+  "areca-palm": {
+   "einstufung": "ungiftig",
+   "name": "Areca Palm (Golden Butterfly Palm, Cane Palm, Golden Feather Palm, Yellow Palm)",
+   "botanisch": "Dypsis lutescens"
+  },
+  "aregelia": {
+   "einstufung": "ungiftig",
+   "name": "Aregelia (Crimson cup, Marbled fingernail,Blushing bromeliad, Ossifragi Vase, Miniature Marble plant)",
+   "botanisch": "Neoregalia spp."
+  },
+  "artillery-plant": {
+   "einstufung": "ungiftig",
+   "name": "Artillery Plant ()",
+   "botanisch": "Pilea microphylla"
+  },
+  "aspidium-falcatum": {
+   "einstufung": "ungiftig",
+   "name": "Aspidium falcatum (Fern Holly, Japanese Holly, Fish Tail)",
+   "botanisch": "Cyrtomium falcatum"
+  },
+  "australian-pine": {
+   "einstufung": "ungiftig",
+   "name": "Australian Pine (Norfolk Pine, House Pine, Norfolk Island Pine)",
+   "botanisch": "Araucaria heterophylla"
+  },
+  "autumn-olive": {
+   "einstufung": "ungiftig",
+   "name": "Autumn Olive (Silver Berry, Russian Olive)",
+   "botanisch": "Eleagnus spp."
+  },
+  "baby-rubber-plant": {
+   "einstufung": "ungiftig",
+   "name": "Baby Rubber Plant (Pepper Face, American Rubber Plant)",
+   "botanisch": "Peperomia obtusifolia"
+  },
+  "babys-breath": {
+   "einstufung": "ungiftig",
+   "name": "Baby’s Breath (Maidens Breath)",
+   "botanisch": "Gypsophila elegans"
+  },
+  "babys-tears": {
+   "einstufung": "ungiftig",
+   "name": "Baby’s Tears (Polka Dot Plant, Measles Plant, Flamingo Plant, Freckle Face, Pink Splash)",
+   "botanisch": "Hypoestes phyllostachya"
+  },
+  "bachelors-buttons": {
+   "einstufung": "ungiftig",
+   "name": "Bachelors Buttons (Cornflower, Bluebottle)",
+   "botanisch": "Centaurea cyanus"
+  },
+  "ball-fern": {
+   "einstufung": "ungiftig",
+   "name": "Ball Fern (Rabbit's Foot Fern, Squirrel Foot Fern, Deer Foot Fern, Hare Fern)",
+   "botanisch": "Davallia spp."
+  },
+  "bamboo": {
+   "einstufung": "ungiftig",
+   "name": "Bamboo (Golden Bamboo, Fishpole Bamboo)",
+   "botanisch": "Phyllostachys aurea"
+  },
+  "bamboo-palm": {
+   "einstufung": "ungiftig",
+   "name": "Bamboo Palm (Miniature Fish Tail Dwarf Palm, Parlor Palm, Good Luck Palm)",
+   "botanisch": "Chamaedorea elegans"
+  },
+  "bamboo-vine": {
+   "einstufung": "ungiftig",
+   "name": "Bamboo Vine (Blaspheme vine, Laurel-leaved Greenbrier)",
+   "botanisch": "Smilax laurifolia"
+  },
+  "banana": {
+   "einstufung": "ungiftig",
+   "name": "Banana (Plantain)",
+   "botanisch": "Musa acuminata"
+  },
+  "banana-squash": {
+   "einstufung": "ungiftig",
+   "name": "Banana Squash ()",
+   "botanisch": "Cucurbita maxima var. banana"
+  },
+  "barberton-daisy": {
+   "einstufung": "ungiftig",
+   "name": "Barberton Daisy (Transvaal Daisy, African Daisy, Veldt Daisy, Gerbera Daisy)",
+   "botanisch": "Gerbera jamesonii"
+  },
+  "barnabys-thistle": {
+   "einstufung": "ungiftig",
+   "name": "Barnaby's Thistle (Yellow Star Thistle)",
+   "botanisch": "Centaurea solstitialis"
+  },
+  "basil": {
+   "einstufung": "ungiftig",
+   "name": "Basil (Saint Joseph's Wort, Thai Basil, Sweet Basil)",
+   "botanisch": "Ocimum basilicum"
+  },
+  "beets": {
+   "einstufung": "ungiftig",
+   "name": "Beets (Beet Root, Red Beet, Swiss Chard, Roman Kale, Sugar Beet)",
+   "botanisch": "Beta vulgaris"
+  },
+  "begonia-climbing": {
+   "einstufung": "ungiftig",
+   "name": "Begonia, Climbing (Rex Begonia)",
+   "botanisch": "Cissus dicolor"
+  },
+  "begonia-trailing": {
+   "einstufung": "ungiftig",
+   "name": "Begonia, Trailing (Trailing Watermelon Begonia)",
+   "botanisch": "Pellionia daveauana"
+  },
+  "belmore-sentry-palm": {
+   "einstufung": "ungiftig",
+   "name": "Belmore Sentry Palm (Curly Palm)",
+   "botanisch": "Howea belmoreana"
+  },
+  "big-shagbark-hickory": {
+   "einstufung": "ungiftig",
+   "name": "Big Shagbark Hickory (Big Shellbark Hickory, Shellbark Hickory, Shagbark Hickory)",
+   "botanisch": "Carya laciniosa"
+  },
+  "big-shellbark-hickory": {
+   "einstufung": "ungiftig",
+   "name": "Big Shellbark Hickory (Shellbark Hickory)",
+   "botanisch": "Carya laciniosa"
+  },
+  "bitter-pecan": {
+   "einstufung": "ungiftig",
+   "name": "Bitter Pecan (Water Hickory)",
+   "botanisch": "Carya aquatica"
+  },
+  "bitternut": {
+   "einstufung": "ungiftig",
+   "name": "Bitternut ()",
+   "botanisch": "Carya cordiformis"
+  },
+  "black-haw": {
+   "einstufung": "ungiftig",
+   "name": "Black Haw (Wild Raisin, Tea Plant, Cowberry, Nannyberry, Sweet Viburnum, Nanny Plum, Sheepberry, Sweetberry)",
+   "botanisch": "Viburnum lentago"
+  },
+  "black-hawthorn": {
+   "einstufung": "ungiftig",
+   "name": "Black Hawthorn (Weisdornbluten, Blackthorn, Thorn Apple, Thorn Plum, Pirliteiro, Red Hawthorn, May Bush, Oxyacantha, Haw Apple, Black Haw, Aubepine)",
+   "botanisch": "Crataegus douglasii"
+  },
+  "black-walnut": {
+   "einstufung": "ungiftig",
+   "name": "Black Walnut ()",
+   "botanisch": "Juglans nigra"
+  },
+  "blackjack-pine": {
+   "einstufung": "ungiftig",
+   "name": "Blackjack Pine (Ponderosa Pine, Western Yellow Pine, Yellow Pine, Bull Pine)",
+   "botanisch": "Pinus ponderosa"
+  },
+  "blaspheme-vine": {
+   "einstufung": "ungiftig",
+   "name": "Blaspheme Vine (Blaspheme vine, Laurel-leaved Greenbrier, Bamboo Vine)",
+   "botanisch": "Smilax laurifolia"
+  },
+  "bloodleaf": {
+   "einstufung": "ungiftig",
+   "name": "Bloodleaf (Chicken Gizzard, Yellow Bloodleaf, Joseph's Coat)",
+   "botanisch": "Iresine herbstii"
+  },
+  "blooming-sally": {
+   "einstufung": "ungiftig",
+   "name": "Blooming Sally (Willow Herb, Great Willow Herb, Fire Weed)",
+   "botanisch": "Epilobium angustifolium"
+  },
+  "blue-bead": {
+   "einstufung": "ungiftig",
+   "name": "Blue Bead (Corn Lily)",
+   "botanisch": "Clintonia borealis"
+  },
+  "blue-daisy": {
+   "einstufung": "ungiftig",
+   "name": "Blue Daisy (Felicia, Blue Marguerite)",
+   "botanisch": "Felicia amelloides"
+  },
+  "blue-echeveria": {
+   "einstufung": "ungiftig",
+   "name": "Blue Echeveria (Maroon Chenille Plant, Painted Lady, Copper Rose, Wax Rosette, Plush Plant)",
+   "botanisch": "Echeveria glauca"
+  },
+  "blue-eyed-daisy": {
+   "einstufung": "ungiftig",
+   "name": "Blue Eyed Daisy (Blue-eyed African Daisy)",
+   "botanisch": "Arctotis stoechadifolia"
+  },
+  "blue-dicks": {
+   "einstufung": "ungiftig",
+   "name": "Blue-dicks (Wild Hyacinth)",
+   "botanisch": "Dichelostemma pulchellum"
+  },
+  "blue-dicks-2": {
+   "einstufung": "ungiftig",
+   "name": "Blue-dicks 2 (Wild Hyacinth)",
+   "botanisch": "Hookera pulchella"
+  },
+  "blue-dicks-3": {
+   "einstufung": "ungiftig",
+   "name": "Blue-dicks 3 (Wild Hyacinth)",
+   "botanisch": "Brodiaea pulchella"
+  },
+  "blue-eyed-african-daisy": {
+   "einstufung": "ungiftig",
+   "name": "Blue-eyed African Daisy (Blue-eyed Daisy)",
+   "botanisch": "Arctotis stoechadifolia"
+  },
+  "bluebottle": {
+   "einstufung": "ungiftig",
+   "name": "Bluebottle (Cornflower, Bachelors Buttons)",
+   "botanisch": "Centaurea cyanus"
+  },
+  "blunt-leaf-peperomia": {
+   "einstufung": "ungiftig",
+   "name": "Blunt Leaf Peperomia (Pepper Face, Baby Rubber Plant, American Rubber Plant)",
+   "botanisch": "Peperomia obtusifolia"
+  },
+  "blushing-bromeliad": {
+   "einstufung": "ungiftig",
+   "name": "Blushing Bromeliad (Crimson cup, Marbled fingernail, Blushing Bromeliad, Ossifragi Vase, Miniature Marble plant, Aregelia)",
+   "botanisch": "Neoregalia spp."
+  },
+  "bold-sword-fern": {
+   "einstufung": "ungiftig",
+   "name": "Bold Sword Fern ()",
+   "botanisch": "Nephrolepis biserrata"
+  },
+  "boston-fern": {
+   "einstufung": "ungiftig",
+   "name": "Boston Fern ()",
+   "botanisch": "Nephrolepis exalta bostoniensis"
+  },
+  "bottle-palm": {
+   "einstufung": "ungiftig",
+   "name": "Bottle Palm (Elephant-foot Tree, Pony Tail Plant)",
+   "botanisch": "Beaucarnea recurvata"
+  },
+  "bottle-palm-2": {
+   "einstufung": "ungiftig",
+   "name": "Bottle Palm 2 (Elephant-foot Tree, Pony Tail Plant)",
+   "botanisch": "Nolina tuberculata"
+  },
+  "bottlebrush": {
+   "einstufung": "ungiftig",
+   "name": "Bottlebrush (Weeping Bottlebrush, Prickly Bottlebrush, Crimson Bottlebrush)",
+   "botanisch": "Callistemon species"
+  },
+  "brazilian-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Brazilian Orchid ()",
+   "botanisch": "Sophronitis spp."
+  },
+  "brides-bonnet": {
+   "einstufung": "ungiftig",
+   "name": "Bride's Bonnet (Queencup)",
+   "botanisch": "Clintonia uniflora"
+  },
+  "bristly-greenbrier": {
+   "einstufung": "ungiftig",
+   "name": "Bristly Greenbrier (Hagbrier, Hellfetter)",
+   "botanisch": "Smilax hispida"
+  },
+  "brodiaea-pulchella": {
+   "einstufung": "ungiftig",
+   "name": "Brodiaea Pulchella (Wild Hyacinth, Blue-dicks)",
+   "botanisch": "Dichelostemma pulchellum"
+  },
+  "broom-hickory": {
+   "einstufung": "ungiftig",
+   "name": "Broom Hickory (Big Shellbark Hickory, Shellbark Hickory)",
+   "botanisch": "Carya laciniosa"
+  },
+  "bullbrier": {
+   "einstufung": "ungiftig",
+   "name": "Bullbrier (Catbrier, Horsebrier, Common Greenbrier)",
+   "botanisch": "Smilax rotundifolia"
+  },
+  "bur-gourd": {
+   "einstufung": "ungiftig",
+   "name": "Bur Gourd (Goareberry Gourd, Gooseberry Gourd, West Indian Gherkin)",
+   "botanisch": "Cucumis anguria"
+  },
+  "burros-tail": {
+   "einstufung": "ungiftig",
+   "name": "Burro's Tail (Horse's Tail, Donkey's Tail, Lamb's Tail)",
+   "botanisch": "Sedum morganianum"
+  },
+  "buttercup-squash": {
+   "einstufung": "ungiftig",
+   "name": "Buttercup Squash ()",
+   "botanisch": "Cucurbita maxima cv buttercup"
+  },
+  "butterfly-ginger": {
+   "einstufung": "ungiftig",
+   "name": "Butterfly Ginger (White Ginger, Cinnamon Jasmine, Garland Flower, Ginger Lily)",
+   "botanisch": "Hedychium coronarium"
+  },
+  "butternut-squash": {
+   "einstufung": "ungiftig",
+   "name": "Butternut Squash ()",
+   "botanisch": "Cucurbita maxima cv butternut"
+  },
+  "buzzy-lizzie": {
+   "einstufung": "ungiftig",
+   "name": "Buzzy Lizzie (Giant Touch-Me-Not, Impatience Plant, Patient Lucy, Patient Plant, Tangerine Impatience)",
+   "botanisch": "Impatiens spp."
+  },
+  "caeroba": {
+   "einstufung": "ungiftig",
+   "name": "Caeroba (Rattle Snake Plant, Peacock Plant, Zebra Plant)",
+   "botanisch": "Calathea insignis"
+  },
+  "calathea": {
+   "einstufung": "ungiftig",
+   "name": "Calathea ()",
+   "botanisch": "Calathea spp."
+  },
+  "calathea-lancifolia-2": {
+   "einstufung": "ungiftig",
+   "name": "Calathea Lancifolia 2 ()",
+   "botanisch": "Maranta insignis"
+  },
+  "calathea-lancifolia-3": {
+   "einstufung": "ungiftig",
+   "name": "Calathea Lancifolia 3 ()",
+   "botanisch": "Calathea insignis"
+  },
+  "california-pitcher-plant": {
+   "einstufung": "ungiftig",
+   "name": "California Pitcher Plant (Cobra Orchid, Cobra Plant, Cobra Lily, Chrysamphora)",
+   "botanisch": "Darlingtonia californica"
+  },
+  "callistemon-brachyandrus": {
+   "einstufung": "ungiftig",
+   "name": "Callistemon Brachyandrus (Weeping Bottlebrush, Prickly Bottlebrush, Crimson Bottlebrush, Bottlebrush, Callistemon brachyandrus)",
+   "botanisch": "Callistemon species"
+  },
+  "callistemon-citrinus": {
+   "einstufung": "ungiftig",
+   "name": "Callistemon citrinus (Crimson Bottlebrush)",
+   "botanisch": "Callistemon citrinus"
+  },
+  "callistemon-viminalis": {
+   "einstufung": "ungiftig",
+   "name": "Callistemon viminalis (Weeping Bottlebrush, Prickly Bottlebrush, Crimson Bottlebrush)",
+   "botanisch": "Callistemon viminalis"
+  },
+  "calochortus-nuttalli": {
+   "einstufung": "ungiftig",
+   "name": "Calochortus nuttalli (Sego Lily, Star Tulip, Mariposa Lily, Cat Ear, Butterfly Tulip)",
+   "botanisch": "Calochortus spp."
+  },
+  "camellia": {
+   "einstufung": "ungiftig",
+   "name": "Camellia (Common Camellia, Peony Camellia)",
+   "botanisch": "Camellia japonica"
+  },
+  "canada-hemlock": {
+   "einstufung": "ungiftig",
+   "name": "Canada Hemlock ()",
+   "botanisch": "Tsuga canadensis"
+  },
+  "canary-date-palm": {
+   "einstufung": "ungiftig",
+   "name": "Canary Date Palm ()",
+   "botanisch": "Phoenix canariensis"
+  },
+  "candle-plant": {
+   "einstufung": "ungiftig",
+   "name": "Candle Plant ()",
+   "botanisch": "Plectranthus coleoides"
+  },
+  "candycorn-plant": {
+   "einstufung": "ungiftig",
+   "name": "Candycorn Plant ()",
+   "botanisch": "Hypocyrta nummularia"
+  },
+  "cane-palm": {
+   "einstufung": "ungiftig",
+   "name": "Cane Palm (Golden Butterfly Palm, Areca Palm, Golden Feather Palm, Yellow Palm)",
+   "botanisch": "Dypsis lutescens, chrysalidocarpus lutescens (alternate scientific name)"
+  },
+  "canna": {
+   "einstufung": "ungiftig",
+   "name": "Canna (Achira, Indian shot, African arrow root, edible canna, purple arrow root, sierra leone arrow root)",
+   "botanisch": "Canna indica"
+  },
+  "canna-lily": {
+   "einstufung": "ungiftig",
+   "name": "Canna Lily (Common Garden Canna)",
+   "botanisch": "Canna generalis"
+  },
+  "canterbury-bell": {
+   "einstufung": "ungiftig",
+   "name": "Canterbury-bell ()",
+   "botanisch": "Gloxinia perennis"
+  },
+  "cape-marigold": {
+   "einstufung": "ungiftig",
+   "name": "Cape Marigold (African Daisy)",
+   "botanisch": "Dimorphotheca pluvialis"
+  },
+  "cape-primrose": {
+   "einstufung": "ungiftig",
+   "name": "Cape Primrose (Twisted Fruit, Bavarian Belle)",
+   "botanisch": "Streptocarpus spp."
+  },
+  "carob": {
+   "einstufung": "ungiftig",
+   "name": "Carob (Sugar Pod, Locust Pods, Algaroba, Carob Tree Kharoub, Beans)",
+   "botanisch": "Ceratonia siliqua"
+  },
+  "caroba": {
+   "einstufung": "ungiftig",
+   "name": "Caroba (Caaroba, Carob Tree, Carobhina, Bignonia)",
+   "botanisch": "Jacaranda procera"
+  },
+  "carolina-hemlock": {
+   "einstufung": "ungiftig",
+   "name": "Carolina Hemlock ()",
+   "botanisch": "Tsuga caroliniana"
+  },
+  "carrion-flower": {
+   "einstufung": "ungiftig",
+   "name": "Carrion Flower (Jacob's Ladder)",
+   "botanisch": "Smilax herbacea"
+  },
+  "carrion-flower-2": {
+   "einstufung": "ungiftig",
+   "name": "Carrion Flower 2 (Hairy Toad Plant)",
+   "botanisch": "Stapelia hirsata"
+  },
+  "carrot-fern": {
+   "einstufung": "ungiftig",
+   "name": "Carrot Fern ()",
+   "botanisch": "Onychium japonica"
+  },
+  "carrot-flower": {
+   "einstufung": "ungiftig",
+   "name": "Carrot Flower (Garden Carrot)",
+   "botanisch": "Daucus carota var. sativa"
+  },
+  "casaba-melon": {
+   "einstufung": "ungiftig",
+   "name": "Casaba Melon (Honeydew Melon, True Cantaloupe, Muskmelon)",
+   "botanisch": "Cucumis melo"
+  },
+  "cast-iron-plant": {
+   "einstufung": "ungiftig",
+   "name": "Cast Iron Plant (Bar Room Plant, Iron Plant, Variegated Cast Iron Plant)",
+   "botanisch": "Aspidistra elatior"
+  },
+  "cat-brier": {
+   "einstufung": "ungiftig",
+   "name": "Cat Brier (China Root, Ti-hu-ling, Shiny Leaf Smilax)",
+   "botanisch": "Smilax glabra"
+  },
+  "cat-ear": {
+   "einstufung": "ungiftig",
+   "name": "Cat Ear (Sego Lily, Star Tulip, Mariposa Lily, Cat Ear, Butterfly Tulip, Calochortus)",
+   "botanisch": "Calochortus spp."
+  },
+  "cattleya-labiata": {
+   "einstufung": "ungiftig",
+   "name": "Cattleya Labiata (Crimson Cattleya, Ruby-lipped Cattleya)",
+   "botanisch": "Cattleya labiata"
+  },
+  "celosia-globosa": {
+   "einstufung": "ungiftig",
+   "name": "Celosia Globosa (Globe Amarantha, Perpetua)",
+   "botanisch": "Celosia globosa"
+  },
+  "celosia-plumosa": {
+   "einstufung": "ungiftig",
+   "name": "Celosia Plumosa (Cockscomb)",
+   "botanisch": "Celosia plumosa"
+  },
+  "celosia-spicata": {
+   "einstufung": "ungiftig",
+   "name": "Celosia Spicata (Flamingo Feather)",
+   "botanisch": "Celosia spicata"
+  },
+  "chamaedorea": {
+   "einstufung": "ungiftig",
+   "name": "Chamaedorea (Miniature Fish Tail Dwarf Palm, Parlor Palm, Good Luck Palm)",
+   "botanisch": "Chamaedorea elegans"
+  },
+  "chaparral": {
+   "einstufung": "ungiftig",
+   "name": "Chaparral (Creosote Bush, Greasewood)",
+   "botanisch": "Larrea tridentata"
+  },
+  "chervil": {
+   "einstufung": "ungiftig",
+   "name": "Chervil (Garden Chervil, French Parsley)",
+   "botanisch": "Anthriscus cerefolium"
+  },
+  "chestnut": {
+   "einstufung": "ungiftig",
+   "name": "Chestnut (American Chestnut)",
+   "botanisch": "Castanea dentata"
+  },
+  "chicken-gizzard": {
+   "einstufung": "ungiftig",
+   "name": "Chicken-Gizzard (Joseph's Coat, Bloodleaf Plant)",
+   "botanisch": "Iresine herbstii"
+  },
+  "chickens-and-hens": {
+   "einstufung": "ungiftig",
+   "name": "Chickens and Hens (Hens and Chickens, Mother Hens and Chicks)",
+   "botanisch": "Echeveria elegans"
+  },
+  "chin-lao-shu": {
+   "einstufung": "ungiftig",
+   "name": "Chin-lao-shu (China Root, Ti-hu-ling, Shiny Leaf Smilax, Catbrier)",
+   "botanisch": "Smilax glabra"
+  },
+  "china-aster": {
+   "einstufung": "ungiftig",
+   "name": "China Aster (Annual Aster, Aster Sinensis)",
+   "botanisch": "Callistephus chinensis"
+  },
+  "china-root": {
+   "einstufung": "ungiftig",
+   "name": "China Root (Catbrier, Ti-hu-ling, Shiny Leaf Smilax)",
+   "botanisch": "Smilax glabra"
+  },
+  "chinese-plumbago": {
+   "einstufung": "ungiftig",
+   "name": "Chinese Plumbago ()",
+   "botanisch": "Ceratostigma willmottianum"
+  },
+  "chlorophytum": {
+   "einstufung": "ungiftig",
+   "name": "Chlorophytum (Ribbon Plant, Spider Ivy, Spider Plant)",
+   "botanisch": "Anthericum comosum"
+  },
+  "chlorophytum-bichetti": {
+   "einstufung": "ungiftig",
+   "name": "Chlorophytum bichetti (Saint Bernard's Lily)",
+   "botanisch": "Chlorophytum bichetti"
+  },
+  "chocolate-soldier": {
+   "einstufung": "ungiftig",
+   "name": "Chocolate Soldier (Lace-Flower Vine, Episcia)",
+   "botanisch": "Episcia dianthiflora"
+  },
+  "christmas-cactus": {
+   "einstufung": "ungiftig",
+   "name": "Christmas Cactus (Easter Cactus)",
+   "botanisch": "Schlumbergera bridgesii"
+  },
+  "christmas-dagger": {
+   "einstufung": "ungiftig",
+   "name": "Christmas Dagger (Christmas Dagger Fern)",
+   "botanisch": "Polystichum acrostichoides"
+  },
+  "christmas-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Christmas Orchid (Winter Cattleya)",
+   "botanisch": "Cattleya trianaei"
+  },
+  "christmas-palm": {
+   "einstufung": "ungiftig",
+   "name": "Christmas Palm (Manila Palm)",
+   "botanisch": "Adonidia merrillii"
+  },
+  "cilantro": {
+   "einstufung": "ungiftig",
+   "name": "Cilantro (Coriander, Chinese Parsley, Dhania)",
+   "botanisch": "Coriandrum sativum"
+  },
+  "cinnamon": {
+   "einstufung": "ungiftig",
+   "name": "Cinnamon ()",
+   "botanisch": "Cinnamomum zeylanicum"
+  },
+  "cinquefoil": {
+   "einstufung": "ungiftig",
+   "name": "Cinquefoil (Silver Cinquefoil, Shrubby Cinquefoil, Rough Cinquefoil, Sulfur Cinquefoil, Rock Cinquefoil)",
+   "botanisch": "Potentilla spp."
+  },
+  "cirrhopetalum": {
+   "einstufung": "ungiftig",
+   "name": "Cirrhopetalum (Old World Orchid)",
+   "botanisch": "Bulbophyllum appendiculatum"
+  },
+  "clearweed": {
+   "einstufung": "ungiftig",
+   "name": "Clearweed (Coolwort, Richweed)",
+   "botanisch": "Pilea pumila"
+  },
+  "cliff-brake": {
+   "einstufung": "ungiftig",
+   "name": "Cliff Brake (Button Fern, Green Cliff Brack, Cliff Break)",
+   "botanisch": "Pellaea rotundifolia"
+  },
+  "club-moss": {
+   "einstufung": "ungiftig",
+   "name": "Club Moss (Cushion Moss, Irish Moss, Krauss' Spikemoss, Spreading Club Moss, Trailing Irish Moss)",
+   "botanisch": "Selaginella kraussiana"
+  },
+  "cocks-comb": {
+   "einstufung": "ungiftig",
+   "name": "Cocks Comb (Pile Wort, Lady Bleeding, Red Cocks Comb)",
+   "botanisch": "Amaranthus hypochondriacus"
+  },
+  "cocktail-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Cocktail Orchid ()",
+   "botanisch": "Cattleya forbesii"
+  },
+  "collinia-elegans": {
+   "einstufung": "ungiftig",
+   "name": "Collinia Elegans (Miniature Fish Tail Dwarf Palm, Parlor Palm, Good Luck Palm)",
+   "botanisch": "Chamaedorea elegans"
+  },
+  "common-camellia": {
+   "einstufung": "ungiftig",
+   "name": "Common Camellia (Camellia, Peony Camellia)",
+   "botanisch": "Camellia japonica; Thea japonica"
+  },
+  "common-catbrier": {
+   "einstufung": "ungiftig",
+   "name": "Common Catbrier (Catbrier, Horsebrier, Common Greenbrier)",
+   "botanisch": "Smilax rotundifolia"
+  },
+  "common-garden-canna": {
+   "einstufung": "ungiftig",
+   "name": "Common Garden Canna (Common Garden Canna)",
+   "botanisch": "Canna generalis"
+  },
+  "common-greenbrier": {
+   "einstufung": "ungiftig",
+   "name": "Common Greenbrier (Catbrier, Horsebrier, Common Greenbrier)",
+   "botanisch": "Smilax rotundifolia"
+  },
+  "common-snapdragon": {
+   "einstufung": "ungiftig",
+   "name": "Common Snapdragon (Garden Snapdragon)",
+   "botanisch": "Antirrhinum majus"
+  },
+  "common-staghorn-fern": {
+   "einstufung": "ungiftig",
+   "name": "Common Staghorn Fern ()",
+   "botanisch": "Platycerium bifurcatum"
+  },
+  "confederate-jasmine": {
+   "einstufung": "ungiftig",
+   "name": "Confederate Jasmine (Star Jasmine)",
+   "botanisch": "Trachelospermum jasminoides"
+  },
+  "coolwort": {
+   "einstufung": "ungiftig",
+   "name": "Coolwort (Clearweed, Richweed)",
+   "botanisch": "Pilea pumila"
+  },
+  "copper-rose": {
+   "einstufung": "ungiftig",
+   "name": "Copper Rose ()",
+   "botanisch": "Echeveria multicaulis"
+  },
+  "coral-bells": {
+   "einstufung": "ungiftig",
+   "name": "Coral Bells (Coral Bells, Heuchera)",
+   "botanisch": "Heuchera sanguinea"
+  },
+  "coreopsis": {
+   "einstufung": "ungiftig",
+   "name": "Coreopsis (Tickseed)",
+   "botanisch": "Coreopsis spp."
+  },
+  "cornflower": {
+   "einstufung": "ungiftig",
+   "name": "Cornflower (Bachelor's Buttons, Bluebottle)",
+   "botanisch": "Centaurea cyanus"
+  },
+  "crape-myrtle": {
+   "einstufung": "ungiftig",
+   "name": "Crape Myrtle (Crepe Myrtle)",
+   "botanisch": "Lagerstroemia indica"
+  },
+  "creeping-charlie": {
+   "einstufung": "ungiftig",
+   "name": "Creeping Charlie (Swedish Ivy (Plectranthus))",
+   "botanisch": "Pilea nummulariifolia"
+  },
+  "creeping-gloxinia": {
+   "einstufung": "ungiftig",
+   "name": "Creeping Gloxinia (Maurandya)",
+   "botanisch": "Asarina erubescens"
+  },
+  "creeping-mahonia": {
+   "einstufung": "ungiftig",
+   "name": "Creeping Mahonia (Tall Mahonia, Mountain Grape, Oregon Grape, Oregon Holly, Holly-leaved Barberry)",
+   "botanisch": "Mahonia aquifolium"
+  },
+  "creeping-pilea": {
+   "einstufung": "ungiftig",
+   "name": "Creeping Pilea (Swedish Ivy (Plectranthus), Creeping Charlie)",
+   "botanisch": "Pilea nummulariifolia"
+  },
+  "creeping-rubus": {
+   "einstufung": "ungiftig",
+   "name": "Creeping Rubus (Strawberryleaf Raspberry)",
+   "botanisch": "Rubus pedatus"
+  },
+  "creeping-zinnia": {
+   "einstufung": "ungiftig",
+   "name": "Creeping Zinnia ()",
+   "botanisch": "Sanvitalia spp."
+  },
+  "crepe-myrtle": {
+   "einstufung": "ungiftig",
+   "name": "Crepe Myrtle (Crape Myrtle)",
+   "botanisch": "Lagerstroemia indica"
+  },
+  "crimson-bottlebush": {
+   "einstufung": "ungiftig",
+   "name": "Crimson Bottlebush (Weeping Bottlebrush, Prickly Bottlebrush, Bottlebrush)",
+   "botanisch": "Callistemon species"
+  },
+  "crimson-cup": {
+   "einstufung": "ungiftig",
+   "name": "Crimson Cup (Marbled fingernail,Blushing bromeliad, Ossifragi Vase, Miniature Marble plant, Aregelia)",
+   "botanisch": "Neoregalia spp."
+  },
+  "crisped-feather-fern": {
+   "einstufung": "ungiftig",
+   "name": "Crisped Feather Fern (Bold-Sword Fern)",
+   "botanisch": "Nephrolepis biserrata"
+  },
+  "crossandra": {
+   "einstufung": "ungiftig",
+   "name": "Crossandra ()",
+   "botanisch": "Crossandra species"
+  },
+  "cucumber": {
+   "einstufung": "ungiftig",
+   "name": "Cucumber (Garden Cucumber)",
+   "botanisch": "Cucumis sativus"
+  },
+  "cushion-aloe": {
+   "einstufung": "ungiftig",
+   "name": "Cushion Aloe ()",
+   "botanisch": "Aloe retusa"
+  },
+  "cushion-moss": {
+   "einstufung": "ungiftig",
+   "name": "Cushion Moss (Club Moss, Irish Moss, Krauss' Spikemoss, Spreading Club Moss, Trailing Irish Moss)",
+   "botanisch": "Selaginella kraussiana"
+  },
+  "cyrtudeira": {
+   "einstufung": "ungiftig",
+   "name": "Cyrtudeira (Flame African Violet, Frosty, Flame, Moss agate, Lady Lou, Red African Violet, Acajou)",
+   "botanisch": "Episcia reptans"
+  },
+  "dainty-rabbits-foot-fern": {
+   "einstufung": "ungiftig",
+   "name": "Dainty Rabbits-Foot Fern (Lacy Paw, Lacy Hare's Foot)",
+   "botanisch": "Davallia fejeensis"
+  },
+  "dallas-fern": {
+   "einstufung": "ungiftig",
+   "name": "Dallas Fern (Bold Sword Fern)",
+   "botanisch": "Nephrolepis biserrata"
+  },
+  "dancing-doll-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Dancing Doll Orchid ()",
+   "botanisch": "Oncidium flexuosum"
+  },
+  "desert-trumpet": {
+   "einstufung": "ungiftig",
+   "name": "Desert Trumpet ()",
+   "botanisch": "Eriogonium inflatum"
+  },
+  "dichelostemma": {
+   "einstufung": "ungiftig",
+   "name": "Dichelostemma (Several varieties)",
+   "botanisch": "Dichelostemma species"
+  },
+  "dichorisandra-reginae": {
+   "einstufung": "ungiftig",
+   "name": "Dichorisandra Reginae (Queen's Spiderwort)",
+   "botanisch": "Dichorisandra reginae"
+  },
+  "dill": {
+   "einstufung": "ungiftig",
+   "name": "Dill ()",
+   "botanisch": "Anethum graveolena"
+  },
+  "dinteranthus": {
+   "einstufung": "ungiftig",
+   "name": "Dinteranthus ()",
+   "botanisch": "Dinteranthus vanzylii"
+  },
+  "duffii-fern": {
+   "einstufung": "ungiftig",
+   "name": "Duffii Fern (Duffy Fern, Lemon Button Fern)",
+   "botanisch": "Nephrolepsis cordifolia 'duffii'"
+  },
+  "dwarf-date-palm": {
+   "einstufung": "ungiftig",
+   "name": "Dwarf Date Palm ()",
+   "botanisch": "Phoenix acaulis"
+  },
+  "dwarf-feather-palm": {
+   "einstufung": "ungiftig",
+   "name": "Dwarf Feather Palm ()",
+   "botanisch": "Nephrolepis exalta"
+  },
+  "dwarf-palm": {
+   "einstufung": "ungiftig",
+   "name": "Dwarf Palm (Good Luck palm, Parlor palm)",
+   "botanisch": "Chamaedorea elegans"
+  },
+  "dwarf-rose-stripe-star": {
+   "einstufung": "ungiftig",
+   "name": "Dwarf Rose-Stripe Star ()",
+   "botanisch": "Cryptanthus bivattus minor"
+  },
+  "dwarf-royal-palm": {
+   "einstufung": "ungiftig",
+   "name": "Dwarf Royal Palm ()",
+   "botanisch": "Veitchia merillii"
+  },
+  "dwarf-whitman-fern": {
+   "einstufung": "ungiftig",
+   "name": "Dwarf Whitman Fern ()",
+   "botanisch": "Nephrolepsis cordifolia plumosa"
+  },
+  "earth-star": {
+   "einstufung": "ungiftig",
+   "name": "Earth Star (Starfish plant, Green earth star, Vary-leaf star)",
+   "botanisch": "Cryptanthus bivattus minor"
+  },
+  "easter-cattleya": {
+   "einstufung": "ungiftig",
+   "name": "Easter Cattleya (Easter Orchid)",
+   "botanisch": "Cattleya mossiae"
+  },
+  "easter-daisy": {
+   "einstufung": "ungiftig",
+   "name": "Easter Daisy ()",
+   "botanisch": "Townsendia sericea"
+  },
+  "easter-lily-cactus": {
+   "einstufung": "ungiftig",
+   "name": "Easter Lily Cactus ()",
+   "botanisch": "Echinopsis multiplex"
+  },
+  "easter-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Easter Orchid (Easter Cattleya)",
+   "botanisch": "Cattleya mossiae"
+  },
+  "edible-banana": {
+   "einstufung": "ungiftig",
+   "name": "Edible Banana ()",
+   "botanisch": "Musa acuminata"
+  },
+  "emerald-ripple-peperomia": {
+   "einstufung": "ungiftig",
+   "name": "Emerald Ripple Peperomia (Green ripple peperomia, Little fantasy peperpmia)",
+   "botanisch": "Peperomia caperata"
+  },
+  "english-hawthorn": {
+   "einstufung": "ungiftig",
+   "name": "English Hawthorn (Midland hawthorn, Smooth hawthorn)",
+   "botanisch": "Crataegus laevigata"
+  },
+  "episcia": {
+   "einstufung": "ungiftig",
+   "name": "Episcia (Lace-Flower Vine, Chocolate Soldier)",
+   "botanisch": "Episcia dianthiflora"
+  },
+  "fairy-fountain": {
+   "einstufung": "ungiftig",
+   "name": "Fairy Fountain (Feathered Amaranth, Woolflower)",
+   "botanisch": "Celosia cristata"
+  },
+  "false-aralia": {
+   "einstufung": "ungiftig",
+   "name": "False Aralia ()",
+   "botanisch": "Dizygotheca elegantissima"
+  },
+  "fan-tufted-palm": {
+   "einstufung": "ungiftig",
+   "name": "Fan Tufted Palm (Lady Palm)",
+   "botanisch": "Rhapis flabelliformis"
+  },
+  "feather-palm": {
+   "einstufung": "ungiftig",
+   "name": "Feather Palm ()",
+   "botanisch": "Nephrolepis exaltata"
+  },
+  "fennel": {
+   "einstufung": "ungiftig",
+   "name": "Fennel (Florence Fennel, Finocchio)",
+   "botanisch": "Foeniculum vulgare"
+  },
+  "fiery-reed-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Fiery Reed Orchid ()",
+   "botanisch": "Epidendrum ibaguense"
+  },
+  "fig-leaf-gourd": {
+   "einstufung": "ungiftig",
+   "name": "Fig Leaf Gourd (Malabar Gourd)",
+   "botanisch": "Cucurbita ficifolia"
+  },
+  "figleaf-palm": {
+   "einstufung": "ungiftig",
+   "name": "Figleaf Palm (Formosa rice tree, Glossy-leaved paper plant, Big-leaf paper plant)",
+   "botanisch": "Fatsia japonica"
+  },
+  "fingernail-plant": {
+   "einstufung": "ungiftig",
+   "name": "Fingernail Plant ()",
+   "botanisch": "Neoregelia spectabilis"
+  },
+  "fire-weed": {
+   "einstufung": "ungiftig",
+   "name": "Fire Weed (Blooming Sally, Great Willow-Herb)",
+   "botanisch": "Epilobium angustifolium"
+  },
+  "fish-tail-fern": {
+   "einstufung": "ungiftig",
+   "name": "Fish Tail Fern ()",
+   "botanisch": "Cyrtomium falcatum"
+  },
+  "flame-african-violet": {
+   "einstufung": "ungiftig",
+   "name": "Flame African Violet (Flame violet, Red violet)",
+   "botanisch": "Episcia reptans"
+  },
+  "flame-woods": {
+   "einstufung": "ungiftig",
+   "name": "Flame of the Woods (Maui sunset)",
+   "botanisch": "Ixora coccinea"
+  },
+  "florida-butterfly-orchid-encyclia-tampensis": {
+   "einstufung": "ungiftig",
+   "name": "Florida Butterfly Orchid (Encyclia tampensis) (Butterfly orchid)",
+   "botanisch": "Encyclia tampensis"
+  },
+  "florida-butterfly-orchid-epidendrum-tampense": {
+   "einstufung": "ungiftig",
+   "name": "Florida Butterfly Orchid (Epidendrum tampense) (Scarlet Orchid)",
+   "botanisch": "Epidendrum tampense"
+  },
+  "fluffy-ruffles": {
+   "einstufung": "ungiftig",
+   "name": "Fluffy Ruffles ()",
+   "botanisch": "Nephrolepsis exalta"
+  },
+  "forster-sentry-palm": {
+   "einstufung": "ungiftig",
+   "name": "Forster Sentry Palm (Kentia palm)",
+   "botanisch": "Howea forsteriana"
+  },
+  "fortunes-palm": {
+   "einstufung": "ungiftig",
+   "name": "Fortunes Palm (Chusan palm)",
+   "botanisch": "Trachycarpus fortunei"
+  },
+  "freckle-face": {
+   "einstufung": "ungiftig",
+   "name": "Freckle Face (Polka Dot Plant, Measles Plant, Flamingo Plant, Baby’s Tears)",
+   "botanisch": "Hypoestes phyllostachya"
+  },
+  "friendship-plant": {
+   "einstufung": "ungiftig",
+   "name": "Friendship Plant ()",
+   "botanisch": "Pilea involucrata"
+  },
+  "garden-marigold": {
+   "einstufung": "ungiftig",
+   "name": "Garden Marigold (Marigold, Mary Bud, Gold bloom, Pot marigold)",
+   "botanisch": "Calendula officinalis"
+  },
+  "garden-snapdragon": {
+   "einstufung": "ungiftig",
+   "name": "Garden Snapdragon ()",
+   "botanisch": "Antirrhinum majus"
+  },
+  "gerber-daisy": {
+   "einstufung": "ungiftig",
+   "name": "Gerber Daisy (Transvaal Daisy, African Daisy, Veldt Daisy, Gerbera Daisy, Barberton Daisy)",
+   "botanisch": "Gerbera jamesonii"
+  },
+  "german-violet": {
+   "einstufung": "ungiftig",
+   "name": "German Violet (Arabian gentian, Persian violet)",
+   "botanisch": "Exacum affine"
+  },
+  "gherkins": {
+   "einstufung": "ungiftig",
+   "name": "Gherkins (Immature cucumbers)",
+   "botanisch": "Cucumis sativus"
+  },
+  "ghost-leafless-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Ghost Leafless Orchid (Leafless ghost orchid)",
+   "botanisch": "Polyrrhiza lindenii"
+  },
+  "ghost-plant": {
+   "einstufung": "ungiftig",
+   "name": "Ghost Plant (Mother of Pearl)",
+   "botanisch": "Sedum weinbergii"
+  },
+  "giant-aster": {
+   "einstufung": "ungiftig",
+   "name": "Giant Aster ()",
+   "botanisch": "Townsendia sericea"
+  },
+  "giant-holly-fern": {
+   "einstufung": "ungiftig",
+   "name": "Giant Holly Fern (Sword fern, Wester sword, imbricate sword fern)",
+   "botanisch": "Ploystichum munitum"
+  },
+  "giant-touch-me-not": {
+   "einstufung": "ungiftig",
+   "name": "Giant Touch-Me-Not (Buzzy Lizzie, Impatience Plant, Patient Lucy, Patient Plant, Tangerine Impatience)",
+   "botanisch": "Impatiens spp."
+  },
+  "giant-white-inch-plant": {
+   "einstufung": "ungiftig",
+   "name": "Giant White Inch Plant ()",
+   "botanisch": "Albiflora spp."
+  },
+  "globe-thistle": {
+   "einstufung": "ungiftig",
+   "name": "Globe Thistle ()",
+   "botanisch": "Echinops spp."
+  },
+  "gloxinia": {
+   "einstufung": "ungiftig",
+   "name": "Gloxinia ()",
+   "botanisch": "Sinningia speciosa"
+  },
+  "gold-bloom": {
+   "einstufung": "ungiftig",
+   "name": "Gold Bloom (Marigold, Mary Bud, Garden Marigold, Pot Marigold)",
+   "botanisch": "Calendula officinalis"
+  },
+  "gold-fish-plant": {
+   "einstufung": "ungiftig",
+   "name": "Gold-Fish Plant (Candy Corn Plant)",
+   "botanisch": "Hypocyrta nummularia"
+  },
+  "golden-bells": {
+   "einstufung": "ungiftig",
+   "name": "Golden Bells (Forsythia)",
+   "botanisch": "Oleaceae"
+  },
+  "golden-butterfly-palm": {
+   "einstufung": "ungiftig",
+   "name": "Golden Butterfly Palm (Areca Palm, Cane Palm, Golden Feather Palm, Yellow Palm)",
+   "botanisch": "Dypsis lutescens"
+  },
+  "golden-lace-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Golden Lace Orchid (Jewel Orchid)",
+   "botanisch": "Haemaria discolor"
+  },
+  "golden-shower-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Golden Shower Orchid ()",
+   "botanisch": "Oncidium sphacelatum"
+  },
+  "good-luck-palm": {
+   "einstufung": "ungiftig",
+   "name": "Good Luck Palm (Dwarf Palm, Parlor Palm)",
+   "botanisch": "Chamaedorea elegans"
+  },
+  "grape-hyacinth": {
+   "einstufung": "ungiftig",
+   "name": "Grape Hyacinth ()",
+   "botanisch": "Muscari armeniacum"
+  },
+  "grape-ivy": {
+   "einstufung": "ungiftig",
+   "name": "Grape Ivy (Venezuela treebine)",
+   "botanisch": "Cissus rhombifolia"
+  },
+  "great-willow-herb": {
+   "einstufung": "ungiftig",
+   "name": "Great Willow Herb (Blooming Sally, Fire Weed)",
+   "botanisch": "Epilobium angustifolium"
+  },
+  "green-ripple-peperomia": {
+   "einstufung": "ungiftig",
+   "name": "Green Ripple Peperomia (Emerald Ripple Peperomia, Little Fantasy Peperpmia)",
+   "botanisch": "Peperomia caperata"
+  },
+  "greenbrier": {
+   "einstufung": "ungiftig",
+   "name": "Greenbrier (China Root, Ti-hu-ling, Shiny Leaf Smilax, cat brier)",
+   "botanisch": "Smilax glabra"
+  },
+  "hagbrier": {
+   "einstufung": "ungiftig",
+   "name": "Hagbrier (Hellfetter)",
+   "botanisch": "Smilax hispida"
+  },
+  "hardy-baby-tears": {
+   "einstufung": "ungiftig",
+   "name": "Hardy Baby Tears (Stonecrop)",
+   "botanisch": "Sedum album"
+  },
+  "hardy-gloxinia": {
+   "einstufung": "ungiftig",
+   "name": "Hardy Gloxinia ()",
+   "botanisch": "Incarvillea delavayi"
+  },
+  "hare-fern": {
+   "einstufung": "ungiftig",
+   "name": "Hare Fern (Rabbit's Foot Fern, Squirrel Foot Fern, Deer Foot Fern, Ball Fern)",
+   "botanisch": "Davallia spp."
+  },
+  "haworthia": {
+   "einstufung": "ungiftig",
+   "name": "Haworthia (Many cultivars)",
+   "botanisch": "Haworthia species"
+  },
+  "haws": {
+   "einstufung": "ungiftig",
+   "name": "Haws (Pirliteiro)",
+   "botanisch": "Crataegus species"
+  },
+  "haws-apple": {
+   "einstufung": "ungiftig",
+   "name": "Haws Apple (Haws, Hawthorn)",
+   "botanisch": "Crataegus species"
+  },
+  "hawthorn": {
+   "einstufung": "ungiftig",
+   "name": "Hawthorn (Haws, Haws Apple)",
+   "botanisch": "Crataegus species"
+  },
+  "hedgehog-gourd": {
+   "einstufung": "ungiftig",
+   "name": "Hedgehog Gourd (Teasel Gourd)",
+   "botanisch": "Cucumis dipsaceus"
+  },
+  "hellfetter": {
+   "einstufung": "ungiftig",
+   "name": "Hellfetter (Hellfetter)",
+   "botanisch": "Smilax hispida"
+  },
+  "hemlock-tree": {
+   "einstufung": "ungiftig",
+   "name": "Hemlock Tree (Many varieties)",
+   "botanisch": "Tsuga species"
+  },
+  "hen-and-chickens-fern": {
+   "einstufung": "ungiftig",
+   "name": "Hen and Chickens Fern (King and queen fern, Spleenwort, Parsley fern)",
+   "botanisch": "Asplenium bulbiferum"
+  },
+  "hens-and-chickens": {
+   "einstufung": "ungiftig",
+   "name": "Hens and Chickens (Chickens and Hens, Mother Hens and Chicks)",
+   "botanisch": "Echeveria elegans"
+  },
+  "hibiscus": {
+   "einstufung": "ungiftig",
+   "name": "Hibiscus (Rose of Sharon, Rose of China)",
+   "botanisch": "Hibiscus syriacus"
+  },
+  "hindu-rope-plant": {
+   "einstufung": "ungiftig",
+   "name": "Hindu Rope Plant ()",
+   "botanisch": "Hoya carnosa 'krinkle kurl'"
+  },
+  "hoary-alyssum": {
+   "einstufung": "ungiftig",
+   "name": "Hoary Alyssum ()",
+   "botanisch": "Berteroa incana"
+  },
+  "holligold": {
+   "einstufung": "ungiftig",
+   "name": "Holligold (Marigold, Mary Bud, Gold Bloom, Pot Marigold, Garden Marigold)",
+   "botanisch": "Calendula officinalis"
+  },
+  "holly-fern": {
+   "einstufung": "ungiftig",
+   "name": "Holly Fern (Fishtail Fern)",
+   "botanisch": "Cyrtomium falcatum"
+  },
+  "hollyhock": {
+   "einstufung": "ungiftig",
+   "name": "Hollyhock ()",
+   "botanisch": "Alcea rosea"
+  },
+  "honey-locust": {
+   "einstufung": "ungiftig",
+   "name": "Honey Locust ()",
+   "botanisch": "Gleditsia triacanthos"
+  },
+  "honey-plant": {
+   "einstufung": "ungiftig",
+   "name": "Honey Plant (Wax Plant)",
+   "botanisch": "Hoya carnosa"
+  },
+  "honeydew-melon": {
+   "einstufung": "ungiftig",
+   "name": "Honeydew Melon (Casaba Melon)",
+   "botanisch": "Cucumis melo"
+  },
+  "honeysuckle-fuchsia": {
+   "einstufung": "ungiftig",
+   "name": "Honeysuckle Fuchsia ()",
+   "botanisch": "Fuchsia triphylla"
+  },
+  "hookera-pulchella": {
+   "einstufung": "ungiftig",
+   "name": "Hookera pulchella (Wild Hyacinth, Blue-Dicks)",
+   "botanisch": "Dichelostemma pulchellum"
+  },
+  "hubbard-squash": {
+   "einstufung": "ungiftig",
+   "name": "Hubbard Squash ()",
+   "botanisch": "Cucurbita maxima var. hubbard"
+  },
+  "hypocyrta": {
+   "einstufung": "ungiftig",
+   "name": "Hypocyrta (Candy Corn Plant, Goldfish Plant)",
+   "botanisch": "Hypocyrta nummularia"
+  },
+  "ice-plant": {
+   "einstufung": "ungiftig",
+   "name": "Ice Plant ()",
+   "botanisch": "Lampranthus piquet"
+  },
+  "impatience-plant": {
+   "einstufung": "ungiftig",
+   "name": "Impatience Plant (Giant Touch-Me-Not, Buzzy Lizzy, Patient Lucy, Patient Plant, Tangerine Impatience)",
+   "botanisch": "Impatiens spp."
+  },
+  "irish-moss": {
+   "einstufung": "ungiftig",
+   "name": "Irish Moss (Club Moss, Cushion Moss, Krauss' Spikemoss, Spreading Club Moss, Trailing Irish Moss)",
+   "botanisch": "Selaginella kraussiana"
+  },
+  "iron-tree": {
+   "einstufung": "ungiftig",
+   "name": "Iron Tree (Maui Sunset, Flame of the Woods)",
+   "botanisch": "Ixora coccinea"
+  },
+  "ivy-peperomia": {
+   "einstufung": "ungiftig",
+   "name": "Ivy Peperomia (Plantinum Peperomia, Silver leaf Peperomia, Ivy leaf Peperomia)",
+   "botanisch": "Peperomia griseoargentea"
+  },
+  "jackson-brier": {
+   "einstufung": "ungiftig",
+   "name": "Jackson Brier ()",
+   "botanisch": "Smilax lanceolata"
+  },
+  "jacobs-ladder": {
+   "einstufung": "ungiftig",
+   "name": "Jacob's Ladder (Carrion Flower)",
+   "botanisch": "Smilax herbacea"
+  },
+  "japanese-aralia": {
+   "einstufung": "ungiftig",
+   "name": "Japanese Aralia (Formosa rice tree, Glossy-leaved paper plant, Big-leaf paper plant)",
+   "botanisch": "Fatsia japonica"
+  },
+  "japanese-holly-fern": {
+   "einstufung": "ungiftig",
+   "name": "Japanese Holly Fern (Fishtail Fern, Holly Fern)",
+   "botanisch": "Cyrtomium falcatum"
+  },
+  "japanese-moss": {
+   "einstufung": "ungiftig",
+   "name": "Japanese Moss (Club Moss, Cushion Moss, Krauss' Spikemoss, Spreading Club Moss, Trailing Irish Moss, Irish Moss)",
+   "botanisch": "Selaginella kraussiana"
+  },
+  "japanese-pittosporum": {
+   "einstufung": "ungiftig",
+   "name": "Japanese Pittosporum (Australian laurel, Mock orange)",
+   "botanisch": "Pittosporum tobira"
+  },
+  "jasmine": {
+   "einstufung": "ungiftig",
+   "name": "Jasmine ()",
+   "botanisch": "Jasminum species"
+  },
+  "jewel-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Jewel Orchid (Golden Lace Orchid)",
+   "botanisch": "Haemaria discolor"
+  },
+  "josephs-coat": {
+   "einstufung": "ungiftig",
+   "name": "Joseph's Coat (Chicken Gizzard, Yellow Bloodleaf, Bloodleaf)",
+   "botanisch": "Iresine herbstii"
+  },
+  "jungle-geranium": {
+   "einstufung": "ungiftig",
+   "name": "Jungle Geranium ()",
+   "botanisch": "Ixora javanica"
+  },
+  "kaempferia": {
+   "einstufung": "ungiftig",
+   "name": "Kaempferia (Peacock Ginger)",
+   "botanisch": "Kaempferia spp."
+  },
+  "kahali-ginger": {
+   "einstufung": "ungiftig",
+   "name": "Kahali Ginger ()",
+   "botanisch": "Hedychium gardnerianum"
+  },
+  "kenilworth-ivy": {
+   "einstufung": "ungiftig",
+   "name": "Kenilworth Ivy (Coliseum Ivy)",
+   "botanisch": "Cymbalaria muralis"
+  },
+  "kentia-palm": {
+   "einstufung": "ungiftig",
+   "name": "Kentia Palm (Forster Senty Palm)",
+   "botanisch": "Howea forsteriana"
+  },
+  "kenya-violet": {
+   "einstufung": "ungiftig",
+   "name": "Kenya Violet (Usambra violet)",
+   "botanisch": "Saintpaulia confusa"
+  },
+  "kharoub": {
+   "einstufung": "ungiftig",
+   "name": "Kharoub (Carob Tree, Sugar Pods, Locust Pods, Beans)",
+   "botanisch": "Ceratonia siliqua"
+  },
+  "king-and-queen-fern": {
+   "einstufung": "ungiftig",
+   "name": "King and Queen Fern (Hen and Chickens Fern, Spleenwort, Parsley fern)",
+   "botanisch": "Asplenium bulbiferum"
+  },
+  "king-nut": {
+   "einstufung": "ungiftig",
+   "name": "King Nut ()",
+   "botanisch": "Carya laciniosa"
+  },
+  "king-forest": {
+   "einstufung": "ungiftig",
+   "name": "King of the Forest (Golden Jewel Orchid)",
+   "botanisch": "Anoectuchilus setaceus"
+  },
+  "kuang-yen-pa-hsieh": {
+   "einstufung": "ungiftig",
+   "name": "Kuang-yen-pa-hsieh (China Root, Ti-hu-ling, Shiny Leaf Smilax, Cat Brier)",
+   "botanisch": "Smilax glabra"
+  },
+  "lace-flower-vine": {
+   "einstufung": "ungiftig",
+   "name": "Lace Flower Vine (Chocolate Soldier)",
+   "botanisch": "Episcia dianthiflora"
+  },
+  "lace-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Lace Orchid ()",
+   "botanisch": "Odontoglossum crispum"
+  },
+  "ladies-ear-drops": {
+   "einstufung": "ungiftig",
+   "name": "Ladies Ear Drops ()",
+   "botanisch": "Fuschsia spp."
+  },
+  "lady-lou": {
+   "einstufung": "ungiftig",
+   "name": "Lady Lou (Flame Violet, Red Violet, Flame African Violet)",
+   "botanisch": "Episcia reptans"
+  },
+  "lady-palm": {
+   "einstufung": "ungiftig",
+   "name": "Lady Palm ()",
+   "botanisch": "Rhapis flabelliformus"
+  },
+  "lady-slipper": {
+   "einstufung": "ungiftig",
+   "name": "Lady Slipper (Giant Touch-Me-Not, Buzzy Lizzy, Patient Lucy, Patient Plant, Tangerine Impatience, Impatience Plant)",
+   "botanisch": "Impatiens spp."
+  },
+  "lagerstroemia-indica": {
+   "einstufung": "ungiftig",
+   "name": "Lagerstroemia Indica (Crepe/Crape Myrtle)",
+   "botanisch": "Lagerstroemia indica"
+  },
+  "lance-pleomele": {
+   "einstufung": "ungiftig",
+   "name": "Lance Pleomele ()",
+   "botanisch": "Draceana spp."
+  },
+  "laurel-leaved-greenbrier": {
+   "einstufung": "ungiftig",
+   "name": "Laurel-Leaved Greenbrier (Blaspheme vine, Bamboo Vine)",
+   "botanisch": "Smilax laurifolia"
+  },
+  "leather-peperomia": {
+   "einstufung": "ungiftig",
+   "name": "Leather Peperomia ()",
+   "botanisch": "Peperomia crassifolia"
+  },
+  "lemon-balm": {
+   "einstufung": "ungiftig",
+   "name": "Lemon Balm (Balm, Common Balm, Balm mint)",
+   "botanisch": "Melissa officinalis"
+  },
+  "leopard-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Leopard Orchid (Tiger Orchid)",
+   "botanisch": "Dendrobium gracilicaule"
+  },
+  "lesser-snapdragon": {
+   "einstufung": "ungiftig",
+   "name": "Lesser Snapdragon ()",
+   "botanisch": "Antirrhinum orontium"
+  },
+  "lily-valley-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Lily of the Valley Orchid ()",
+   "botanisch": "Odontoglossum pulchellum"
+  },
+  "linden": {
+   "einstufung": "ungiftig",
+   "name": "Linden ()",
+   "botanisch": "Tilia americana"
+  },
+  "lipstick-plant": {
+   "einstufung": "ungiftig",
+   "name": "Lipstick Plant ()",
+   "botanisch": "Aeschynanthus humilis"
+  },
+  "little-fantasy-peperomia": {
+   "einstufung": "ungiftig",
+   "name": "Little Fantasy Peperomia (Green Ripple Peperomia, Emerald Ripple Peperomia)",
+   "botanisch": "Peperomia caperata"
+  },
+  "little-zebra-plant": {
+   "einstufung": "ungiftig",
+   "name": "Little Zebra Plant ()",
+   "botanisch": "Haworthia subfasciata"
+  },
+  "living-rock-cactus": {
+   "einstufung": "ungiftig",
+   "name": "Living Rock Cactus (African living rock, Mimicry plant)",
+   "botanisch": "Pleiospilos bolusii"
+  },
+  "living-stones": {
+   "einstufung": "ungiftig",
+   "name": "Living Stones (Kiawe, Mesquite)",
+   "botanisch": "Lithops naureeniae"
+  },
+  "loco-weed-oxytropis-spp": {
+   "einstufung": "ungiftig",
+   "name": "Loco Weed (Oxytropis spp.) (Locoweed)",
+   "botanisch": "Oxytropis spp."
+  },
+  "locust-pods": {
+   "einstufung": "ungiftig",
+   "name": "Locust Pods (Carob Tree, Sugar Pods, Kharoub, Beans)",
+   "botanisch": "Ceratonia siliqua"
+  },
+  "madagascar-jasmine": {
+   "einstufung": "ungiftig",
+   "name": "Madagascar Jasmine (Wax Flower, Bride's Flower, Clustered Wax Flower)",
+   "botanisch": "Stephanotis floribunda"
+  },
+  "magnolia-bush": {
+   "einstufung": "ungiftig",
+   "name": "Magnolia Bush (Star Magnolia)",
+   "botanisch": "Magnolia stellata"
+  },
+  "mahonia": {
+   "einstufung": "ungiftig",
+   "name": "Mahonia (Oregon Grape, Oregon Grape Holly, Mahonia aguifolium, Holly-leaved berry)",
+   "botanisch": "Mahonia aquifolium"
+  },
+  "majesty-palm": {
+   "einstufung": "ungiftig",
+   "name": "Majesty Palm (Majestic Palm)",
+   "botanisch": "Ravenea rivularis"
+  },
+  "malabar-gourd": {
+   "einstufung": "ungiftig",
+   "name": "Malabar Gourd (Fig-leaf gourd)",
+   "botanisch": "Cucurbita ficifolia"
+  },
+  "manila-palm": {
+   "einstufung": "ungiftig",
+   "name": "Manila Palm (Dwarf Royal Palm, Christmas Palm)",
+   "botanisch": "Veitchia merrillii"
+  },
+  "maranta": {
+   "einstufung": "ungiftig",
+   "name": "Maranta ()",
+   "botanisch": "Calathea insignis"
+  },
+  "marbled-fingernail": {
+   "einstufung": "ungiftig",
+   "name": "Marbled Fingernail (Fingernail Plant)",
+   "botanisch": "Neoregelia spectabilis"
+  },
+  "mariposa-lily": {
+   "einstufung": "ungiftig",
+   "name": "Mariposa Lily (Sego Lily)",
+   "botanisch": "Calochortus gunnisonii"
+  },
+  "maroon": {
+   "einstufung": "ungiftig",
+   "name": "Maroon (Copper Rose)",
+   "botanisch": "Echeveria multicaulis"
+  },
+  "maroon-chenille-plant": {
+   "einstufung": "ungiftig",
+   "name": "Maroon Chenille Plant (Blue Echeveria, Painted Lady, Copper Rose, Wax Rosette, Plush Plant)",
+   "botanisch": "Echeveria derenbergii"
+  },
+  "mary-bud": {
+   "einstufung": "ungiftig",
+   "name": "Mary-Bud (Marigold, Garden Marigold, Gold bloom, Pot Marigold)",
+   "botanisch": "Calendula officinalis"
+  },
+  "measles-plant": {
+   "einstufung": "ungiftig",
+   "name": "Measles Plant (Polka Dot Plant, Flamingo Plant, Baby’s Tears, Freckle Face)",
+   "botanisch": "Acantha"
+  },
+  "metallic-peperomia": {
+   "einstufung": "ungiftig",
+   "name": "Metallic Peperomia ()",
+   "botanisch": "Peperomia caperata"
+  },
+  "mexican-firecracker": {
+   "einstufung": "ungiftig",
+   "name": "Mexican Firecracker ()",
+   "botanisch": "Echeveria Pulinata"
+  },
+  "mexican-rosettes": {
+   "einstufung": "ungiftig",
+   "name": "Mexican Rosettes ()",
+   "botanisch": "Echevaria"
+  },
+  "mexican-snowballs": {
+   "einstufung": "ungiftig",
+   "name": "Mexican Snowballs ()",
+   "botanisch": "Echevaria"
+  },
+  "miniature-date-palm": {
+   "einstufung": "ungiftig",
+   "name": "Miniature Date Palm (Pygmy Date Palm, Robellini Palm)",
+   "botanisch": "Phoenix robellinii"
+  },
+  "miniature-fish-tail": {
+   "einstufung": "ungiftig",
+   "name": "Miniature Fish Tail (Parlor Palm)",
+   "botanisch": "Chamaedorea elegans"
+  },
+  "miniature-maranta": {
+   "einstufung": "ungiftig",
+   "name": "Miniature Maranta ()",
+   "botanisch": "Calathea micans"
+  },
+  "miniature-marble-plant": {
+   "einstufung": "ungiftig",
+   "name": "Miniature Marble Plant ()",
+   "botanisch": "Neoregelia spectabilis"
+  },
+  "mistletoe-cactus": {
+   "einstufung": "ungiftig",
+   "name": "Mistletoe Cactus ()",
+   "botanisch": "Rhipsalis cassutha"
+  },
+  "mockernut-hickory": {
+   "einstufung": "ungiftig",
+   "name": "Mockernut Hickory (Squarenut)",
+   "botanisch": "Carya tomentosa"
+  },
+  "money-tree": {
+   "einstufung": "ungiftig",
+   "name": "Money Tree (Money Plant)",
+   "botanisch": "Pachira aquatica"
+  },
+  "mosaic-plant": {
+   "einstufung": "ungiftig",
+   "name": "Mosaic Plant (Jewel Plant, Siver Nerve, Nerve Plant, Silver Threads)",
+   "botanisch": "Bertolonia mosaica"
+  },
+  "mosaic-vase": {
+   "einstufung": "ungiftig",
+   "name": "Mosaic Vase ()",
+   "botanisch": "Guzmania musaica"
+  },
+  "moss-agate": {
+   "einstufung": "ungiftig",
+   "name": "Moss Agate (Flame Violet, Red Violet, Flame African Violet, Lady Lou)",
+   "botanisch": "Episcia reptans"
+  },
+  "moss-campion": {
+   "einstufung": "ungiftig",
+   "name": "Moss Campion (Bladder Campion, Cushion Pink, Dwarf Silene, Catchfly)",
+   "botanisch": "Silene acaulis"
+  },
+  "moss-fern": {
+   "einstufung": "ungiftig",
+   "name": "Moss Fern (Club Moss, Irish Moss, Krauss' Spikemoss, Spreading Club Moss, Trailing Irish Moss, Cushion Moss)",
+   "botanisch": "Selaginella kraussiana"
+  },
+  "moss-phlox": {
+   "einstufung": "ungiftig",
+   "name": "Moss Phlox ()",
+   "botanisch": "Phlox subulata"
+  },
+  "mossy-campion": {
+   "einstufung": "ungiftig",
+   "name": "Mossy Campion (Bladder Campion, Cushion Pink, Dwarf Silene, Catchfly, Moss Campion)",
+   "botanisch": "Silene acaulis"
+  },
+  "mother-fern": {
+   "einstufung": "ungiftig",
+   "name": "Mother Fern (King and Queen Fern, Spleenwort, Parsley Fern, Hen and Chickens Fern)",
+   "botanisch": "Asplenium bulbiferum"
+  },
+  "mother-pearl": {
+   "einstufung": "ungiftig",
+   "name": "Mother of Pearl (Ghost Plant)",
+   "botanisch": "Secum weinbergii"
+  },
+  "mother-spleenwort": {
+   "einstufung": "ungiftig",
+   "name": "Mother Spleenwort (King and Queen Fern, Spleenwort, Parsley Fern, Hen and Chickens Fern, Mother Fern)",
+   "botanisch": "Asplenium bulbiferum"
+  },
+  "mountain-camellia": {
+   "einstufung": "ungiftig",
+   "name": "Mountain Camellia (Showy Camellia)",
+   "botanisch": "Stewartia ovata"
+  },
+  "mountain-grape": {
+   "einstufung": "ungiftig",
+   "name": "Mountain Grape (Oregon Grape, Oregon Grape Holly, Mahonia Aguifolium, Holly-Leaved Berry, Mahonia)",
+   "botanisch": "Mahonia aquifolium"
+  },
+  "mulberry-bush-greenbrier": {
+   "einstufung": "ungiftig",
+   "name": "Mulberry Bush Greenbrier ()",
+   "botanisch": "Smilax sp."
+  },
+  "mulberry-tree": {
+   "einstufung": "ungiftig",
+   "name": "Mulberry Tree ()",
+   "botanisch": "Morus sp."
+  },
+  "musa-paradisiaca": {
+   "einstufung": "ungiftig",
+   "name": "Musa Paradisiaca (Banana, Edible Banana, Plantain)",
+   "botanisch": "Musa acuminata"
+  },
+  "muscari-armeniacum": {
+   "einstufung": "ungiftig",
+   "name": "Muscari Armeniacum (Grape Hyacinth)",
+   "botanisch": "Muscari armeniacum"
+  },
+  "muskmelon": {
+   "einstufung": "ungiftig",
+   "name": "Muskmelon ()",
+   "botanisch": "Cucumis melo"
+  },
+  "nasturtium": {
+   "einstufung": "ungiftig",
+   "name": "Nasturtium (Nose-Twister, Nose-Tweaker)",
+   "botanisch": "Tropaeolum majus"
+  },
+  "natal-plum": {
+   "einstufung": "ungiftig",
+   "name": "Natal Plum ()",
+   "botanisch": "Carissa grandiflora"
+  },
+  "neanthe-bella-palm": {
+   "einstufung": "ungiftig",
+   "name": "Neanthe Bella Palm (Neanthebella)",
+   "botanisch": "Chamaedorea elegans"
+  },
+  "nematanthus-spp": {
+   "einstufung": "ungiftig",
+   "name": "Nematanthus spp. (Candy Corn Plant)",
+   "botanisch": "Hypocyrta nummularia"
+  },
+  "neoregelia": {
+   "einstufung": "ungiftig",
+   "name": "Neoregelia (Crimson Cup, Marbled Fingernail, Blushing Bromeliad, Ossifragi Vase, Miniature Marble Plant, Aregelia)",
+   "botanisch": "Neoregalia spp."
+  },
+  "nerve-plant": {
+   "einstufung": "ungiftig",
+   "name": "Nerve Plant (Jewel Plant, Silver Nerve, Mosaic Plant, Silver Threads)",
+   "botanisch": "Fittonia verschaffeltii"
+  },
+  "night-blooming-cereus": {
+   "einstufung": "ungiftig",
+   "name": "Night Blooming Cereus (Queen of the Night, Pitaya, Honolulu Queen)",
+   "botanisch": "Hylocereus undatus"
+  },
+  "old-man-cactus": {
+   "einstufung": "ungiftig",
+   "name": "Old Man Cactus ()",
+   "botanisch": "Cephalocereus senilis"
+  },
+  "old-world-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Old World Orchid (Cirrhopetalum)",
+   "botanisch": "Bulbophyllum appendiculatum"
+  },
+  "orange-star": {
+   "einstufung": "ungiftig",
+   "name": "Orange Star ()",
+   "botanisch": "Guzmania lingulata minor"
+  },
+  "oregon-grape": {
+   "einstufung": "ungiftig",
+   "name": "Oregon Grape (Mountain Grape, Oregon Grape Holly, Mahonia Aguifolium, Holly-Leaved Berry, Mahonia)",
+   "botanisch": "Mahonia aquifolium"
+  },
+  "ossifragi-vase": {
+   "einstufung": "ungiftig",
+   "name": "Ossifragi Vase (Crimson Cup, Marbled Fingernail, Blushing Bromeliad, Neoregelia, Miniature Marble Plant, Aregelia)",
+   "botanisch": "Neoregalia spp."
+  },
+  "paddys-wig": {
+   "einstufung": "ungiftig",
+   "name": "Paddys Wig (Japanese moss, Peace-in-the-home, Corsican Carpet, Angel's Tears, Irish Moss, Mind-your-own-business, Pollyanna vine, Baby Tears)",
+   "botanisch": "Soleirolia soleirolii"
+  },
+  "painted-lady": {
+   "einstufung": "ungiftig",
+   "name": "Painted Lady (Copper Rose)",
+   "botanisch": "Echeveria multicaulis"
+  },
+  "pampas-grass": {
+   "einstufung": "ungiftig",
+   "name": "Pampas Grass ()",
+   "botanisch": "Cortaderia selloana"
+  },
+  "panamiga": {
+   "einstufung": "ungiftig",
+   "name": "Panamiga (Friendship Plant)",
+   "botanisch": "Pilea involucrata"
+  },
+  "pansy-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Pansy Orchid ()",
+   "botanisch": "Miltonia roezlii alba"
+  },
+  "paradise-palm": {
+   "einstufung": "ungiftig",
+   "name": "Paradise Palm (Kentia palm, Forster Senty Palm)",
+   "botanisch": "Howea forsteriana"
+  },
+  "parlor-palm": {
+   "einstufung": "ungiftig",
+   "name": "Parlor Palm (Miniature Fish Tail Dwarf Palm, Good Luck Palm, Bamboo Palm)",
+   "botanisch": "Chamaedorea elegans"
+  },
+  "parsley-fern": {
+   "einstufung": "ungiftig",
+   "name": "Parsley Fern (King and Queen Fern, Spleenwort, Mother Fern, Hen and Chickens Fern)",
+   "botanisch": "Asplenium bulbiferum"
+  },
+  "patient-lucy": {
+   "einstufung": "ungiftig",
+   "name": "Patient Lucy (Giant Touch-Me-Not, Impatience Plant, Patient Plant, Tangerine Impatience, Buzzy Lizzie)",
+   "botanisch": "Impatiens spp."
+  },
+  "patient-plant": {
+   "einstufung": "ungiftig",
+   "name": "Patient Plant (Giant Touch-Me-Not, Impatience Plant, Patient Lucy, Tangerine Impatience, Buzzy Lizzie)",
+   "botanisch": "Impatiens spp."
+  },
+  "peacock-plant": {
+   "einstufung": "ungiftig",
+   "name": "Peacock Plant (Peacock Ginger, Kaempferia)",
+   "botanisch": "Kaempferia"
+  },
+  "pearl-plant": {
+   "einstufung": "ungiftig",
+   "name": "Pearl Plant ()",
+   "botanisch": "Haworthia margaritifera"
+  },
+  "pearly-dots": {
+   "einstufung": "ungiftig",
+   "name": "Pearly Dots ()",
+   "botanisch": "Haworthia margaritifera"
+  },
+  "peperomia-hederifolia": {
+   "einstufung": "ungiftig",
+   "name": "Peperomia Hederifolia (Plantinum Peperomia, Silver Leaf Peperomia, Ivy Leaf Peperomia, Ivy Peperomia)",
+   "botanisch": "Peperomia griseoargentea"
+  },
+  "peperomia-peltfolia": {
+   "einstufung": "ungiftig",
+   "name": "Peperomia Peltfolia ()",
+   "botanisch": "Peperomia peltifolia"
+  },
+  "peperomia-rotundifolia": {
+   "einstufung": "ungiftig",
+   "name": "Peperomia Rotundifolia ()",
+   "botanisch": "Peperomia rotundifolia"
+  },
+  "peperomia-sandersii": {
+   "einstufung": "ungiftig",
+   "name": "Peperomia Sandersii ()",
+   "botanisch": "Peperomia sandersii"
+  },
+  "pepper-face": {
+   "einstufung": "ungiftig",
+   "name": "Pepper Face (Baby Rubber Plant, American Rubber Plant)",
+   "botanisch": "Peperomia obtusifolia"
+  },
+  "persian-violet": {
+   "einstufung": "ungiftig",
+   "name": "Persian Violet (Arabian gentian, German Violet)",
+   "botanisch": "Exacum affine"
+  },
+  "peruvian-lily": {
+   "einstufung": "ungiftig",
+   "name": "Peruvian Lily (Lily of the Incas, Princess Lily, Alstromeria)",
+   "botanisch": "Alstroemeria"
+  },
+  "petunia": {
+   "einstufung": "ungiftig",
+   "name": "Petunia ()",
+   "botanisch": "Petunia species"
+  },
+  "phalaenopsis-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Phalaenopsis Orchid (Moth Orchid, Moon Orchid)",
+   "botanisch": "Phalaenopsis sp."
+  },
+  "pheasant-plant": {
+   "einstufung": "ungiftig",
+   "name": "Pheasant Plant (Zebra Plant)",
+   "botanisch": "Cryptanthus zonatus"
+  },
+  "piggy-back-plant": {
+   "einstufung": "ungiftig",
+   "name": "Piggy Back Plant (Pick-a-back plant, Mother of Thousands, Curiosity plant)",
+   "botanisch": "Tolmeia menziesii"
+  },
+  "pignut-hickory": {
+   "einstufung": "ungiftig",
+   "name": "Pignut Hickory ()",
+   "botanisch": "Carya glabra"
+  },
+  "pilea-microphylla": {
+   "einstufung": "ungiftig",
+   "name": "Pilea Microphylla (Artillery Plant)",
+   "botanisch": "Pilea microphylla"
+  },
+  "pilea-mucosa": {
+   "einstufung": "ungiftig",
+   "name": "Pilea Mucosa (Artillery Plant)",
+   "botanisch": "Pilea microphylla"
+  },
+  "pincushion-flower": {
+   "einstufung": "ungiftig",
+   "name": "Pincushion Flower ()",
+   "botanisch": "Leucospermum incisum"
+  },
+  "pink-brocade": {
+   "einstufung": "ungiftig",
+   "name": "Pink Brocade ()",
+   "botanisch": "Episcia cultivar"
+  },
+  "pink-splash": {
+   "einstufung": "ungiftig",
+   "name": "Pink Splash (Flamingo Plant, Polka Dot Plant, Measles Plant, Baby’s Tears, Freckle Face)",
+   "botanisch": "Hypoestes phyllostachya"
+  },
+  "pink-starlite": {
+   "einstufung": "ungiftig",
+   "name": "Pink Starlite (Starfish Plant, Green Earth Star, Vary-Leaf Star, Earth Star, Rose-stripe Star)",
+   "botanisch": "Cryptanthus bivattus minor"
+  },
+  "pirliteiro": {
+   "einstufung": "ungiftig",
+   "name": "Pirliteiro (Haws)",
+   "botanisch": "Crataegus species"
+  },
+  "pitaya": {
+   "einstufung": "ungiftig",
+   "name": "Pitaya (Queen of the Night, Night Blooming Cereus, Honolulu Queen)",
+   "botanisch": "Hylocereus undatus"
+  },
+  "plantanus-occidentalis": {
+   "einstufung": "ungiftig",
+   "name": "Plantanus Occidentalis (oriental plane)",
+   "botanisch": "Plantanus occidentalis"
+  },
+  "platinum-peperomia": {
+   "einstufung": "ungiftig",
+   "name": "Platinum Peperomia (Ivy Peperomia, Silver Leaf Peperomia, Ivy Leaf Peperomia)",
+   "botanisch": "Peperomia griseoargentea"
+  },
+  "platycerium-alcicorne": {
+   "einstufung": "ungiftig",
+   "name": "Platycerium Alcicorne (Staghorn Fern)",
+   "botanisch": "Platycerium alcicorne"
+  },
+  "plumbago-larpentiae": {
+   "einstufung": "ungiftig",
+   "name": "Plumbago Larpentiae ()",
+   "botanisch": "Ceratostigma larpentiae"
+  },
+  "plush-plant": {
+   "einstufung": "ungiftig",
+   "name": "Plush Plant ()",
+   "botanisch": "Echeveria pul-oliver"
+  },
+  "poison-ivy": {
+   "einstufung": "ungiftig",
+   "name": "Poison Ivy (poison oak, poison sumac)",
+   "botanisch": "Toxicodendron species"
+  },
+  "poison-oak": {
+   "einstufung": "ungiftig",
+   "name": "Poison Oak (Similar: Poison Ivy, Poison Sumac)",
+   "botanisch": "Toxicodendron species"
+  },
+  "poison-sumac": {
+   "einstufung": "ungiftig",
+   "name": "Poison Sumac (Similar: Poison Ivy, Poison Oak)",
+   "botanisch": "Toxicodendron species"
+  },
+  "polka-dot-plant": {
+   "einstufung": "ungiftig",
+   "name": "Polka Dot Plant (Pink Polka Dot Plant, Measles Plant, Baby’s Tears, Freckle Face)",
+   "botanisch": "Hypoestes phyllostachya"
+  },
+  "polystichum-falcatum": {
+   "einstufung": "ungiftig",
+   "name": "Polystichum Falcatum (Fishtail Fern)",
+   "botanisch": "Cyrtomium falcatum"
+  },
+  "pony-tail": {
+   "einstufung": "ungiftig",
+   "name": "Pony Tail (Elephant-Foot Tree, Pony Tail Plant, Bottle Palm)",
+   "botanisch": "Beaucarnea recurvata"
+  },
+  "porcelain-flower": {
+   "einstufung": "ungiftig",
+   "name": "Porcelain Flower (Hindu Rope Plant)",
+   "botanisch": "Hoya carnosa 'krinkle kurl'"
+  },
+  "pot-marigold": {
+   "einstufung": "ungiftig",
+   "name": "Pot Marigold (Marigold, Mary Bud, Gold bloom)",
+   "botanisch": "Calendula officinalis"
+  },
+  "prairie-lily": {
+   "einstufung": "ungiftig",
+   "name": "Prairie Lily (giant rain lily, hill country rain lily)",
+   "botanisch": "Zephyranthes drummondii"
+  },
+  "prayer-plant": {
+   "einstufung": "ungiftig",
+   "name": "Prayer Plant (Maranta, Peacock Plant, Rattle Snake Plant, Red Veined Prayer, Zebra Plant)",
+   "botanisch": "Calathea insignis"
+  },
+  "prostrate-coleus": {
+   "einstufung": "ungiftig",
+   "name": "Prostrate Coleus ()",
+   "botanisch": "Plectranthus oetendahlii"
+  },
+  "pupleosier-willow": {
+   "einstufung": "ungiftig",
+   "name": "Pupleosier Willow ()",
+   "botanisch": "Salix purpurea"
+  },
+  "purple-baby-tears": {
+   "einstufung": "ungiftig",
+   "name": "Purple Baby Tears (fairy elephant's feet)",
+   "botanisch": "Frithia pulchra"
+  },
+  "purple-passion-vine": {
+   "einstufung": "ungiftig",
+   "name": "Purple Passion Vine (Velvet Plant, Royal Velvet Plant, Purple Velvet Plant)",
+   "botanisch": "Gynura aurantica"
+  },
+  "purple-velvet-plant": {
+   "einstufung": "ungiftig",
+   "name": "Purple Velvet Plant (Velvet Plant, Royal Velvet Plant, Purple Passion Vine)",
+   "botanisch": "Gynura aurantica"
+  },
+  "purple-waffle-plant": {
+   "einstufung": "ungiftig",
+   "name": "Purple Waffle Plant (waffle plant)",
+   "botanisch": "Hemigraphis exotica"
+  },
+  "queencup": {
+   "einstufung": "ungiftig",
+   "name": "Queencup (Bride's Bonnet)",
+   "botanisch": "Clintonia uniflora"
+  },
+  "queens-spiderwort": {
+   "einstufung": "ungiftig",
+   "name": "Queens Spiderwort ()",
+   "botanisch": "Dichorisandra reginae"
+  },
+  "queensland-arrowroot": {
+   "einstufung": "ungiftig",
+   "name": "Queensland Arrowroot (Achira, Canna, Arrowroot)",
+   "botanisch": "Canna edulis"
+  },
+  "rabbits-foot-fern": {
+   "einstufung": "ungiftig",
+   "name": "Rabbits Foot Fern (Hare Fern, Squirrel Foot Fern, Deer Foot Fern, Ball Fern)",
+   "botanisch": "Davallia spp."
+  },
+  "rainbow-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Rainbow Orchid ()",
+   "botanisch": "Epidendrum prismatocarpum"
+  },
+  "red-african-violet": {
+   "einstufung": "ungiftig",
+   "name": "Red African Violet (Flame African Violet)",
+   "botanisch": "Episcia reptans"
+  },
+  "red-berried-greenbrier": {
+   "einstufung": "ungiftig",
+   "name": "Red Berried Greenbrier (red-berried-bamboo)",
+   "botanisch": "Smilax walteria"
+  },
+  "red-edge-peperomia": {
+   "einstufung": "ungiftig",
+   "name": "Red Edge Peperomia ()",
+   "botanisch": "Peperomia clusiifolia"
+  },
+  "red-hawthorne": {
+   "einstufung": "ungiftig",
+   "name": "Red Hawthorne (Haws, Pirliteiro)",
+   "botanisch": "Crataegus species"
+  },
+  "red-maple": {
+   "einstufung": "ungiftig",
+   "name": "Red Maple (Swamp Maple, Scarlet Maple, Water Maple, Soft Maple)",
+   "botanisch": "Acer rubrum"
+  },
+  "red-palm-lily": {
+   "einstufung": "ungiftig",
+   "name": "Red Palm Lily (Red Fruited Palm Lily)",
+   "botanisch": "Cordyline rubra"
+  },
+  "red-veined-prayer": {
+   "einstufung": "ungiftig",
+   "name": "Red Veined Prayer (Maranta, Prayer Plant)",
+   "botanisch": "Calathea insignis"
+  },
+  "reed-palm": {
+   "einstufung": "ungiftig",
+   "name": "Reed Palm (Bamboo palm, Miniature Fish Tail Dwarf Palm, Parlor Palm, Good Luck Palm)",
+   "botanisch": "Chamaedorea elegans"
+  },
+  "resurrection-lily": {
+   "einstufung": "ungiftig",
+   "name": "Resurrection Lily (Peacock Ginger, Kaempferia)",
+   "botanisch": "Kaempferia"
+  },
+  "rhynchophorum": {
+   "einstufung": "ungiftig",
+   "name": "Rhynchophorum (Pepper Face, Baby Rubber Plant, American Rubber Plant)",
+   "botanisch": "Peperomia obtusifolia"
+  },
+  "ribbon-plant-chlorophytum-comosum": {
+   "einstufung": "ungiftig",
+   "name": "Ribbon Plant (Chlorophytum Comosum) (anthericum, walking anthericum, spider ivy, spider plant)",
+   "botanisch": "Chlorophytum comosum"
+  },
+  "roosevelt-fern": {
+   "einstufung": "ungiftig",
+   "name": "Roosevelt Fern (Bold Sword Fern)",
+   "botanisch": "Nephrolepis biserrata"
+  },
+  "rose": {
+   "einstufung": "ungiftig",
+   "name": "Rose ()",
+   "botanisch": "Rosa Species"
+  },
+  "rose-china": {
+   "einstufung": "ungiftig",
+   "name": "Rose of China (Hibiscus, Rose of Sharon)",
+   "botanisch": "Hibiscus syriacus"
+  },
+  "rose-sharon": {
+   "einstufung": "ungiftig",
+   "name": "Rose of Sharon (Hibiscus, Rose of China)",
+   "botanisch": "Hibiscus syriacus"
+  },
+  "rosemary": {
+   "einstufung": "ungiftig",
+   "name": "Rosemary (Anthos)",
+   "botanisch": "Rosmarinus officinalis"
+  },
+  "russian-knapweed": {
+   "einstufung": "ungiftig",
+   "name": "Russian Knapweed ()",
+   "botanisch": "Centaurea repens"
+  },
+  "russian-olive": {
+   "einstufung": "ungiftig",
+   "name": "Russian Olive (Autumn Olive, Silverberry)",
+   "botanisch": "elaeagnus species"
+  },
+  "saffron-spike-zebra": {
+   "einstufung": "ungiftig",
+   "name": "Saffron Spike Zebra ()",
+   "botanisch": "Aphelandra squarrosa"
+  },
+  "sage": {
+   "einstufung": "ungiftig",
+   "name": "Sage (Common Sage, Garden Sage)",
+   "botanisch": "Salvia officinalis"
+  },
+  "saint-bernards-lily": {
+   "einstufung": "ungiftig",
+   "name": "Saint Bernards Lily ()",
+   "botanisch": "Anthericum liliago"
+  },
+  "salad-burnet": {
+   "einstufung": "ungiftig",
+   "name": "Salad Burnet (Garden Burnet, Small Burnet, Burnet)",
+   "botanisch": "Poterium sanguisorba"
+  },
+  "sand-lily": {
+   "einstufung": "ungiftig",
+   "name": "Sand Lily (mountain lily, star lily)",
+   "botanisch": "Leucocrinum montanum"
+  },
+  "sand-verbena": {
+   "einstufung": "ungiftig",
+   "name": "Sand Verbena (Fragrant sand-verbena, snowball sand-verbena, prairie snowball)",
+   "botanisch": "Abronia fragrans"
+  },
+  "satin-pellionia": {
+   "einstufung": "ungiftig",
+   "name": "Satin Pellionia ()",
+   "botanisch": "Pellonia pulchra"
+  },
+  "savory-summer": {
+   "einstufung": "ungiftig",
+   "name": "Savory (Summer) ()",
+   "botanisch": "Satureja hortensis"
+  },
+  "savory-winter": {
+   "einstufung": "ungiftig",
+   "name": "Savory (Winter) ()",
+   "botanisch": "Satureja hortensis"
+  },
+  "sawbrier": {
+   "einstufung": "ungiftig",
+   "name": "Sawbrier (Wild Sasparilla)",
+   "botanisch": "Smilax glauca"
+  },
+  "scabious": {
+   "einstufung": "ungiftig",
+   "name": "Scabious (Pincushion Flower)",
+   "botanisch": "Leucospermum incisum"
+  },
+  "scarborough-lily": {
+   "einstufung": "ungiftig",
+   "name": "Scarborough Lily ()",
+   "botanisch": "Vallota speciosa"
+  },
+  "scarlet-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Scarlet Orchid (Florida Butterfly Orchid)",
+   "botanisch": "Epidendrum tampense"
+  },
+  "scarlet-sage": {
+   "einstufung": "ungiftig",
+   "name": "Scarlet Sage (Texas Sage)",
+   "botanisch": "Salvia coccinea"
+  },
+  "sego-lily": {
+   "einstufung": "ungiftig",
+   "name": "Sego Lily (Mariposa Lily)",
+   "botanisch": "Calochortus gunnisonii"
+  },
+  "shagbark-hickory": {
+   "einstufung": "ungiftig",
+   "name": "Shagbark Hickory (Big Shellbark Hickory, Shellbark Hickory, Big Shagbark Hickory)",
+   "botanisch": "Carya laciniosa"
+  },
+  "shan-kuei-lai": {
+   "einstufung": "ungiftig",
+   "name": "Shan Ku'ei-lai (Cat Brier, China Root, Ti-hu-ling, Shiny Leaf Smilax)",
+   "botanisch": "Smilax glabra"
+  },
+  "shellbark-hickory": {
+   "einstufung": "ungiftig",
+   "name": "Shellbark Hickory (Big Shellbark Hickory)",
+   "botanisch": "Carya laciniosa"
+  },
+  "shrimp-cactus": {
+   "einstufung": "ungiftig",
+   "name": "Shrimp Cactus ()",
+   "botanisch": "Schlumbergera russelliana"
+  },
+  "silver-bell": {
+   "einstufung": "ungiftig",
+   "name": "Silver Bell (opossum wood, snowbell tree, shittimwood)",
+   "botanisch": "Halesia carolina"
+  },
+  "silver-berry": {
+   "einstufung": "ungiftig",
+   "name": "Silver Berry (Autumn Olive, Russian Olive)",
+   "botanisch": "elaeagnus species"
+  },
+  "silver-heart": {
+   "einstufung": "ungiftig",
+   "name": "Silver Heart ()",
+   "botanisch": "Peperomia caperata"
+  },
+  "silver-pink-vine": {
+   "einstufung": "ungiftig",
+   "name": "Silver Pink Vine ()",
+   "botanisch": "Hoya publcalyx"
+  },
+  "silver-star": {
+   "einstufung": "ungiftig",
+   "name": "Silver Star (Cape Marigold)",
+   "botanisch": "Cryptanthus lacerdae"
+  },
+  "silver-table-fern": {
+   "einstufung": "ungiftig",
+   "name": "Silver Table Fern ()",
+   "botanisch": "Pteris sp."
+  },
+  "silver-tree-anamiga": {
+   "einstufung": "ungiftig",
+   "name": "Silver Tree Anamiga ()",
+   "botanisch": "NONE LISTED"
+  },
+  "slender-deutzia": {
+   "einstufung": "ungiftig",
+   "name": "Slender Deutzia ()",
+   "botanisch": "Deutzia gracilis"
+  },
+  "small-fruited-hickory": {
+   "einstufung": "ungiftig",
+   "name": "Small Fruited Hickory ()",
+   "botanisch": "Carya glabra"
+  },
+  "smilax-tamnoides-vas": {
+   "einstufung": "ungiftig",
+   "name": "Smilax Tamnoides Vas (Hellfetter, Hagbrier)",
+   "botanisch": "Smilax hispida"
+  },
+  "speckled-wood-lily": {
+   "einstufung": "ungiftig",
+   "name": "Speckled Wood Lily ()",
+   "botanisch": "Clintonia umbelluata"
+  },
+  "spice-orchid-epidendrum-atropurpeum": {
+   "einstufung": "ungiftig",
+   "name": "Spice Orchid (Epidendrum atropurpeum) ()",
+   "botanisch": "Epidendrum atropurpeum"
+  },
+  "spice-orchid-epidendrum-ibaguense": {
+   "einstufung": "ungiftig",
+   "name": "Spice Orchid (Epidendrum ibaguense) (Fiery Reed Orchid)",
+   "botanisch": "Epidendrum ibaguense"
+  },
+  "spider-flower": {
+   "einstufung": "ungiftig",
+   "name": "Spider Flower ()",
+   "botanisch": "Cleome hasserlana"
+  },
+  "spider-ivy": {
+   "einstufung": "ungiftig",
+   "name": "Spider Ivy (Ribbon Plant, Anthericum, Spider Ivy)",
+   "botanisch": "Chlorophytum comosum"
+  },
+  "spider-plant": {
+   "einstufung": "ungiftig",
+   "name": "Spider Plant (Ribbon Plant, Anthericum, Spider Ivy)",
+   "botanisch": "Chlorophytum comosum"
+  },
+  "star-jasmine": {
+   "einstufung": "ungiftig",
+   "name": "Star Jasmine ()",
+   "botanisch": "Trachelospermum jasminoides"
+  },
+  "star-lily": {
+   "einstufung": "ungiftig",
+   "name": "Star Lily (Mountain Lily, Sand Lily)",
+   "botanisch": "Leucocrinum montanum"
+  },
+  "star-plant": {
+   "einstufung": "ungiftig",
+   "name": "Star Plant (Starfish Plant, Green Earth Star, Vary-Leaf Star, Pink Starlite)",
+   "botanisch": "Cryptanthus bivattus minor"
+  },
+  "stevia": {
+   "einstufung": "ungiftig",
+   "name": "Stevia (Sweetleaf, Sugar Leaf)",
+   "botanisch": "Stevia rebaudiana"
+  },
+  "strawberry": {
+   "einstufung": "ungiftig",
+   "name": "Strawberry (wild strawberry)",
+   "botanisch": "Fragaria spp."
+  },
+  "striped-blushing": {
+   "einstufung": "ungiftig",
+   "name": "Striped Blushing (Crimson Cup, Marbled Fingernail, Blushing Bromeliad, Neoregelia, Miniature Marble Plant, Aregelia)",
+   "botanisch": "Neoregalia spp."
+  },
+  "sudan-grass": {
+   "einstufung": "ungiftig",
+   "name": "Sudan Grass (Hybrid Sudan)",
+   "botanisch": "Sorghum vulgare var sudanesis"
+  },
+  "sugar-pods": {
+   "einstufung": "ungiftig",
+   "name": "Sugar Pods (Carob Tree, Locust Pods, Kharoub, Beans)",
+   "botanisch": "Ceratonia siliqua"
+  },
+  "sulfur-flower": {
+   "einstufung": "ungiftig",
+   "name": "Sulfur Flower (Umbrella Plant, Wild Buckweat)",
+   "botanisch": "Eriogonium umbellatum"
+  },
+  "summer-hyacinth": {
+   "einstufung": "ungiftig",
+   "name": "Summer Hyacinth ()",
+   "botanisch": "Galtonia spp."
+  },
+  "sunflower": {
+   "einstufung": "ungiftig",
+   "name": "Sunflower (swamp sunflower)",
+   "botanisch": "helianthus angustifolius"
+  },
+  "swamp-sunflower": {
+   "einstufung": "ungiftig",
+   "name": "Swamp Sunflower (Sunflower)",
+   "botanisch": "helianthus angustifolius"
+  },
+  "swedish-ivy": {
+   "einstufung": "ungiftig",
+   "name": "Swedish Ivy (Creeping Charlie)",
+   "botanisch": "Plectranthus australis"
+  },
+  "sweet-pea": {
+   "einstufung": "ungiftig",
+   "name": "Sweet Pea (Perennial Pea, Everlasting Pea)",
+   "botanisch": "Lathyrus latifolius"
+  },
+  "sweet-potato-vine": {
+   "einstufung": "ungiftig",
+   "name": "Sweet Potato Vine (Sweet potato)",
+   "botanisch": "Ipomoea batatas"
+  },
+  "sweetheart-hoya": {
+   "einstufung": "ungiftig",
+   "name": "Sweetheart Hoya (wax hearts, valentine hoya)",
+   "botanisch": "Hoya kerrii"
+  },
+  "sword-fern": {
+   "einstufung": "ungiftig",
+   "name": "Sword Fern (Bold Sword Fern, Roosevelt Fern)",
+   "botanisch": "Nephrolepis biserrata"
+  },
+  "tailed-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Tailed Orchid ()",
+   "botanisch": "Masdevallia spp."
+  },
+  "tall-feather-fern": {
+   "einstufung": "ungiftig",
+   "name": "Tall Feather Fern (Bold Sword Fern, Sword Fern, Roosevelt Fern)",
+   "botanisch": "Nephrolepis biserrata"
+  },
+  "tall-mahonia": {
+   "einstufung": "ungiftig",
+   "name": "Tall Mahonia (Oregon Grape, Oregon Grape Holly, Mahonia Aguifolium, Holly-Leaved Berry, Mahonia)",
+   "botanisch": "Mahonia aquifolium"
+  },
+  "tangerine-impatience": {
+   "einstufung": "ungiftig",
+   "name": "Tangerine Impatience (Giant Touch-Me-Not, Buzzy Lizzy, Patient Lucy, Patient Plant, Tangerine Impatience, Impatience Plant, Lady Slipper)",
+   "botanisch": "Impatiens spp."
+  },
+  "teasel-gourd": {
+   "einstufung": "ungiftig",
+   "name": "Teasel Gourd (Hedgehog Gourd)",
+   "botanisch": "Cucumis dipsaceus"
+  },
+  "texas-sage": {
+   "einstufung": "ungiftig",
+   "name": "Texas Sage (Scarlet Sage)",
+   "botanisch": "Salvia coccinea"
+  },
+  "thea-japonica": {
+   "einstufung": "ungiftig",
+   "name": "Thea Japonica (Common Camellia, Peony Camellia)",
+   "botanisch": "Camellia japonica"
+  },
+  "thimble-cactus": {
+   "einstufung": "ungiftig",
+   "name": "Thimble Cactus ()",
+   "botanisch": "Mammillaria fragilis"
+  },
+  "thorn-apple": {
+   "einstufung": "ungiftig",
+   "name": "Thorn Apple (Weisdornbluten, Blackthorn, Black Hawthorn, Thorn Plum, Pirliteiro, Red Hawthorn, May Bush, Oxyacantha, Haw Apple, Black Haw, Aubepine)",
+   "botanisch": "Crataegus douglasii"
+  },
+  "thyme": {
+   "einstufung": "ungiftig",
+   "name": "Thyme (Common Thyme, Garden Thyme, German Thyme)",
+   "botanisch": "Thymus vulgaris"
+  },
+  "ti-hu-ling": {
+   "einstufung": "ungiftig",
+   "name": "Ti hu-ling (China Root, Ti-hu-ling, Shiny Leaf Smilax, Cat Brier, Kuang-yen-pa-hsieh)",
+   "botanisch": "Smilax glabra"
+  },
+  "tickseed": {
+   "einstufung": "ungiftig",
+   "name": "Tickseed (coreopsis)",
+   "botanisch": "Coreopsis californica"
+  },
+  "tiger-orchid": {
+   "einstufung": "ungiftig",
+   "name": "Tiger Orchid (Golden Lace Orchid, Jewel Orchid)",
+   "botanisch": "Haemaria discolor"
+  },
+  "toad-spotted-cactus": {
+   "einstufung": "ungiftig",
+   "name": "Toad Spotted Cactus ()",
+   "botanisch": "Stapelia variegata"
+  },
+  "torch-lily": {
+   "einstufung": "ungiftig",
+   "name": "Torch Lily (red hot poker, poker plant)",
+   "botanisch": "Kniphofia"
+  },
+  "tous-les-mois": {
+   "einstufung": "ungiftig",
+   "name": "Tous-les-mois (Achira, Canna, Arrowroot)",
+   "botanisch": "Canna edulis"
+  },
+  "trailing-peperomia": {
+   "einstufung": "ungiftig",
+   "name": "Trailing Peperomia ()",
+   "botanisch": "Peperomia prostata"
+  },
+  "tree-cactus": {
+   "einstufung": "ungiftig",
+   "name": "Tree Cactus ()",
+   "botanisch": "Opuntia species"
+  },
+  "tree-gloxinia": {
+   "einstufung": "ungiftig",
+   "name": "Tree Gloxinia ()",
+   "botanisch": "Kohleria lindeniana"
+  },
+  "tropical-moss": {
+   "einstufung": "ungiftig",
+   "name": "Tropical Moss (Cushion Moss, Irish Moss, Krauss' Spikemoss, Spreading Club Moss, Trailing Irish Moss)",
+   "botanisch": "Selaginella kraussiana"
+  },
+  "true-cantaloupe": {
+   "einstufung": "ungiftig",
+   "name": "True Cantaloupe (cantaloupe)",
+   "botanisch": "Cucumis melo"
+  },
+  "tu-fu-ling": {
+   "einstufung": "ungiftig",
+   "name": "Tu Fu-Ling (Cat Brier, China Root, Ti-hu-ling, Shiny Leaf Smilax)",
+   "botanisch": "Smilax glabra"
+  },
+  "tulip-poplar": {
+   "einstufung": "ungiftig",
+   "name": "Tulip Poplar (tulip tree)",
+   "botanisch": "Liriodendron tulipifera"
+  },
+  "turban-squash": {
+   "einstufung": "ungiftig",
+   "name": "Turban Squash ()",
+   "botanisch": "Cucurbita maxima cv turbaniformis"
+  },
+  "turf-lily": {
+   "einstufung": "ungiftig",
+   "name": "Turf Lily (lilyturf)",
+   "botanisch": "Liriope muscari"
+  },
+  "umbrella-plant": {
+   "einstufung": "ungiftig",
+   "name": "Umbrella Plant (Sulfur Flower, Wild Buckweat)",
+   "botanisch": "Eriogonium umbellatum"
+  },
+  "urbinia-agavoides": {
+   "einstufung": "ungiftig",
+   "name": "Urbinia Agavoides (Hens and Chickens, Mother Hens and Chicks, Chickens and Hens)",
+   "botanisch": "Echeveria elegans"
+  },
+  "usambara-violet": {
+   "einstufung": "ungiftig",
+   "name": "Usambara Violet (Kenya Violet)",
+   "botanisch": "Santpaulia confusa"
+  },
+  "variegated-wax-plant": {
+   "einstufung": "ungiftig",
+   "name": "Variegated Wax Plant ()",
+   "botanisch": "Echeveria sp."
+  },
+  "velvet-plant": {
+   "einstufung": "ungiftig",
+   "name": "Velvet Plant (Velvet Plant, Royal Velvet Plant, Purple Velvet Plant, Purple Passion Vine)",
+   "botanisch": "Gynura aurantica"
+  },
+  "venus-fly-trap": {
+   "einstufung": "ungiftig",
+   "name": "Venus Fly Trap ()",
+   "botanisch": "Dionaea muscipula"
+  },
+  "verona-fern": {
+   "einstufung": "ungiftig",
+   "name": "Verona Fern (Bold Sword Fern, Nephrolepis Biserrata, Verona Lace Fern)",
+   "botanisch": "Nephrolepis biserrata"
+  },
+  "verona-lace-fern": {
+   "einstufung": "ungiftig",
+   "name": "Verona Lace Fern (Bold Sword Fern, Nephrolepis Biserrata, Verona Fern)",
+   "botanisch": "Nephrolepis biserrata"
+  },
+  "vining-peperomia": {
+   "einstufung": "ungiftig",
+   "name": "Vining Peperomia ()",
+   "botanisch": "Peperomia serpens variegata"
+  },
+  "violet-slipper-gloxinia": {
+   "einstufung": "ungiftig",
+   "name": "Violet Slipper Gloxinia (Bright Eyes)",
+   "botanisch": "Sinningia speciosa"
+  },
+  "waffle-plant": {
+   "einstufung": "ungiftig",
+   "name": "Waffle Plant (Purple Waffle Plant)",
+   "botanisch": "Hemigraphis exotica"
+  },
+  "walking-anthericum": {
+   "einstufung": "ungiftig",
+   "name": "Walking Anthericum (Ribbon Plant, Spider Plant, Spider Ivy)",
+   "botanisch": "Chlorophytum comosum"
+  },
+  "washington-hawthorn": {
+   "einstufung": "ungiftig",
+   "name": "Washington Hawthorn (Haws, Pirliteiro, Red Hawthorn)",
+   "botanisch": "Crataegus species"
+  },
+  "water-hickory": {
+   "einstufung": "ungiftig",
+   "name": "Water Hickory ()",
+   "botanisch": "Carya aquatica"
+  },
+  "water-hyacinth": {
+   "einstufung": "ungiftig",
+   "name": "Water Hyacinth ()",
+   "botanisch": "Eichhornia crassipes"
+  },
+  "watermelon-begonia": {
+   "einstufung": "ungiftig",
+   "name": "Watermelon Begonia ()",
+   "botanisch": "Peperomia argyreia"
+  },
+  "watermelon-peperomia": {
+   "einstufung": "ungiftig",
+   "name": "Watermelon Peperomia (Watermelon Begonia)",
+   "botanisch": "Peperomia argyreia"
+  },
+  "watermelon-pilea": {
+   "einstufung": "ungiftig",
+   "name": "Watermelon Pilea (Watermelon Plant, Aluminum Plant)",
+   "botanisch": "Pilea cadieri"
+  },
+  "wax-plant": {
+   "einstufung": "ungiftig",
+   "name": "Wax Plant (Hindu Rope Plant, Porcelain Flower)",
+   "botanisch": "Hoya carnosa 'krinkle kurl'"
+  },
+  "wax-rosette": {
+   "einstufung": "ungiftig",
+   "name": "Wax Rosette (Maroon Chenille Plant, Painted Lady, Copper Rose, Blue Echeveria, Plush Plant)",
+   "botanisch": "Echeveria gilva"
+  },
+  "weeping-bottlebrush": {
+   "einstufung": "ungiftig",
+   "name": "Weeping Bottlebrush (Bottlebrush, Prickly Bottlebrush, Crimson Bottlebrush)",
+   "botanisch": "Callistemon species"
+  },
+  "weeping-sargent-hemlock": {
+   "einstufung": "ungiftig",
+   "name": "Weeping Sargent Hemlock (Many varieties)",
+   "botanisch": "Tsuga species"
+  },
+  "weisdornbluten": {
+   "einstufung": "ungiftig",
+   "name": "Weisdornbluten (Haws, Pirliteiro, Red Hawthorn, Washington Hawthorn)",
+   "botanisch": "Crataegus species"
+  },
+  "west-indian-gherkin": {
+   "einstufung": "ungiftig",
+   "name": "West Indian Gherkin (Goareberry Gourd, Gooseberry Gourd, Burr Gourd)",
+   "botanisch": "Cucumis anguria"
+  },
+  "western-sword": {
+   "einstufung": "ungiftig",
+   "name": "Western Sword (Sword Fern, Giant Holly Fern, Imbricate Sword Fern)",
+   "botanisch": "Ploystichum munitum"
+  },
+  "white-edged-swedish-ivy": {
+   "einstufung": "ungiftig",
+   "name": "White Edged Swedish Ivy (Creeping Charlie, Swedish Ivy)",
+   "botanisch": "Plectranthus australis"
+  },
+  "white-ginger": {
+   "einstufung": "ungiftig",
+   "name": "White Ginger (Butterfly Ginger, Cinnamon Jasmine, Garland Flower, Ginger Lily)",
+   "botanisch": "Hedychium coronarium"
+  },
+  "white-heart-hickory": {
+   "einstufung": "ungiftig",
+   "name": "White Heart Hickory ()",
+   "botanisch": "Carya tomentosa"
+  },
+  "whitman-fern": {
+   "einstufung": "ungiftig",
+   "name": "Whitman Fern (Bold Sword Fern, Nephrolepis Biserrata, Verona Fern, Verona Lace Fern)",
+   "botanisch": "Nephrolepis biserrata"
+  },
+  "wild-buckwheat": {
+   "einstufung": "ungiftig",
+   "name": "Wild Buckwheat (Sulfur Flower, Umbrella Plant)",
+   "botanisch": "Eriogonium umbellatum"
+  },
+  "wild-hyacinth": {
+   "einstufung": "ungiftig",
+   "name": "Wild Hyacinth (Blue Dicks)",
+   "botanisch": "Dichelostemma pulchellum"
+  },
+  "wild-lantana": {
+   "einstufung": "ungiftig",
+   "name": "Wild Lantana (Sand Verbena, Prairie Snowball)",
+   "botanisch": "Abronia fragrans"
+  },
+  "wild-sasparilla": {
+   "einstufung": "ungiftig",
+   "name": "Wild Sasparilla (Sawbrier)",
+   "botanisch": "Smilax glauca"
+  },
+  "wild-strawberry": {
+   "einstufung": "ungiftig",
+   "name": "Wild Strawberry (Strawberry)",
+   "botanisch": "Fragaria"
+  },
+  "willow-herb": {
+   "einstufung": "ungiftig",
+   "name": "Willow Herb (Blooming Sally, Fire Weed)",
+   "botanisch": "Epilobium angustifolium"
+  },
+  "windmill-palm": {
+   "einstufung": "ungiftig",
+   "name": "Windmill Palm (Chusan Palm)",
+   "botanisch": "Trachycarpus fortunei"
+  },
+  "winter-cattleya": {
+   "einstufung": "ungiftig",
+   "name": "Winter Cattleya (Christmas Orchid)",
+   "botanisch": "Cattleya trianaei"
+  },
+  "withered-snapdragon": {
+   "einstufung": "ungiftig",
+   "name": "Withered Snapdragon ()",
+   "botanisch": "Anthirrhinum multiflorum"
+  },
+  "woolflower": {
+   "einstufung": "ungiftig",
+   "name": "Woolflower ()",
+   "botanisch": "Celosia cristata"
+  },
+  "yellow-bloodleaf": {
+   "einstufung": "ungiftig",
+   "name": "Yellow Bloodleaf (Chicken Gizzard, Bloodleaf, Joseph's Coat)",
+   "botanisch": "Iresine herbstii"
+  },
+  "yellow-palm": {
+   "einstufung": "ungiftig",
+   "name": "Yellow Palm (Golden Butterfly Palm, Cane Palm, Golden Feather Palm, Yellow Palm)",
+   "botanisch": "Dypsis lutescens"
+  },
+  "yellow-flowered-gourd": {
+   "einstufung": "ungiftig",
+   "name": "Yellow-Flowered Gourd ()",
+   "botanisch": "Cucurbita species"
+  },
+  "yellowrocket": {
+   "einstufung": "ungiftig",
+   "name": "Yellowrocket ()",
+   "botanisch": "Barbarea vulgaris"
+  },
+  "yorba-linda": {
+   "einstufung": "ungiftig",
+   "name": "Yorba Linda ()",
+   "botanisch": "Peperomia rotundifolia"
+  },
+  "zebra-haworthia": {
+   "einstufung": "ungiftig",
+   "name": "Zebra Haworthia ()",
+   "botanisch": "Haworthia fasciata"
+  },
+  "zinnia": {
+   "einstufung": "ungiftig",
+   "name": "Zinnia ()",
+   "botanisch": "Zinnia species"
+  },
+  "zucchini-squash": {
+   "einstufung": "ungiftig",
+   "name": "Zucchini Squash ()",
+   "botanisch": "Cucurbia pepo cv zucchini"
+  }
+ }
+}

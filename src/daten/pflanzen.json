@@ -1,0 +1,1964 @@
+{
+  "version": 1,
+  "stand": "2026-12-15",
+  "hinweis": "Katzensicherheit: nur 'ungiftig' mit Quelle wird vorgeschlagen. Werte: ungiftig | giftig | unklar. Siehe CLAUDE.md.",
+  "pflanzen": [
+    {
+      "id": "gruenlilie",
+      "name": "Grünlilie",
+      "botanisch": "Chlorophytum comosum",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spider-plant",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell",
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "gering",
+      "tipp": "Sehr robust, bildet Kindel zum Weiterziehen. Katzen knabbern gern daran – unbedenklich laut ASPCA."
+    },
+    {
+      "id": "calathea",
+      "name": "Korbmarante (Calathea)",
+      "botanisch": "Calathea spp.",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig",
+        "schattig"
+      ],
+      "giessintervallTage": {
+        "min": 4,
+        "max": 7
+      },
+      "pflege": "hoch",
+      "tipp": "Mag hohe Luftfeuchte und kalkarmes Wasser; keine direkte Sonne."
+    },
+    {
+      "id": "marante",
+      "name": "Pfeilwurz / Gebetspflanze",
+      "botanisch": "Maranta leuconeura",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "tipp": "Faltet abends die Blätter zusammen. Erde gleichmäßig feucht halten."
+    },
+    {
+      "id": "bostonfarn",
+      "name": "Schwertfarn (Boston-Farn)",
+      "botanisch": "Nephrolepis exaltata 'Bostoniensis'",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/boston-fern",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 3,
+        "max": 5
+      },
+      "pflege": "mittel",
+      "tipp": "Braucht Luftfeuchte; gut im Bad mit Fenster."
+    },
+    {
+      "id": "bergpalme",
+      "name": "Bergpalme",
+      "botanisch": "Chamaedorea elegans",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chamaedorea",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig",
+        "schattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "gering",
+      "tipp": "Eine der besten Zimmerpalmen für dunklere Ecken."
+    },
+    {
+      "id": "goldfruchtpalme",
+      "name": "Goldfruchtpalme (Areca)",
+      "botanisch": "Dypsis lutescens",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/areca-palm",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell",
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "tipp": "Hell ohne pralle Mittagssonne; Staunässe vermeiden."
+    },
+    {
+      "id": "elefantenfuss",
+      "name": "Elefantenfuß",
+      "botanisch": "Beaucarnea recurvata",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pony-tail",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 14,
+        "max": 21
+      },
+      "pflege": "gering",
+      "tipp": "Speichert Wasser im Stamm – lieber zu wenig als zu viel gießen. Schwer und standfest."
+    },
+    {
+      "id": "kentiapalme",
+      "name": "Kentiapalme",
+      "botanisch": "Howea forsteriana",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kentia-palm",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "gering",
+      "tipp": "Wächst langsam, verträgt auch weniger Licht."
+    },
+    {
+      "id": "steckenpalme",
+      "name": "Steckenpalme",
+      "botanisch": "Rhapis excelsa (syn. R. flabelliformis)",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lady-palm",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "gering",
+      "tipp": "Robust und langsam wachsend."
+    },
+    {
+      "id": "wachsblume",
+      "name": "Wachsblume (Hoya)",
+      "botanisch": "Hoya carnosa",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/honey-plant",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 10,
+        "max": 14
+      },
+      "pflege": "gering",
+      "tipp": "Blüht an hellen Plätzen; Blütenstiele nicht abschneiden."
+    },
+    {
+      "id": "herzhoya",
+      "name": "Herz-Hoya",
+      "botanisch": "Hoya kerrii",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sweetheart-hoya",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 14,
+        "max": 21
+      },
+      "pflege": "gering",
+      "tipp": "Sukkulente Herzblätter, sehr genügsam."
+    },
+    {
+      "id": "haworthie",
+      "name": "Zebra-Haworthie",
+      "botanisch": "Haworthia fasciata",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/zebra-haworthia",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 14,
+        "max": 21
+      },
+      "pflege": "gering",
+      "tipp": "Kleine Sukkulente – katzensichere Alternative zur giftigen Aloe."
+    },
+    {
+      "id": "mosaikpflanze",
+      "name": "Mosaikpflanze (Fittonia)",
+      "botanisch": "Fittonia verschaffeltii",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/nerve-plant",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 3,
+        "max": 5
+      },
+      "pflege": "hoch",
+      "tipp": "Lässt bei Trockenheit sofort die Blätter hängen, erholt sich nach dem Gießen schnell."
+    },
+    {
+      "id": "schusterpalme",
+      "name": "Schusterpalme",
+      "botanisch": "Aspidistra elatior",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cast-iron-plant",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "schattig",
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 10,
+        "max": 14
+      },
+      "pflege": "gering",
+      "tipp": "Nahezu unverwüstlich, ideal für dunkle Flure."
+    },
+    {
+      "id": "usambaraveilchen",
+      "name": "Usambaraveilchen",
+      "botanisch": "Saintpaulia spp.",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/african-violet",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig",
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "tipp": "Von unten gießen, Blätter nicht benetzen."
+    },
+    {
+      "id": "phalaenopsis",
+      "name": "Schmetterlingsorchidee",
+      "botanisch": "Phalaenopsis spp.",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/phalaenopsis-orchid",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig",
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "mittel",
+      "tipp": "Wurzeln kurz tauchen, danach gut abtropfen lassen."
+    },
+    {
+      "id": "echeverie",
+      "name": "Echeverie",
+      "botanisch": "Echeveria elegans",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hens-and-chickens",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 14,
+        "max": 21
+      },
+      "pflege": "gering",
+      "tipp": "Braucht viel Licht, sonst vergeilt sie."
+    },
+    {
+      "id": "geweihfarn",
+      "name": "Geweihfarn",
+      "botanisch": "Platycerium bifurcatum",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/common-staghorn-fern",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "tipp": "Wirkt toll an der Wand montiert – auch außer Reichweite der Katze."
+    },
+    {
+      "id": "hasenpfotenfarn",
+      "name": "Hasenpfotenfarn",
+      "botanisch": "Davallia fejeensis",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dainty-rabbits-foot-fern",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "tipp": "Pelzige Rhizome wachsen über den Topfrand – gut für Hängeampeln."
+    },
+    {
+      "id": "knopffarn",
+      "name": "Knopffarn",
+      "botanisch": "Pellaea rotundifolia",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cliff-brake",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "tipp": "Verträgt trockenere Luft als viele andere Farne."
+    },
+    {
+      "id": "peperomie",
+      "name": "Zwergpfeffer (Peperomie)",
+      "botanisch": "Peperomia obtusifolia",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/baby-rubber-plant",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig",
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 10,
+        "max": 14
+      },
+      "pflege": "gering",
+      "tipp": "Dicke Blätter speichern Wasser; katzensichere Alternative zum giftigen Gummibaum."
+    },
+    {
+      "id": "runzelpeperomie",
+      "name": "Runzelblättrige Peperomie",
+      "botanisch": "Peperomia caperata",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/emerald-ripple-peperomia",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 10,
+        "max": 14
+      },
+      "pflege": "gering",
+      "tipp": "Kompakt, ideal fürs Regal."
+    },
+    {
+      "id": "samtpflanze",
+      "name": "Samtpflanze",
+      "botanisch": "Gynura aurantiaca",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/purple-passion-vine",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "tipp": "Violette Härchen leuchten im hellen Licht."
+    },
+    {
+      "id": "gloxinie",
+      "name": "Gloxinie",
+      "botanisch": "Sinningia speciosa",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/gloxinia",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 4,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "tipp": "Hell, aber ohne direkte Mittagssonne."
+    },
+    {
+      "id": "weihnachtskaktus",
+      "name": "Weihnachtskaktus",
+      "botanisch": "Schlumbergera bridgesii",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/christmas-cactus",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig",
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "gering",
+      "tipp": "Katzensichere Winterblüte – Alternative zum giftigen Weihnachtsstern."
+    },
+    {
+      "id": "punktblume",
+      "name": "Punktblume",
+      "botanisch": "Hypoestes phyllostachya",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/polka-dot-plant",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell",
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 4,
+        "max": 6
+      },
+      "pflege": "mittel",
+      "tipp": "Triebspitzen auskneifen, dann wächst sie buschig."
+    },
+    {
+      "id": "kanonierblume",
+      "name": "Kanonierblume (Aluminium-Pilea)",
+      "botanisch": "Pilea cadierei",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aluminum-plant",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "gering",
+      "tipp": "Silbrig gezeichnete Blätter."
+    },
+    {
+      "id": "bubikopf",
+      "name": "Bubikopf",
+      "botanisch": "Soleirolia soleirolii",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/paddys-wig",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 3,
+        "max": 4
+      },
+      "pflege": "mittel",
+      "tipp": "Bildet weiche Polster; nie austrocknen lassen."
+    },
+    {
+      "id": "glanzkoelbchen",
+      "name": "Glanzkölbchen",
+      "botanisch": "Aphelandra squarrosa",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/saffron-spike-zebra",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell",
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 3,
+        "max": 5
+      },
+      "pflege": "hoch",
+      "tipp": "Anspruchsvoll: gleichmäßig feucht, hohe Luftfeuchte."
+    },
+    {
+      "id": "erdstern",
+      "name": "Erdstern",
+      "botanisch": "Cryptanthus bivittatus",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/earth-star",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell",
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "gering",
+      "tipp": "Kleine Bromelie für flache Schalen."
+    },
+    {
+      "id": "guzmanie",
+      "name": "Guzmanie",
+      "botanisch": "Guzmania lingulata",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/orange-star",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 7
+      },
+      "pflege": "gering",
+      "tipp": "Wasser in den Blatttrichter geben, alle paar Wochen erneuern."
+    },
+    {
+      "id": "neoregelie",
+      "name": "Neoregelie",
+      "botanisch": "Neoregelia spp.",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/neoregelia",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 7
+      },
+      "pflege": "gering",
+      "tipp": "Herz färbt sich zur Blütezeit rot."
+    },
+    {
+      "id": "koenigswein",
+      "name": "Königswein",
+      "botanisch": "Cissus rhombifolia",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/grape-ivy",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 7
+      },
+      "pflege": "gering",
+      "tipp": "Rankt gut an Gittern – katzensichere Alternative zum giftigen Efeu."
+    },
+    {
+      "id": "glueckskastanie",
+      "name": "Glückskastanie",
+      "botanisch": "Pachira aquatica",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/money-tree",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell",
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "gering",
+      "tipp": "Verzeiht gelegentliches Vergessen."
+    },
+    {
+      "id": "eselsschwanz",
+      "name": "Eselsschwanz",
+      "botanisch": "Sedum morganianum",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/burros-tail",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 14,
+        "max": 21
+      },
+      "pflege": "gering",
+      "tipp": "Blätter fallen bei Berührung leicht ab – hoch hängen."
+    },
+    {
+      "id": "rhipsalis",
+      "name": "Binsenkaktus (Rhipsalis)",
+      "botanisch": "Rhipsalis baccifera (syn. R. cassutha)",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mistletoe-cactus",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "gering",
+      "tipp": "Stachelloser Hängekaktus."
+    },
+    {
+      "id": "basilikum",
+      "name": "Basilikum",
+      "botanisch": "Ocimum basilicum",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/basil",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 2,
+        "max": 3
+      },
+      "pflege": "mittel",
+      "tipp": "Morgens gießen, nicht über die Blätter."
+    },
+    {
+      "id": "thymian",
+      "name": "Thymian",
+      "botanisch": "Thymus vulgaris",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/thyme",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "gering",
+      "tipp": "Mag es sonnig und eher trocken."
+    },
+    {
+      "id": "rosmarin",
+      "name": "Rosmarin",
+      "botanisch": "Rosmarinus officinalis",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rosemary",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "tipp": "Im Winter hell und kühl stellen."
+    },
+    {
+      "id": "salbei",
+      "name": "Salbei",
+      "botanisch": "Salvia officinalis",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sage",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "gering",
+      "tipp": "Sonnig, durchlässige Erde."
+    },
+    {
+      "id": "zitronenmelisse",
+      "name": "Zitronenmelisse",
+      "botanisch": "Melissa officinalis",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lemon-balm",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell",
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 3,
+        "max": 4
+      },
+      "pflege": "gering",
+      "tipp": "Wüchsig, regelmäßig zurückschneiden. Katzensichere Alternative zur giftigen Minze."
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "botanisch": "Anethum graveolens",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dill",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 2,
+        "max": 3
+      },
+      "pflege": "mittel",
+      "tipp": "Lieber direkt säen, verträgt Umtopfen schlecht."
+    },
+    {
+      "id": "erdbeere",
+      "name": "Erdbeere",
+      "botanisch": "Fragaria spp.",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/strawberry",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 2,
+        "max": 3
+      },
+      "pflege": "mittel",
+      "tipp": "Für Balkonkasten oder Ampel."
+    },
+    {
+      "id": "ringelblume",
+      "name": "Ringelblume",
+      "botanisch": "Calendula officinalis",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/garden-marigold",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 3,
+        "max": 4
+      },
+      "pflege": "gering",
+      "tipp": "Pflegeleichte Balkonblume."
+    },
+    {
+      "id": "kapuzinerkresse",
+      "name": "Kapuzinerkresse",
+      "botanisch": "Tropaeolum majus",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/nasturtium",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 2,
+        "max": 3
+      },
+      "pflege": "gering",
+      "tipp": "Rankt und hängt, Blüten essbar (für Menschen)."
+    },
+    {
+      "id": "petunie",
+      "name": "Petunie",
+      "botanisch": "Petunia spp.",
+      "katzensicher": "ungiftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/petunia",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 1,
+        "max": 2
+      },
+      "pflege": "mittel",
+      "tipp": "Im Sommer täglich gießen, Verblühtes ausputzen."
+    },
+    {
+      "id": "monstera",
+      "name": "Fensterblatt (Monstera)",
+      "botanisch": "Monstera deliciosa",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/swiss-cheese-plant",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "efeutute",
+      "name": "Efeutute",
+      "botanisch": "Epipremnum aureum",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-pothos",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig",
+        "schattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "philodendron",
+      "name": "Philodendron (Baumfreund)",
+      "botanisch": "Philodendron hederaceum",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/heartleaf-philodendron",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "einblatt",
+      "name": "Einblatt",
+      "botanisch": "Spathiphyllum spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peace-lily",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig",
+        "schattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "dieffenbachie",
+      "name": "Dieffenbachie",
+      "botanisch": "Dieffenbachia spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dieffenbachia",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "mittel",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "bogenhanf",
+      "name": "Bogenhanf (Sansevieria)",
+      "botanisch": "Sansevieria trifasciata",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell",
+        "halbschattig",
+        "schattig"
+      ],
+      "giessintervallTage": {
+        "min": 14,
+        "max": 21
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "aloe",
+      "name": "Aloe vera",
+      "botanisch": "Aloe vera",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aloe",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 14,
+        "max": 21
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "lilie",
+      "name": "Lilie",
+      "botanisch": "Lilium spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lily",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 3,
+        "max": 5
+      },
+      "pflege": "mittel",
+      "warnung": "LEBENSGEFAHR: Lilien können bei Katzen schon in kleinsten Mengen (auch Pollen oder Vasenwasser) akutes Nierenversagen auslösen. Nicht in die Wohnung holen."
+    },
+    {
+      "id": "taglilie",
+      "name": "Taglilie",
+      "botanisch": "Hemerocallis spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/day-lilies-many-varieties",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 3,
+        "max": 5
+      },
+      "pflege": "gering",
+      "warnung": "LEBENSGEFAHR: Taglilien können bei Katzen akutes Nierenversagen auslösen. Auch nicht auf den Balkon."
+    },
+    {
+      "id": "birkenfeige",
+      "name": "Birkenfeige (Ficus)",
+      "botanisch": "Ficus benjamina",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/weeping-fig",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "mittel",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "geldbaum",
+      "name": "Geldbaum (Jadebaum)",
+      "botanisch": "Crassula ovata (syn. C. argentea)",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jade-plant",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 14,
+        "max": 21
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "drachenbaum",
+      "name": "Drachenbaum",
+      "botanisch": "Dracaena spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "weihnachtsstern",
+      "name": "Weihnachtsstern",
+      "botanisch": "Euphorbia pulcherrima",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/poinsettia",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "efeu",
+      "name": "Efeu",
+      "botanisch": "Hedera helix",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/english-ivy",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig",
+        "schattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "kalanchoe",
+      "name": "Kalanchoe (Flammendes Käthchen)",
+      "botanisch": "Kalanchoe spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kalanchoe",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 10,
+        "max": 14
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "alpenveilchen",
+      "name": "Alpenveilchen",
+      "botanisch": "Cyclamen spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cyclamen",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 3,
+        "max": 5
+      },
+      "pflege": "mittel",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "chrysantheme",
+      "name": "Chrysantheme",
+      "botanisch": "Chrysanthemum spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chrysanthemum",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 2,
+        "max": 4
+      },
+      "pflege": "mittel",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "tulpe",
+      "name": "Tulpe",
+      "botanisch": "Tulipa spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tulip",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 3,
+        "max": 5
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "narzisse",
+      "name": "Narzisse (Osterglocke)",
+      "botanisch": "Narcissus spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/narcissus",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 3,
+        "max": 5
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "palmfarn",
+      "name": "Palmfarn (Sagopalme)",
+      "botanisch": "Cycas revoluta",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sago-palm",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "mittel",
+      "warnung": "Sehr giftig, besonders die Samen. Kann Leberschäden verursachen."
+    },
+    {
+      "id": "kolbenfaden",
+      "name": "Kolbenfaden (Aglaonema)",
+      "botanisch": "Aglaonema modestum",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chinese-evergreen",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig",
+        "schattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "strahlenaralie",
+      "name": "Strahlenaralie (Schefflera)",
+      "botanisch": "Schefflera spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/schefflera",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "purpurtute",
+      "name": "Purpurtute (Syngonium)",
+      "botanisch": "Syngonium podophyllum",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/arrow-head-vine",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "begonie",
+      "name": "Begonie",
+      "botanisch": "Begonia spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/begonia",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "flamingoblume",
+      "name": "Flamingoblume (Anthurie)",
+      "botanisch": "Anthurium spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/flamingo-flower",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "strelitzie",
+      "name": "Paradiesvogelblume (Strelitzie)",
+      "botanisch": "Strelitzia reginae",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise-flower",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "calla",
+      "name": "Calla",
+      "botanisch": "Zantedeschia aethiopica",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calla-lily",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 3,
+        "max": 5
+      },
+      "pflege": "mittel",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "minze",
+      "name": "Minze",
+      "botanisch": "Mentha spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mint",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell",
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 2,
+        "max": 3
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "lavendel",
+      "name": "Lavendel",
+      "botanisch": "Lavandula angustifolia",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lavender",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "zierspargel",
+      "name": "Zierspargel",
+      "botanisch": "Asparagus densiflorus",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/asparagus-fern",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "dreimasterblume",
+      "name": "Dreimasterblume (Tradescantia)",
+      "botanisch": "Tradescantia fluminensis",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/inch-plant",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "katzenminze",
+      "name": "Echte Katzenminze",
+      "botanisch": "Nepeta cataria",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/catnip",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 3,
+        "max": 5
+      },
+      "pflege": "gering",
+      "warnung": "Die ASPCA stuft Katzenminze als giftig ein (bei größeren Mengen Erbrechen und Durchfall möglich). Nach der Sicherheitsregel dieser App wird sie nicht vorgeschlagen."
+    },
+    {
+      "id": "zitronenbaum",
+      "name": "Zitronenbaum",
+      "botanisch": "Citrus limon",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lemon",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "hoch",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "geranie",
+      "name": "Geranie (Pelargonie)",
+      "botanisch": "Pelargonium spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/geranium",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 2,
+        "max": 3
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "botanisch": "Petroselinum crispum",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parsley",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell",
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 2,
+        "max": 3
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "schnittlauch",
+      "name": "Schnittlauch",
+      "botanisch": "Allium schoenoprasum",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chives",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 2,
+        "max": 3
+      },
+      "pflege": "gering",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "tomate",
+      "name": "Tomate",
+      "botanisch": "Solanum lycopersicum",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tomato-plant",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 1,
+        "max": 2
+      },
+      "pflege": "mittel",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "azalee",
+      "name": "Azalee / Rhododendron",
+      "botanisch": "Rhododendron spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/azalea",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 3,
+        "max": 5
+      },
+      "pflege": "mittel",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "alocasia",
+      "name": "Pfeilblatt (Alocasia)",
+      "botanisch": "Alocasia spp.",
+      "katzensicher": "giftig",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/alocasia",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "hoch",
+      "warnung": "Laut ASPCA giftig für Katzen. Außer Reichweite reicht nicht – Katzen springen und klettern. Bei Verdacht auf Knabbern sofort Tierarzt oder Tiernotruf kontaktieren."
+    },
+    {
+      "id": "zamioculcas",
+      "name": "Glücksfeder (Zamioculcas)",
+      "botanisch": "Zamioculcas zamiifolia",
+      "katzensicher": "unklar",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats (nicht gelistet)",
+        "url": "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig",
+        "schattig"
+      ],
+      "giessintervallTage": {
+        "min": 14,
+        "max": 21
+      },
+      "pflege": "gering",
+      "warnung": "Nicht in der ASPCA-Liste enthalten. Einstufung unklar – gilt in dieser App als NICHT sicher."
+    },
+    {
+      "id": "ufopflanze",
+      "name": "Ufopflanze (Pilea peperomioides)",
+      "botanisch": "Pilea peperomioides",
+      "katzensicher": "unklar",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats (nicht gelistet)",
+        "url": "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell",
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 10
+      },
+      "pflege": "gering",
+      "warnung": "Nicht in der ASPCA-Liste enthalten. Einstufung unklar – gilt in dieser App als NICHT sicher."
+    },
+    {
+      "id": "tillandsie",
+      "name": "Tillandsie (Luftpflanze)",
+      "botanisch": "Tillandsia spp.",
+      "katzensicher": "unklar",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats (nicht gelistet)",
+        "url": "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 7,
+        "max": 7
+      },
+      "pflege": "gering",
+      "warnung": "Nicht in der ASPCA-Liste enthalten. Einstufung unklar – gilt in dieser App als NICHT sicher."
+    },
+    {
+      "id": "leuchterblume",
+      "name": "Leuchterblume (Herzchenkette)",
+      "botanisch": "Ceropegia woodii",
+      "katzensicher": "unklar",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats (nicht gelistet)",
+        "url": "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell"
+      ],
+      "giessintervallTage": {
+        "min": 10,
+        "max": 14
+      },
+      "pflege": "gering",
+      "warnung": "Nicht in der ASPCA-Liste enthalten. Einstufung unklar – gilt in dieser App als NICHT sicher."
+    },
+    {
+      "id": "frauenhaarfarn",
+      "name": "Frauenhaarfarn",
+      "botanisch": "Adiantum spp.",
+      "katzensicher": "unklar",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats (nicht gelistet)",
+        "url": "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 2,
+        "max": 4
+      },
+      "pflege": "hoch",
+      "warnung": "Nicht in der ASPCA-Liste enthalten. Einstufung unklar – gilt in dieser App als NICHT sicher."
+    },
+    {
+      "id": "nestfarn",
+      "name": "Nestfarn",
+      "botanisch": "Asplenium nidus",
+      "katzensicher": "unklar",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats (nicht gelistet)",
+        "url": "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 5,
+        "max": 7
+      },
+      "pflege": "mittel",
+      "warnung": "Nicht in der ASPCA-Liste enthalten. Einstufung unklar – gilt in dieser App als NICHT sicher."
+    },
+    {
+      "id": "katzengras",
+      "name": "Katzengras (Hafer/Weizen/Gerste)",
+      "botanisch": "Avena sativa / Triticum aestivum / Hordeum vulgare",
+      "katzensicher": "unklar",
+      "quelle": {
+        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats (nicht gelistet)",
+        "url": "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+        "geprueft": "2026-12-15"
+      },
+      "status": "geprueft",
+      "licht": [
+        "hell",
+        "halbschattig"
+      ],
+      "giessintervallTage": {
+        "min": 1,
+        "max": 2
+      },
+      "pflege": "gering",
+      "warnung": "Nicht in der ASPCA-Liste enthalten. Einstufung unklar – gilt in dieser App als NICHT sicher."
+    }
+  ]
+}
