@@ -18,7 +18,20 @@ export default defineConfig({
         display: 'standalone',
         icons: [{ src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }],
       },
-      workbox: { globPatterns: ['**/*.{js,css,html,svg,jpg,png,webp}'], maximumFileSizeToCacheInBytes: 6_000_000 },
+      injectRegister: false,
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,jpg,png,webp}'],
+        // Pflanzenfotos (~8 MB) nicht vorab laden – sonst wartet jedes Update auf den kompletten Download
+        globIgnores: ['**/bilder/pflanzen/**', '**/_*.html'],
+        maximumFileSizeToCacheInBytes: 6_000_000,
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.pathname.includes('/bilder/pflanzen/'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'pflanzenfotos', expiration: { maxEntries: 200 } },
+          },
+        ],
+      },
     }),
   ],
   test: { environment: 'node' },
