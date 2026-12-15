@@ -11,8 +11,9 @@ günstige DIY-Projekte finden. Läuft komplett im Browser, gehostet auf GitHub P
 
 ## Ansätze (entschieden)
 - Vite + TS + Preact (gewählt) vs. reines HTML/JS ohne Build (schwerer wartbar, keine Typprüfung) vs. React (größer).
-- Fenstererkennung: großes Zero-Shot-Modell OWL-ViT (~150 MB, vom Nutzer gewählt) statt Helligkeitsheuristik.
-  Möbel: dasselbe Modell mit Möbel-Begriffen. Fallback immer: manuelles Markieren.
+- Raumerkennung (Fenster, Boden, Möbel): SegFormer-B2 (ADE20K, ~110 MB, lokal im Web Worker). Ursprünglich war OWL-ViT geplant, läuft aber in onnxruntime-web nicht (fehlender Cast-Operator) – daher Segmentierung. Ohne Modell funktioniert alles über manuelle Eingaben.
+- Quellen: ASPCA zuerst; Zweitquellen (src/daten/quellen.json) nur für Pflanzen, die bei der ASPCA fehlen. Bei Widerspruch gilt die strengere Einstufung.
+  Fallback immer: manuelles Markieren bzw. Eingeben.
 
 ## Entscheidungen
 - Pflanzendatenbank `src/daten/pflanzen.json`: ~50 Pflanzen inkl. bekannter giftiger, Feld `katzensicher`
