@@ -1,6 +1,7 @@
 import type { Pflanze } from '../typen';
 import { sicherheitsStatus } from '../sicherheit/pflanzen';
 import { LICHT_TEXT } from '../lib/licht';
+import { pflanzenBild } from '../lib/pflanzenbild';
 
 export function giessText(p: Pflanze): string {
   const { min, max } = p.giessintervallTage;
@@ -9,9 +10,20 @@ export function giessText(p: Pflanze): string {
 
 export function PflanzenKarte({ p, kinder }: { p: Pflanze; kinder?: preact.ComponentChildren }) {
   const s = sicherheitsStatus(p);
+  const bild = pflanzenBild(p);
   return (
     <article class={`karte pflanze ${s.stufe === 'giftig' ? 'giftig' : ''}`}>
-      {p.foto && <img class="foto" src={p.foto} alt={p.name} />}
+      {bild && (
+        <figure class="foto">
+          <img src={bild.src} alt={`Foto: ${p.name}`} loading="lazy" decoding="async" />
+          {bild.nachweis && (
+            <figcaption>
+              Foto: {bild.nachweis.autor},{' '}
+              <a href={bild.nachweis.seite} target="_blank" rel="noopener noreferrer">{bild.nachweis.lizenz}</a> (Wikimedia Commons)
+            </figcaption>
+          )}
+        </figure>
+      )}
       <div>
         <span class={`marke ${s.stufe}`}>{s.stufe === 'giftig' ? '⚠ ' : ''}{s.text}</span>
       </div>

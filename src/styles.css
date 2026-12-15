@@ -87,7 +87,10 @@ label.zeile input { width: auto; min-height: 0; }
 .pflanze dt { color: var(--text-leise); }
 .pflanze dd { margin: 0; }
 .pflanze .quelle { font-size: 0.8rem; color: var(--text-leise); }
-.pflanze img.foto { border-radius: 10px; aspect-ratio: 4/3; object-fit: cover; }
+.pflanze figure.foto { margin: 0; }
+.pflanze figure.foto img { display: block; width: 100%; border-radius: 10px; aspect-ratio: 4/3; object-fit: cover; background: #e8e4da; }
+.pflanze figure.foto figcaption { font-size: 0.7rem; color: var(--text-leise); margin-top: 0.15rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pflanze figure.foto figcaption a { color: inherit; }
 
 .fotofeld { position: relative; border-radius: 10px; overflow: hidden; background: #ddd; }
 .fotofeld img { display: block; width: 100%; }
