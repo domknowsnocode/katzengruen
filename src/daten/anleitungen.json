@@ -1,0 +1,176 @@
+{
+  "hinweis": "Anleitungen zum Selbstziehen. pflanzeId muss in pflanzen.json als ungiftig mit anerkannter Quelle eingetragen sein (Test). Material wird gegen src/sicherheit/material.ts geprüft.",
+  "anleitungen": [
+    {
+      "id": "katzengras",
+      "pflanzeId": "katzengras",
+      "titel": "Katzengras aus Samen ziehen",
+      "kurz": "In einer Woche frisches Gras zum Knabbern – für Wohnungskatzen eine schöne Abwechslung.",
+      "dauer": "7–10 Tage bis zum ersten Knabbern",
+      "schwierigkeit": "leicht",
+      "bilder": ["katzengras-2.jpg"],
+      "material": [
+        "Katzengras-Saatgut (Hafer, Weizen oder Gerste), unbehandelt / Bio",
+        "Schwerer, kippsicherer Topf aus Keramik oder Ton (ca. 15 cm Durchmesser)",
+        "Ungedüngte Bio-Anzuchterde",
+        "Schüssel zum Einweichen",
+        "Sprühflasche mit Wasser"
+      ],
+      "schritte": {
+        "aussaat": [
+          "Samen 6–12 Stunden in lauwarmem Wasser einweichen – dann keimen sie schneller und gleichmäßiger.",
+          "Topf bis 2 cm unter den Rand mit Erde füllen und leicht andrücken.",
+          "Samen dicht an dicht (aber nicht übereinander) auf der Erde verteilen.",
+          "Dünn (ca. 0,5 cm) mit Erde bedecken und gut befeuchten."
+        ],
+        "standort": [
+          "Hell, aber ohne pralle Mittagssonne, bei Zimmertemperatur (18–22 °C).",
+          "Die ersten 2–3 Tage außer Reichweite der Katze, bis die Halme ca. 10 cm hoch sind."
+        ],
+        "giessen": [
+          "Erde immer leicht feucht halten, nie nass – in den ersten Tagen mit der Sprühflasche.",
+          "Später alle 1–2 Tage etwas Wasser, Überschuss aus dem Untersetzer gießen."
+        ],
+        "pflege": [
+          "Ab ca. 10 cm Halmlänge der Katze anbieten.",
+          "Nach 2–3 Wochen werden die Halme gelb – dann neu aussäen. Am besten zwei Töpfe zeitversetzt ziehen.",
+          "Gelbe oder schimmelige Halme sofort abschneiden."
+        ]
+      },
+      "fehler": [
+        "Zu nass gehalten → Schimmel auf Erde und Samen. Weniger gießen, Topf mit Abzugsloch verwenden.",
+        "Zu dunkel → lange, blasse, umfallende Halme.",
+        "Behandeltes Saatgut aus dem Gartenmarkt (gebeizt) – nur ausdrücklich unbehandeltes Saatgut nehmen.",
+        "Leichter Plastiktopf → die Katze zieht ihn vom Fensterbrett."
+      ],
+      "katzenhinweis": "Katzengras ist laut Texas A&M College of Veterinary Medicine unbedenklich. Frisst deine Katze es sehr gierig oder erbricht sie häufig, frag deine Tierarztpraxis."
+    },
+    {
+      "id": "gruenlilie",
+      "pflanzeId": "gruenlilie",
+      "titel": "Grünlilie aus Kindeln vermehren",
+      "kurz": "Die Grünlilie bildet von selbst kleine Ableger – daraus werden kostenlos neue Pflanzen.",
+      "dauer": "2–3 Wochen bis zur Bewurzelung",
+      "schwierigkeit": "leicht",
+      "bilder": ["gruenlilie-1.jpg", "gruenlilie-2.jpg"],
+      "material": [
+        "Eine Grünlilie mit Kindeln (kleine Pflänzchen an langen Trieben)",
+        "Saubere Schere",
+        "Glas mit Wasser oder kleiner Topf (ca. 9 cm)",
+        "Ungedüngte Blumenerde"
+      ],
+      "schritte": {
+        "aussaat": [
+          "Ein Kindel aussuchen, das schon kleine Wurzelansätze hat (weiße Knubbel an der Unterseite).",
+          "Mit sauberer Schere vom Trieb abschneiden.",
+          "Variante A: Unterseite in ein Glas Wasser stellen, nur die Wurzelansätze im Wasser.",
+          "Variante B: Direkt 1 cm tief in feuchte Erde setzen und leicht andrücken."
+        ],
+        "standort": [
+          "Hell, ohne direkte Mittagssonne.",
+          "Glas so stellen, dass die Katze es nicht umwirft (Wasser verschütten, Glasscherben)."
+        ],
+        "giessen": [
+          "Im Wasserglas: Wasser alle 3–4 Tage wechseln.",
+          "In Erde: gleichmäßig leicht feucht halten, später alle 5–7 Tage gießen."
+        ],
+        "pflege": [
+          "Sind die Wurzeln im Glas 2–3 cm lang, in einen Topf mit Erde setzen.",
+          "Nach 4–6 Wochen wie eine erwachsene Grünlilie pflegen.",
+          "Angeknabberte Blätter einfach abschneiden – sie wachsen nach."
+        ]
+      },
+      "fehler": [
+        "Kindel ohne Wurzelansätze abgeschnitten → bewurzelt schlecht. Lieber am Trieb lassen und erst in einen Topf daneben drücken, später abschneiden.",
+        "Wasser nicht gewechselt → Fäulnis.",
+        "Pralle Sonne → braune Blattspitzen."
+      ],
+      "katzenhinweis": "Grünlilien sind laut ASPCA ungiftig für Katzen. Viele Katzen knabbern gerne daran – in größeren Mengen kann das trotzdem zu Erbrechen führen."
+    },
+    {
+      "id": "basilikum",
+      "pflanzeId": "basilikum",
+      "titel": "Basilikum auf der Fensterbank aussäen",
+      "kurz": "Katzensicheres Küchenkraut – für dich zum Kochen, für die Katze unbedenklich.",
+      "dauer": "4–6 Wochen bis zur ersten Ernte",
+      "schwierigkeit": "mittel",
+      "bilder": ["basilikum-1.jpg", "basilikum-2.jpg"],
+      "material": [
+        "Basilikum-Saatgut (Bio)",
+        "Anzuchtschale mit durchsichtigem Deckel oder Topf + Frischhaltefolie",
+        "Ungedüngte Bio-Anzuchterde",
+        "Später: schwerer Topf (ca. 12–15 cm) mit Kräutererde",
+        "Sprühflasche"
+      ],
+      "schritte": {
+        "aussaat": [
+          "Zwischen März und August aussäen.",
+          "Erde in die Schale füllen, glatt streichen und befeuchten.",
+          "Samen dünn auf die Erde streuen und nur andrücken – Basilikum ist ein Lichtkeimer und darf NICHT mit Erde bedeckt werden.",
+          "Deckel bzw. Folie auflegen, täglich kurz lüften."
+        ],
+        "standort": [
+          "Warm (mind. 20 °C) und hell, z. B. Süd- oder Westfenster.",
+          "Keimung nach 5–14 Tagen; danach Deckel entfernen."
+        ],
+        "giessen": [
+          "Bis zur Keimung nur mit der Sprühflasche feucht halten.",
+          "Später morgens gießen, nicht über die Blätter, Staunässe vermeiden (ca. alle 2–3 Tage)."
+        ],
+        "pflege": [
+          "Sind 4 echte Blätter da, 3–4 Pflänzchen zusammen in einen größeren Topf setzen.",
+          "Beim Ernten immer die Triebspitzen über einem Blattpaar abschneiden – so wird die Pflanze buschig.",
+          "Blüten früh entfernen, sonst werden die Blätter bitter."
+        ]
+      },
+      "fehler": [
+        "Samen mit Erde bedeckt → keine Keimung.",
+        "Zu kalt (unter 15 °C) → Pflanze stockt und wirft Blätter ab.",
+        "Abends über die Blätter gegossen → Pilzkrankheiten.",
+        "Nur einzelne Blätter abgezupft statt Triebspitzen → lange, kahle Stängel."
+      ],
+      "katzenhinweis": "Basilikum ist laut ASPCA ungiftig für Katzen. Achtung: Petersilie, Schnittlauch, Minze und Lavendel sind laut ASPCA giftig – nicht in denselben Kräuterkasten pflanzen."
+    },
+    {
+      "id": "zitronenmelisse",
+      "pflanzeId": "zitronenmelisse",
+      "titel": "Zitronenmelisse für Balkon und Fensterbank",
+      "kurz": "Robustes, duftendes Kraut – katzensichere Alternative zur giftigen Minze.",
+      "dauer": "6–8 Wochen bis zur ersten Ernte",
+      "schwierigkeit": "leicht",
+      "bilder": ["melisse-1.jpg", "melisse-2.jpg"],
+      "material": [
+        "Zitronenmelisse-Saatgut (Bio)",
+        "Anzuchtschale mit Deckel",
+        "Ungedüngte Bio-Anzuchterde",
+        "Später: Balkonkasten oder Topf (mind. 15 cm) mit Kräutererde"
+      ],
+      "schritte": {
+        "aussaat": [
+          "Von März bis Mai drinnen aussäen.",
+          "Samen auf feuchte Erde streuen und nur andrücken (Lichtkeimer, nicht bedecken).",
+          "Deckel auflegen, täglich lüften."
+        ],
+        "standort": [
+          "Hell bei 18–20 °C; Keimung nach 2–3 Wochen.",
+          "Ab Mitte Mai (nach den Eisheiligen) darf sie auf den Balkon – sonnig bis halbschattig."
+        ],
+        "giessen": [
+          "Bis zur Keimung mit der Sprühflasche feucht halten.",
+          "Später alle 3–4 Tage gießen, im Sommer auf dem Balkon öfter."
+        ],
+        "pflege": [
+          "Bei 5–8 cm Höhe einzeln in kleine Töpfe setzen (pikieren).",
+          "Regelmäßig zurückschneiden, dann wächst sie buschig und blüht später.",
+          "Winterhart: im Topf an einer geschützten Hauswand überwintern."
+        ]
+      },
+      "fehler": [
+        "Samen mit Erde bedeckt → keine Keimung.",
+        "Nicht zurückgeschnitten → Pflanze verholzt und fällt auseinander.",
+        "Zu enger Topf → sie wurzelt schnell durch; jährlich größer topfen."
+      ],
+      "katzenhinweis": "Zitronenmelisse ist laut ASPCA ungiftig für Katzen. Nicht verwechseln mit Minze (Mentha), die laut ASPCA giftig ist – beim Kauf auf den botanischen Namen Melissa officinalis achten."
+    }
+  ]
+}

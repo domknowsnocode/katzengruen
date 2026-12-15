@@ -6,10 +6,12 @@ import { KatzenprofilDialog } from './komponenten/KatzenprofilDialog';
 import { DatenDialog } from './komponenten/DatenDialog';
 import { Beratung } from './reiter/Beratung';
 import { EigenePflanzen } from './reiter/EigenePflanzen';
+import { Anpflanzen } from './reiter/Anpflanzen';
 
 const REITER = [
   { id: 'beratung', titel: '🌿 Pflanzenberatung' },
   { id: 'eigene', titel: '➕ Eigene Pflanzen' },
+  { id: 'anpflanzen', titel: '🌱 Selbst anpflanzen' },
 ] as const;
 type ReiterId = (typeof REITER)[number]['id'];
 
@@ -53,6 +55,7 @@ export function App() {
       <main>
         {reiter === 'beratung' && <Beratung pflanzen={pflanzen} />}
         {reiter === 'eigene' && <EigenePflanzen eigene={eigene} neuLaden={neuLaden} />}
+        {reiter === 'anpflanzen' && <Anpflanzen />}
       </main>
       <footer class="fuss">
         <p>
@@ -64,7 +67,7 @@ export function App() {
           <a href="https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list" target="_blank" rel="noopener noreferrer">
             ASPCA Toxic and Non-Toxic Plant List – Cats
           </a>{' '}
-          (Stand 15.12.2026). Alle Daten bleiben auf diesem Gerät.
+          (Stand 15.12.2026), ergänzt um anerkannte tiermedizinische Zweitquellen. Bilder: Wikimedia Commons (Lizenzen bei jedem Bild). Alle Daten bleiben auf diesem Gerät.
         </p>
       </footer>
       {(profil === null || profilOffen) && (
