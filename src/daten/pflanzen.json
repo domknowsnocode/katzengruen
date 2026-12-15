@@ -1,7 +1,7 @@
 {
   "version": 1,
   "stand": "2026-12-15",
-  "hinweis": "Katzensicherheit: nur 'ungiftig' mit Quelle wird vorgeschlagen. Werte: ungiftig | giftig | unklar. Siehe CLAUDE.md.",
+  "hinweis": "Katzensicherheit: nur ungiftig mit anerkannter Quelle (src/daten/quellen.json) wird vorgeschlagen. Werte: ungiftig | giftig | unklar. Strengere Einstufung gewinnt. Siehe CLAUDE.md.",
   "pflanzen": [
     {
       "id": "gruenlilie",
@@ -1942,10 +1942,10 @@
       "id": "katzengras",
       "name": "Katzengras (Hafer/Weizen/Gerste)",
       "botanisch": "Avena sativa / Triticum aestivum / Hordeum vulgare",
-      "katzensicher": "unklar",
+      "katzensicher": "ungiftig",
       "quelle": {
-        "name": "ASPCA Toxic and Non-Toxic Plant List – Cats (nicht gelistet)",
-        "url": "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+        "name": "Texas A&M College of Veterinary Medicine – Pet Talk: Eating Your Greens: The Basics of Cat Grass",
+        "url": "https://vetmed.tamu.edu/news/pet-talk/eating-your-greens-the-basics-of-cat-grass/",
         "geprueft": "2026-12-15"
       },
       "status": "geprueft",
@@ -1958,7 +1958,7 @@
         "max": 2
       },
       "pflege": "gering",
-      "warnung": "Nicht in der ASPCA-Liste enthalten. Einstufung unklar – gilt in dieser App als NICHT sicher."
+      "tipp": "Nicht in der ASPCA-Liste; laut Texas A&M (Dr. Lori Teller) unbedenklich, auch frei zugänglich. Nur unbehandeltes Saatgut verwenden, auf Schimmel achten. Frisst die Katze es gierig, Tierarzt fragen."
     }
   ]
 }

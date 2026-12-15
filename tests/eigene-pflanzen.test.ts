@@ -24,9 +24,17 @@ describe('Eigene Pflanzen', () => {
     expect(bestaetigeSicherheit(p, { einstufung: 'ungiftig', quelleName: 'ASPCA', url: '' }, db).ok).toBe(false);
     expect(bestaetigeSicherheit(p, { einstufung: 'ungiftig', quelleName: ' ', url: 'https://x.org' }, db).ok).toBe(false);
   });
+  it('verweigert "ungiftig" mit nicht anerkannter Quelle', () => {
+    const r = bestaetigeSicherheit(neueEigenePflanze(eingabe, 'e1'), { einstufung: 'ungiftig', quelleName: 'Blog', url: 'https://example.org' }, db);
+    expect(r.ok).toBe(false);
+  });
+  it('akzeptiert eine Zweitquelle von der Liste (z. B. Texas A&M)', () => {
+    const r = bestaetigeSicherheit(neueEigenePflanze(eingabe, 'e1'), { einstufung: 'ungiftig', quelleName: 'TAMU', url: 'https://vetmed.tamu.edu/news/x' }, db);
+    expect(r.ok).toBe(true);
+  });
   it('verweigert "ungiftig" für Namen giftiger Pflanzen (z. B. Monstera)', () => {
     const p = neueEigenePflanze({ ...eingabe, name: 'Monstera Thai Constellation' }, 'e2');
-    const r = bestaetigeSicherheit(p, { einstufung: 'ungiftig', quelleName: 'Blog', url: 'https://example.org' }, db);
+    const r = bestaetigeSicherheit(p, { einstufung: 'ungiftig', quelleName: 'ASPCA', url: 'https://www.aspca.org/x' }, db);
     expect(r.ok).toBe(false);
   });
   it('erlaubt "giftig" immer und setzt eine Warnung; giftige werden nie vorgeschlagen', () => {

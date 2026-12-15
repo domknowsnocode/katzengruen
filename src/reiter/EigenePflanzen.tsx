@@ -1,6 +1,7 @@
 import { useState } from 'preact/hooks';
 import type { Lichtstufe, Pflanze, Pflegeaufwand } from '../typen';
 import { bestaetigeSicherheit, findeGiftigenNamensvetter, neueEigenePflanze } from '../sicherheit/pflanzen';
+import { ANERKANNTE_QUELLEN } from '../sicherheit/pflanzen';
 import { DATENBANK } from '../lib/pflanzenquelle';
 import { loesche, schreibe } from '../lib/speicher';
 import { dateiZuDataUrl } from '../lib/bild';
@@ -34,8 +35,9 @@ function Bestaetigen({ p, fertig }: { p: Pflanze; fertig: () => void }) {
         <a href="https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list" target="_blank" rel="noopener noreferrer">
           ASPCA-Liste für Katzen
         </a>{' '}
-        (oder einer anderen tiermedizinischen Quelle) und kopiere den Link zur Pflanzenseite hierher. Steht die Pflanze
-        nirgends, lass sie ungeprüft – dann gilt sie als nicht sicher.
+        und kopiere den Link zur Pflanzenseite hierher. „Ungiftig“ wird nur mit einer dieser anerkannten Quellen
+        akzeptiert: {ANERKANNTE_QUELLEN.map((q) => q.name).join(', ')}. Steht die Pflanze nirgends, lass sie ungeprüft – dann
+        gilt sie als nicht sicher.
       </p>
       <label>
         Ergebnis laut Quelle

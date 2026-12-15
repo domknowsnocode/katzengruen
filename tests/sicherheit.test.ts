@@ -7,6 +7,7 @@ import {
   findeGiftigenNamensvetter,
   validierePflanzendatei,
   sicherheitsStatus,
+  istAnerkannteQuelle,
 } from '../src/sicherheit/pflanzen';
 import type { Pflanze } from '../src/typen';
 
@@ -38,6 +39,9 @@ describe('istVorschlagbar', () => {
     ['keine Quelle', { quelle: null }],
     ['Quelle ohne URL', { quelle: { name: 'ASPCA', url: '', geprueft: '2026-12-15' } }],
     ['Quelle mit Nicht-HTTP-URL', { quelle: { name: 'x', url: 'javascript:alert(1)', geprueft: '2026-12-15' } }],
+    ['nicht anerkannte Quelle (Blog)', { quelle: { name: 'Blog', url: 'https://mein-pflanzenblog.de/x', geprueft: '2026-12-15' } }],
+    ['Domain, die nur so ähnlich heißt', { quelle: { name: 'x', url: 'https://fake-aspca.org/x', geprueft: '2026-12-15' } }],
+    ['anerkannte Domain nur über http', { quelle: { name: 'x', url: 'http://www.aspca.org/x', geprueft: '2026-12-15' } }],
     ['Quelle ohne Prüfdatum', { quelle: { name: 'ASPCA', url: 'https://aspca.org', geprueft: '' } }],
   ])('lehnt ab: %s', (_, aenderung) => {
     expect(istVorschlagbar({ ...basis, ...(aenderung as object) } as Pflanze)).toBe(false);
@@ -76,19 +80,30 @@ describe('Pflanzendatenbank', () => {
     const ids = db.map((p) => p.id);
     expect(new Set(ids).size).toBe(ids.length);
   });
-  it('stimmt bei jeder Pflanze mit ASPCA-Detailseite mit dem ASPCA-Schnappschuss überein', () => {
-    const eintraege = aspca.eintraege as Record<string, { einstufung: string }>;
+  it('stimmt mit dem ASPCA-Schnappschuss überein (oder ist strenger)', () => {
+    const eintraege = aspca.eintraege as Record<string, { einstufung: string; botanisch: string }>;
     for (const p of db) {
       const m = p.quelle!.url.match(/toxic-and-non-toxic-plants\/([a-z0-9-]+)$/);
-      if (!m) {
-        // ohne Detailseite darf die Pflanze nur "unklar" sein
-        expect(p.katzensicher, p.id).toBe('unklar');
+      if (m) {
+        const eintrag = eintraege[m[1]];
+        expect(eintrag, `${p.id}: ${m[1]} fehlt im Schnappschuss`).toBeDefined();
+        // strengere Einstufung gewinnt: "giftig" ist immer erlaubt
+        if (p.katzensicher !== 'giftig') expect(p.katzensicher, p.id).toBe(eintrag.einstufung);
         continue;
       }
-      const eintrag = eintraege[m[1]];
-      expect(eintrag, `${p.id}: ${m[1]} fehlt im Schnappschuss`).toBeDefined();
-      expect(p.katzensicher, p.id).toBe(eintrag.einstufung);
+      // Nicht bei der ASPCA gelistet: "ungiftig" nur mit anerkannter Zweitquelle
+      if (p.katzensicher === 'ungiftig') expect(istAnerkannteQuelle(p.quelle!.url), p.id).toBe(true);
+      // Ist die Pflanze bei der ASPCA als giftig gelistet (botanischer Name), darf keine Zweitquelle sie freigeben
+      const gattung = p.botanisch.split(/[ /]/)[0].toLowerCase();
+      const aspcaGiftig = Object.values(eintraege).some(
+        (e) => e.einstufung === 'giftig' && e.botanisch.toLowerCase().split(/[ ,]/)[0] === gattung,
+      );
+      if (aspcaGiftig) expect(p.katzensicher, p.id).not.toBe('ungiftig');
     }
+  });
+  it('Katzenminze bleibt giftig (ASPCA), Katzengras ist über Zweitquelle freigegeben', () => {
+    expect(istVorschlagbar(db.find((p) => p.id === 'katzenminze')!)).toBe(false);
+    expect(istVorschlagbar(db.find((p) => p.id === 'katzengras')!)).toBe(true);
   });
   it('giftige und unklare Pflanzen tragen eine Warnung', () => {
     for (const p of db.filter((x) => x.katzensicher !== 'ungiftig')) {

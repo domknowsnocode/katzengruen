@@ -1,0 +1,10 @@
+{
+  "hinweis": "Anerkannte tiermedizinische Quellen. Nur Einstufungen 'ungiftig' von diesen Domains zählen. Bei Widerspruch zwischen Quellen gilt immer die strengere Einstufung. Erweitern nur mit tiermedizinischen Einrichtungen (Giftnotruf, veterinärmedizinische Fakultät).",
+  "quellen": [
+    { "name": "ASPCA Animal Poison Control Center", "domain": "aspca.org", "rang": 1 },
+    { "name": "Pet Poison Helpline", "domain": "petpoisonhelpline.com", "rang": 2 },
+    { "name": "Texas A&M College of Veterinary Medicine", "domain": "vetmed.tamu.edu", "rang": 2 },
+    { "name": "Cornell University College of Veterinary Medicine", "domain": "vet.cornell.edu", "rang": 2 },
+    { "name": "Veterinärmedizinische Universität Wien", "domain": "vetmeduni.ac.at", "rang": 2 }
+  ]
+}

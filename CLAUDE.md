@@ -5,12 +5,14 @@ Stack: Vite + TypeScript + Preact, Vitest, IndexedDB (`idb`), Transformers.js. H
 
 ## 1. Oberste Regel: Katzensicherheit (nicht verhandelbar)
 
-- Vorgeschlagen werden **nur** Pflanzen mit `katzensicher: "ungiftig"` **und** einer Quelle mit URL
-  **und** `status: "geprueft"`. Alles andere (`"giftig"`, `"unklar"`, fehlender Wert, fehlende Quelle,
+- Vorgeschlagen werden **nur** Pflanzen mit `katzensicher: "ungiftig"` **und** einer https-Quelle einer
+  anerkannten tiermedizinischen Stelle (`src/daten/quellen.json`) **und** `status: "geprueft"`. Alles andere (`"giftig"`, `"unklar"`, fehlender Wert, fehlende Quelle,
   `status: "ungeprueft"`) gilt als **nicht sicher**.
 - Jede Vorschlagsliste läuft durch `src/sicherheit/` (`istVorschlagbar`). Keine Komponente filtert selbst
   oder umgeht diese Funktion.
-- Einstufungen nur aus anerkannten tiermedizinischen Quellen (ASPCA Toxic and Non-Toxic Plants List).
+- Einstufungen nur aus anerkannten tiermedizinischen Quellen. Erste Quelle: ASPCA (Katzenliste). Zweitquellen aus
+  `src/daten/quellen.json` nur für Pflanzen, die bei der ASPCA fehlen. Bei Widerspruch gilt immer die strengere Einstufung
+  (z. B. Katzenminze: ASPCA giftig → giftig).
   Niemals schätzen oder aus dem Gedächtnis eintragen – im Zweifel `"unklar"`.
 - Quelle wird bei jeder Pflanze angezeigt. Giftige Pflanzen bekommen eine deutlich sichtbare Warnung.
 - Möbel/DIY: kippsicher (hohe Möbel → Wandbefestigung), keine verschluckbaren Kleinteile,

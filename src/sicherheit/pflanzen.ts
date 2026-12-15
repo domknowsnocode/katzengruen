@@ -1,9 +1,25 @@
 /**
  * Zentrale Katzensicherheits-Prüfung. JEDE Vorschlagsliste muss hier durch.
- * Regel: Nur "ungiftig" + gültige Quelle + Status "geprueft" ist vorschlagbar.
+ * Regel: Nur "ungiftig" + Quelle einer ANERKANNTEN tiermedizinischen Stelle (src/daten/quellen.json)
+ * + Status "geprueft" ist vorschlagbar. Bei Widerspruch zwischen Quellen gilt die strengere Einstufung.
  * Alles andere – auch fehlende oder falsch geschriebene Werte – gilt als NICHT sicher.
  */
 import type { Pflanze } from '../typen';
+import quellenDatei from '../daten/quellen.json';
+
+export const ANERKANNTE_QUELLEN = quellenDatei.quellen;
+
+/** true, wenn die URL zu einer anerkannten tiermedizinischen Quelle gehört (Domain oder Subdomain, nur https). */
+export function istAnerkannteQuelle(url: string): boolean {
+  try {
+    const u = new URL(url);
+    if (u.protocol !== 'https:') return false;
+    const host = u.hostname.toLowerCase();
+    return ANERKANNTE_QUELLEN.some((q) => host === q.domain || host.endsWith('.' + q.domain));
+  } catch {
+    return false;
+  }
+}
 
 const LICHT = new Set(['hell', 'halbschattig', 'schattig']);
 const PFLEGE = new Set(['gering', 'mittel', 'hoch']);
@@ -25,7 +41,9 @@ function hatGueltigeQuelle(p: Pflanze): boolean {
 
 export function istVorschlagbar(p: Pflanze): boolean {
   if (!p || typeof p !== 'object') return false;
-  return p.katzensicher === 'ungiftig' && p.status === 'geprueft' && hatGueltigeQuelle(p);
+  return (
+    p.katzensicher === 'ungiftig' && p.status === 'geprueft' && hatGueltigeQuelle(p) && istAnerkannteQuelle(p.quelle!.url)
+  );
 }
 
 export function sichereVorschlaege(pflanzen: readonly Pflanze[]): Pflanze[] {
@@ -136,6 +154,11 @@ export function bestaetigeSicherheit(
   if (!gueltig) return { ok: false, fehler: 'Bitte einen vollständigen Link zur Quelle angeben (beginnt mit https://).' };
   if (!angabe.quelleName.trim()) return { ok: false, fehler: 'Bitte den Namen der Quelle angeben (z. B. ASPCA).' };
   if (angabe.einstufung === 'ungiftig') {
+    if (!istAnerkannteQuelle(url))
+      return {
+        ok: false,
+        fehler: `„Ungiftig“ zählt nur mit einem Link zu einer anerkannten tiermedizinischen Quelle: ${ANERKANNTE_QUELLEN.map((q) => q.name).join(', ')}.`,
+      };
     const vetter = findeGiftigenNamensvetter(`${p.name} ${p.botanisch}`, db);
     if (vetter)
       return {
