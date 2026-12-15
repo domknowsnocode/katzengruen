@@ -1,0 +1,50 @@
+{
+  "hinweis": "Einrichtungsstile. Farben je Rolle; 'akzent' ist der Standard-Farbakzent und wird durch die Wahl des Nutzers ersetzt. Empfohlene Pflanzen müssen katzensicher sein (Test).",
+  "stile": [
+    {
+      "id": "skandinavisch",
+      "name": "Skandinavisch",
+      "beschreibung": "Hell, ruhig, viel helles Holz und weiche Textilien.",
+      "farben": { "wand": "#f4f1ea", "boden": "#d9c4a3", "holz": "#d8b98c", "textil": "#e7e3da", "neutral": "#ffffff", "metall": "#2b2b2b", "pflanze": "#4f7d4f", "akzent": "#8fa9b8" },
+      "tipps": ["Helle Wände und ein großer Kurzflor-Teppich", "Wenige, schlichte Möbel mit Beinen – Katzen lieben die Höhlen darunter", "Wollplaid nur grob gestrickt ohne lose Fäden"],
+      "empfohleneMoebel": ["sofa-3", "couchtisch", "sideboard", "kratzbaum-klein", "wandstufe"],
+      "empfohlenePflanzen": ["gruenlilie", "bergpalme", "peperomie"]
+    },
+    {
+      "id": "japandi",
+      "name": "Japandi",
+      "beschreibung": "Japanische Ruhe trifft skandinavische Wärme – niedrige Möbel, Naturtöne, klare Linien.",
+      "farben": { "wand": "#ebe5da", "boden": "#b59b7a", "holz": "#8a6a4b", "textil": "#d6cdbd", "neutral": "#f3efe6", "metall": "#3a3632", "pflanze": "#5c6e4a", "akzent": "#7a8b6f" },
+      "tipps": ["Niedrige Möbel – gut für ältere Katzen", "Leinenoptik aus robustem Mischgewebe", "Wandstufen aus dunklem Holz als Katzen-Kletterweg"],
+      "empfohleneMoebel": ["sofa-2", "couchtisch", "sideboard", "wandstufe", "katzenhoehle"],
+      "empfohlenePflanzen": ["kentiapalme", "schusterpalme", "haworthie"]
+    },
+    {
+      "id": "boho",
+      "name": "Boho",
+      "beschreibung": "Warm, gemütlich, gemustert, viele Pflanzen und Naturmaterialien.",
+      "farben": { "wand": "#f1e6d6", "boden": "#c79f73", "holz": "#a7764a", "textil": "#e2c9a6", "neutral": "#f7efe4", "metall": "#9a7a4a", "pflanze": "#55734a", "akzent": "#c8664a" },
+      "tipps": ["Hängeampeln mit katzensicheren Pflanzen (Hoya, Eselsschwanz)", "Makramee nur fest geknüpft, ohne lose Fransen in Katzenhöhe", "Rattan ist ein beliebter Kratzplatz – Kratzbrett daneben stellen"],
+      "empfohleneMoebel": ["sofa-3", "sessel", "teppich", "kratzbaum-gross", "fensterliege"],
+      "empfohlenePflanzen": ["wachsblume", "eselsschwanz", "goldfruchtpalme"]
+    },
+    {
+      "id": "industrial",
+      "name": "Modern Industrial",
+      "beschreibung": "Dunkle Akzente, Metall, Holz mit Charakter, klare Formen.",
+      "farben": { "wand": "#d9d6d1", "boden": "#6f5b4b", "holz": "#6b4f3a", "textil": "#5d6166", "neutral": "#eeeeee", "metall": "#202020", "pflanze": "#3f6b4a", "akzent": "#c98b2f" },
+      "tipps": ["Metallregale fest verschrauben – Katzen springen darauf", "Kunstleder-Sofa ist kratzfester als echtes Leder", "Große Pflanze im schweren Betontopf"],
+      "empfohleneMoebel": ["sofa-3", "buecherregal", "tv-board", "stehlampe", "kratzbaum-gross"],
+      "empfohlenePflanzen": ["elefantenfuss", "glueckskastanie", "steckenpalme"]
+    },
+    {
+      "id": "landhaus",
+      "name": "Modernes Landhaus",
+      "beschreibung": "Gemütlich und hell, mit Holz, Naturfarben und Kräutern am Fenster.",
+      "farben": { "wand": "#f6f2e8", "boden": "#c3a27a", "holz": "#b88d5f", "textil": "#e9e2d0", "neutral": "#ffffff", "metall": "#6b6b6b", "pflanze": "#5a7b45", "akzent": "#7b9a6d" },
+      "tipps": ["Kräuterkasten mit katzensicheren Kräutern (Basilikum, Thymian, Zitronenmelisse)", "Schwere Keramiktöpfe statt leichter Plastiktöpfe", "Katzen-Liegeplatz auf dem Fensterbrett"],
+      "empfohleneMoebel": ["esstisch", "stuhl", "kommode", "fensterliege", "kratzbaum-klein"],
+      "empfohlenePflanzen": ["basilikum", "thymian", "zitronenmelisse"]
+    }
+  ]
+}

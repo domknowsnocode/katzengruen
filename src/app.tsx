@@ -7,11 +7,14 @@ import { DatenDialog } from './komponenten/DatenDialog';
 import { Beratung } from './reiter/Beratung';
 import { EigenePflanzen } from './reiter/EigenePflanzen';
 import { Anpflanzen } from './reiter/Anpflanzen';
+import { Fehlerschutz } from './komponenten/Fehlerschutz';
+import { Makeover } from './reiter/makeover/Makeover';
 
 const REITER = [
   { id: 'beratung', titel: '🌿 Pflanzenberatung' },
   { id: 'eigene', titel: '➕ Eigene Pflanzen' },
   { id: 'anpflanzen', titel: '🌱 Selbst anpflanzen' },
+  { id: 'makeover', titel: '🛋️ Makeover' },
 ] as const;
 type ReiterId = (typeof REITER)[number]['id'];
 
@@ -53,9 +56,12 @@ export function App() {
         ))}
       </nav>
       <main>
+        <Fehlerschutz key={reiter}>
         {reiter === 'beratung' && <Beratung pflanzen={pflanzen} />}
         {reiter === 'eigene' && <EigenePflanzen eigene={eigene} neuLaden={neuLaden} />}
         {reiter === 'anpflanzen' && <Anpflanzen />}
+        {reiter === 'makeover' && <Makeover pflanzen={pflanzen} profil={profil ?? undefined} />}
+        </Fehlerschutz>
       </main>
       <footer class="fuss">
         <p>
